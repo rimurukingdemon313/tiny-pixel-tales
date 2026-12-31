@@ -40,5 +40,26 @@
    "#pixelart",
    "#story"
   ]
+ },
+ {
+  "slug": "mirror",
+  "kind": "short",
+  "family": "double",
+  "ready": true,
+  "hook": "MY MIRROR IS LATE",
+  "title": "My reflection was always one second late. Until today.",
+  "description": "He tested his mirror every morning. Today it answered first. Did you spot what is only in the mirror?",
+  "tags": [
+   "pixel art",
+   "short story",
+   "mirror",
+   "twist ending",
+   "animation"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#pixelart",
+   "#story"
+  ]
  }
 ]
