@@ -108,8 +108,11 @@ def main(out):
 
 if __name__ == "__main__":
     if sys.argv[1] == "check":
-        token()
-        print("YouTube connection is alive")
+        t = token()
+        r = json.loads(call("GET", f"{API}/youtube/v3/channels?part=snippet&mine=true",
+                            headers={"Authorization": f"Bearer {t}"})[2])
+        names = [c["snippet"]["title"] for c in r.get("items", [])]
+        print("YouTube connection is alive. Channel:", ", ".join(names) or "none found")
     elif sys.argv[1] == "next":
         print(next_slug())
     else:
