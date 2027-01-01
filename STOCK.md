@@ -36,7 +36,7 @@ approved > scheduled > public.
 |---|---|---|---|
 | 21 | 5 balloons, 1 jelly, 0 plan 🎈 (built) | descent countdown | desert sky |
 | 22 | His only friend was a puddle 💧 (built: a real friend arrives in the rain) | heart | rainy street |
-| 23 | Which one is NOT a jelly? Five lookalikes, one is a bar of soap | guess | bathroom |
+| 23 | Which one is NOT a jelly? 🧼 (built: and one is a frog) | guess | bathroom |
 | 24 | The magician's hat: he pulls out a rabbit, a dove, a bigger hat... then the magician | magic | stage |
 | 25 | Ten dominoes to ring a bell; the last domino is the cat's tail | chain reaction | playroom |
 | 26 | The elevator stops at every floor and every floor is stranger | rounds | hotel |

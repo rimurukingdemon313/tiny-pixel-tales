@@ -941,5 +941,54 @@
     "description": "Depois da chuva, Mint encontra um amigo numa poça. Então o sol aparece.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #cute"
    }
   }
+ },
+ {
+  "slug": "which-is-soap",
+  "engine": "jelly",
+  "module": "s_soap",
+  "kind": "short",
+  "ready": false,
+  "shape": "guess",
+  "place": "bathroom",
+  "title": "Which one is NOT a jelly? 🧼 (3 seconds)",
+  "description": "Five green blobs. One is a bar of soap. Mint pokes them to find out. You have three seconds to guess first.",
+  "tags": [
+   "jelly",
+   "guess",
+   "puzzle",
+   "soap",
+   "frog",
+   "bathroom",
+   "twist ending",
+   "funny animation",
+   "shorts"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#animation",
+   "#puzzle"
+  ],
+  "localizations": {
+   "de": {
+    "title": "Welcher ist KEIN Gummi? 🧼 (3 Sekunden)",
+    "description": "Fünf grüne Kleckse. Einer ist ein Stück Seife. Mint stupst sie an, um es herauszufinden. Du hast drei Sekunden zum Raten.\n\nEine kurze erfundene Geschichte. Animation und Musik sind mit KI-Hilfe in Code gemacht.\n\n#shorts #animation #puzzle"
+   },
+   "fr": {
+    "title": "Lequel n'est PAS un bonbon ? 🧼 (3 secondes)",
+    "description": "Cinq formes vertes. L'une est un savon. Mint les tâte pour savoir. Tu as trois secondes pour deviner avant lui.\n\nUne courte histoire inventée. L'animation et la musique sont faites en code avec l'aide de l'IA.\n\n#shorts #animation #puzzle"
+   },
+   "es": {
+    "title": "¿Cuál NO es una gominola? 🧼 (3 segundos)",
+    "description": "Cinco bolitas verdes. Una es una pastilla de jabón. Mint las toca para averiguarlo. Tienes tres segundos para adivinar.\n\nUna historia corta de ficción. La animación y la música están hechas en código con ayuda de IA.\n\n#shorts #animation #puzzle"
+   },
+   "it": {
+    "title": "Quale NON è una caramella? 🧼 (3 secondi)",
+    "description": "Cinque palline verdi. Una è una saponetta. Mint le tocca per scoprirlo. Hai tre secondi per indovinare prima di lui.\n\nUna breve storia di fantasia. Animazione e musica sono fatte in codice con l'aiuto dell'IA.\n\n#shorts #animation #puzzle"
+   },
+   "pt": {
+    "title": "Qual NÃO é uma bala? 🧼 (3 segundos)",
+    "description": "Cinco bolinhas verdes. Uma é um sabonete. Mint cutuca para descobrir. Você tem três segundos para adivinhar antes.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #puzzle"
+   }
+  }
  }
 ]
