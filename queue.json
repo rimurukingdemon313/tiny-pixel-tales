@@ -652,5 +652,52 @@
     "description": "A porta do congelador está aberta. Mint está preso num cubo de gelo. Seis segundos. Ele consegue... mais ou menos.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #funny"
    }
   }
+ },
+ {
+  "slug": "robot-vacuum",
+  "engine": "jelly",
+  "module": "s_vacuum",
+  "kind": "short",
+  "ready": false,
+  "shape": "hide and seek",
+  "place": "living room",
+  "title": "Hide from the robot vacuum! 🤖 (3 hiding spots)",
+  "description": "It beeps. It bumps. It never stops looking. Mint has three places to hide and one very bad idea.",
+  "tags": [
+   "jelly",
+   "robot vacuum",
+   "hide and seek",
+   "living room",
+   "twist ending",
+   "funny animation",
+   "shorts"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#animation",
+   "#funny"
+  ],
+  "localizations": {
+   "de": {
+    "title": "Versteck dich vor dem Saugroboter! 🤖 (3 Verstecke)",
+    "description": "Er piept. Er stößt. Er sucht immer weiter. Mint hat drei Verstecke und eine sehr schlechte Idee.\n\nEine kurze erfundene Geschichte. Animation und Musik sind mit KI-Hilfe in Code gemacht.\n\n#shorts #animation #funny"
+   },
+   "fr": {
+    "title": "Cache-toi du robot aspirateur ! 🤖 (3 cachettes)",
+    "description": "Il bipe. Il cogne. Il ne s'arrête jamais de chercher. Mint a trois cachettes et une très mauvaise idée.\n\nUne courte histoire inventée. L'animation et la musique sont faites en code avec l'aide de l'IA.\n\n#shorts #animation #funny"
+   },
+   "es": {
+    "title": "¡Escóndete del robot aspirador! 🤖 (3 escondites)",
+    "description": "Pita. Choca. Nunca deja de buscar. Mint tiene tres escondites y una idea muy mala.\n\nUna historia corta de ficción. La animación y la música están hechas en código con ayuda de IA.\n\n#shorts #animation #funny"
+   },
+   "it": {
+    "title": "Nasconditi dal robot aspirapolvere! 🤖 (3 nascondigli)",
+    "description": "Fa bip. Sbatte. Non smette mai di cercare. Mint ha tre nascondigli e un'idea pessima.\n\nUna breve storia di fantasia. Animazione e musica sono fatte in codice con l'aiuto dell'IA.\n\n#shorts #animation #funny"
+   },
+   "pt": {
+    "title": "Se esconde do robô aspirador! 🤖 (3 esconderijos)",
+    "description": "Ele apita. Ele bate. Nunca para de procurar. Mint tem três esconderijos e uma ideia muito ruim.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #funny"
+   }
+  }
  }
 ]

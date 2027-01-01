@@ -29,4 +29,4 @@ approved > scheduled > public.
 | 17 | Optical trick: is the jelly big or the room tiny? | illusion | dollhouse |
 | 18 | 6 seconds to escape the freezer 🧊 (built: he lands in iced lemonade) | timer | freezer |
 | 19 | He just wants one friend ❄️ (built: a mitten outside draws a smiley back) | heart | winter window |
-| 20 | Hide and seek with a vacuum cleaner | hide and seek | living room |
+| 20 | Hide from the robot vacuum! 🤖 (built: he ends up riding it) | hide and seek | living room |
