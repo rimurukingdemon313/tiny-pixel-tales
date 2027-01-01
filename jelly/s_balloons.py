@@ -7,7 +7,7 @@ import numpy as np
 import cairocffi as cairo
 from kit2 import *
 
-END = 10.6
+END = 9.6
 GY = 1700
 MINT = "#5FE36A"
 POPS = [1.6, 3.2, 4.6, 4.85]          # cactus, bird, wind x2

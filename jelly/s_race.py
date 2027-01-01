@@ -7,7 +7,7 @@ import numpy as np
 import cairocffi as cairo
 from kit2 import *
 
-END = 12.0
+END = 11.4
 MINT, RIVAL = "#5FE36A", "#FF9A3C"
 TOPY, BOTY = 0, 3400            # glass top and the rubber seal at the bottom (world y)
 FIN = 7.6                       # Mint crosses first

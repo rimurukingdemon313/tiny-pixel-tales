@@ -6,7 +6,7 @@ import numpy as np
 import cairocffi as cairo
 from kit2 import *
 
-END = 10.8
+END = 9.2
 GY = 1350
 MINT = "#5FE36A"
 XS = [190, 365, 540, 715, 890]
@@ -90,11 +90,11 @@ def scene(t):
     def blend(a, b, u):
         u = ease(clamp(u))
         return tuple(lerp(p, q, u) for p, q in zip(a, b))
-    cam = (540, GY - 260, 1.3)
+    cam = (540, GY - 260, 1.1)
     if t >= POKE0 - 0.5:
-        cam = blend(cam, (mx * 0.6 + 540 * 0.4, GY - 260, 1.35), (t - POKE0 + 0.5) / 0.5)
+        cam = blend(cam, (mx * 0.3 + 540 * 0.7, GY - 260, 1.15), (t - POKE0 + 0.5) / 0.5)
     if t >= FROG:
-        cam = blend((mx * 0.6 + 540 * 0.4, GY - 260, 1.35), (XS[4] - 120, GY - 240, 1.55), (t - FROG) / 0.4)
+        cam = blend((mx * 0.3 + 540 * 0.7, GY - 260, 1.15), (XS[4] - 120, GY - 240, 1.55), (t - FROG) / 0.4)
     cm = Cam(cam[0], cam[1], cam[2], 0.0, 0.0, t)
     # bathroom: tiles, mirror, a shelf
     g = cairo.LinearGradient(0, 0, 0, H)

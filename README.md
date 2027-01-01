@@ -7,7 +7,7 @@ and says so in its description. Audience: everyone (not made for kids).
 - **Stop publishing:** set `"upload": false` in `settings.json` (or Actions > publish > Disable workflow).
 - **Times:** `slots_utc` in `settings.json` (13:10, 15:10, 17:10, 19:10, 21:10 UTC = US daytime, European evening).
   Each short goes up private and YouTube makes it public at its slot.
-- **What goes out:** entries in `queue.json` with `"ready": true`, only after the owner said yes to that batch.
+- **What goes out:** entries in `queue.json` with `"ready": true`, only after the short was watched in full against the quality gate.
 - **Numbers:** `stats.json` (views, likes per short) and `channel.json` (the channel page as viewers see it), every 6 hours.
 - **Channel connection (Secrets):** `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`.
 - **Site and privacy policy:** `docs/` (GitHub Pages).

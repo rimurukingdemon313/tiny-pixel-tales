@@ -7,7 +7,7 @@ import numpy as np
 import cairocffi as cairo
 from kit2 import *
 
-END = 11.0
+END = 9.2
 GY = 1450
 MINT = "#5FE36A"
 N = 10
@@ -84,17 +84,24 @@ def scene(t):
         sq = 1 + 1.3 * math.exp(-w * 5)
         rot = 1.35 * math.exp(-w * 4)
         face = dict(mouth="grin", squint=0.6, look=(1, -0.3))
-    if t >= CAT:
+    if t >= CAT:                                   # he bounces in to see it
         face = dict(mouth="o", wide=1.0, open_=0.6, look=(1, -1))
+        u = span(t, CAT, BELL + 0.1)
+        mx = lerp(gx + 40, DX0 + DSP * (N - 1) + 300, u)
+        my = GY - 30 - abs(math.sin(u * math.pi * 3)) * 170
+        sq, rot = 1.0, 0.0
     if t >= BELL + 0.2:
         face = dict(mouth="grin", squint=1.0)
+        my = GY - abs(math.sin((t - BELL) * 8)) * 70
     def blend(a, b, u):
         u = ease(clamp(u))
         return tuple(lerp(p, q, u) for p, q in zip(a, b))
-    lead = DX0 + DSP * min(N - 1, max(0, (t - T0) / DT))
+    lead = float(np.interp(t, [fall_t(k) for k in range(N)], [DX0 + k * DSP for k in range(N)]))
+    if t < CAT - 0.3:                              # never leave Mint behind
+        lead = min(lead, mx + 180) if t < td + 0.25 else lead
     cam = (lead + 120, GY - 250, 1.35)
     if t < T0:
-        cam = blend((DX0 + DSP * 4.5, GY - 500, 0.55), (DX0 + 120, GY - 250, 1.35), t / T0)
+        cam = blend((DX0 + 420, GY - 420, 0.72), (DX0 + 120, GY - 250, 1.35), t / T0)
     if t >= CAT - 0.3:
         last = DX0 + DSP * (N - 1)
         cam = blend((last + 120, GY - 250, 1.35), (last + 560, GY - 500, 0.95), (t - CAT + 0.3) / 0.5)
@@ -219,6 +226,10 @@ def scene(t):
 def sound(path):
     n = int((END + 0.5) * SR)
     buf = np.zeros(n)
+    for q in range(int(CAT / 0.21)):                                       # tiptoe bed from the first frame
+        place(buf, tone(note([48, 55, 52, 55][q % 4]), 0.16, "pluck", 0.09), q * 0.21)
+    for q in range(8):                                                     # happy end
+        place(buf, tone(note([72, 76, 79, 84, 79, 84, 88, 91][q]), 0.2, "mallet", 0.1), BELL + 0.2 + q * 0.17)
     for k in range(N):
         tk = fall_t(k) + 0.28
         place(buf, tone(2200 - k * 80, 0.03, "square", 0.08), tk)          # click

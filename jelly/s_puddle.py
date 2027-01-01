@@ -112,6 +112,7 @@ def scene(t):
     cv.fill("#C9CED8")
     # the puddle: an ellipse that mirrors everything above it
     pw, ph = 420 * ps, 120 * ps
+    dry = ps < 0.12                                 # just a damp spot, no reflection in it
     c.save()
     cv.ellipse(600, GY + 140, pw, ph)
     c.clip()
@@ -124,7 +125,8 @@ def scene(t):
     c.save()
     c.translate(0, 2 * (GY + 60))
     c.scale(1, -1)
-    jelly2(cv, x, GY + 60 - h, 120, MINT, t + 0.3, squash=sq, rot=-rot, wob=0.35, face=face, alpha=0.6)
+    if not dry:
+        jelly2(cv, x, GY + 60 - h, 120, MINT, t + 0.3, squash=sq, rot=-rot, wob=0.35, face=face, alpha=0.6)
     if t >= FRIEND:
         jelly2(cv, fx, GY + 60, 110, PINK, t + 2, wob=0.3, face=dict(mouth="grin", squint=0.6, look=(-1, 0)), alpha=0.6)
     c.restore()
@@ -150,9 +152,9 @@ def scene(t):
     if t >= FRIEND:
         jelly2(cv, fx, GY + 40, 110, PINK, t + 2, wob=0.3, face=dict(mouth="grin", squint=0.6, look=(-1, 0)), ground=GY + 40)
         c.save()
-        c.translate(fx, GY - 300)
-        c.move_to(0, 0)
-        c.line_to(0, 200)
+        c.translate(fx + 20, GY - 300)
+        c.move_to(95, -20)
+        c.line_to(95, 270)
         cv.stroke("#2A2D3E", 8)
         c.move_to(-200, 0)
         c.curve_to(-200, -170, 200, -170, 200, 0)

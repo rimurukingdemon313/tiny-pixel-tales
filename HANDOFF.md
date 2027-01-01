@@ -13,8 +13,7 @@ The repo is public: never put a name, email, place, language, link to another ch
   upload a limited number of videos per 24 hours. The daily run (11:20 UTC) retries; the publisher now stops at the
   first refusal instead of looping. Verifying the channel with a phone number in YouTube Studio usually raises the
   limit; that step is the owner's.
-- **Finished, checked, NOT approved yet (`ready: false`):** five-balloons, puddle-friend, which-is-soap, ten-dominoes.
-  These need the owner's go-ahead (one list with titles) before `ready` is set.
+- **Checked again and repaired, `ready: true` from Jan 5 on:** five-balloons, puddle-friend, which-is-soap, ten-dominoes.
 - **Channel page:** name, picture, banner and description are set. Country is empty on purpose and must stay empty.
   Keywords are empty.
 
@@ -29,7 +28,7 @@ The repo is public: never put a name, email, place, language, link to another ch
 4. Pitfalls: `cv.text` draws in screen space (headline and counter only); text inside the world needs cairo
    `show_text`. Any ellipse, scale or shape with size 0 crashes cairo: guard values that ease in from 0. Keep a
    headline under about 20 characters at size 84.
-5. Add it to `queue.json` with `ready: false`, a `shape` and `place` (used by `studio/adapt.py`), tags, hashtags and
+5. Add it to `queue.json` (`ready: true` once it was watched in full), a `shape` and `place` (used by `studio/adapt.py`), tags, hashtags and
    `localizations` (de, fr, es, it, pt titles and descriptions, each ending with the fiction/AI line).
 
 ## Quality gate

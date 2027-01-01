@@ -9,7 +9,7 @@ links to other channels, in files, commits, titles, descriptions, tags or transl
 | `jelly/kit.py` | canvas (1080x1920, 30 fps), text layer, sound synth, render to mp4 |
 | `jelly/kit2.py` | the see-through gumdrop jelly (`jelly2`), faces, camera with parallax, droplets, light |
 | `jelly/s_*.py` | one short each: `scene(t)`, `sound(path)`, `END`, `META` |
-| `queue.json` | shorts in order; `shape` and `place` feed the learning; `ready: true` only after the owner's yes |
+| `queue.json` | shorts in order; `shape` and `place` feed the learning; `ready: true` only after the full check below |
 | `settings.json` | upload on/off, privacy, daily slots, shorts per run |
 | `studio/make.py`, `studio/upload.py` | render one short; upload it private with a publish time (state in `published.json`) |
 | `studio/stats.py`, `studio/adapt.py` | read-only numbers every 6 hours; which shapes, places and hours do best |
@@ -29,5 +29,6 @@ links to other channels, in files, commits, titles, descriptions, tags or transl
 10. No held ending: after the twist, at most about 1.5 seconds on a still shot with a label. Keep something moving or cut.
 
 ## Publishing
-The owner sees every batch (titles, descriptions, times) and says yes before `ready` is set. Then a push to `main`
-uploads them. After each upload, check `published.json` for the id and `public_at`.
+The owner gave a standing yes for everything to the end of 2027: no list to approve, no question to ask. What decides is
+the quality gate: `ready: true` only for a short that was rendered and looked at from start to end. Then a push to `main`
+uploads them, a few at a time (YouTube took 10 in one day from this new channel, then refused; the daily run goes on). After each upload, check `published.json` for the id and `public_at`.

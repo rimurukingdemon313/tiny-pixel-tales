@@ -1,8 +1,7 @@
 # Stock of shorts (target: about 100, then keep going)
 
 Made in batches of ten: ideas first, then built, watched start to end against the quality gate in CLAUDE.md,
-fixed or dropped. A batch goes out only after the owner's yes to its titles. Status: idea > built > checked >
-approved > scheduled > public.
+fixed or dropped. Status: idea > built > checked > scheduled > public.
 
 | # | Slug | Shape | Place | Title | Status |
 |---|---|---|---|---|---|
@@ -11,13 +10,13 @@ approved > scheduled > public.
 | 3 | five-ways-in | tries | garden | He tried 5 ways in. The 5th is embarrassing 😂 | scheduled Jan 1 |
 | 4 | dont-look-down | walk | city | Don't look down... wait for the ending 🏙️ | scheduled Jan 1 |
 | 5 | which-door | rounds | haunted house | Which door is safe? The ending flips it 👻 | scheduled Jan 1 |
-| 6 | whats-in-the-box | nested | party | What's in the box? The last one is tiny... 🎁 | checked, waiting for yes |
-| 7 | copy-me | mirror | bathroom | His reflection is 0.5 seconds late... 🪞 | checked, waiting for yes |
-| 8 | shark-tank | suspense | pet shop | Shark in the fish tank?! Wait for it... 🦈 | checked, waiting for yes |
-| 9 | shh-dont-wake-him | stealth | bedroom | Shh... don't wake him 🐶 | checked, waiting for yes |
-| 10 | sugar-tower | tower | café | 10 sugar cubes for one strawberry 🍓 | checked, waiting for yes |
+| 6 | whats-in-the-box | nested | party | What's in the box? The last one is tiny... 🎁 | scheduled Jan 2 |
+| 7 | copy-me | mirror | bathroom | His reflection is 0.5 seconds late... 🪞 | scheduled Jan 2 |
+| 8 | shark-tank | suspense | pet shop | Shark in the fish tank?! Wait for it... 🦈 | scheduled Jan 2 |
+| 9 | shh-dont-wake-him | stealth | bedroom | Shh... don't wake him 🐶 | scheduled Jan 2 |
+| 10 | sugar-tower | tower | café | 10 sugar cubes for one strawberry 🍓 | scheduled Jan 2 |
 
-## Batch 2 (built and checked, waiting for the owner's yes)
+## Batch 2 (built and checked, ready)
 | # | Idea | Shape | Place |
 |---|---|---|---|
 | 11 | Will anyone pick him? 💙 (built: everyone gets picked, a tiny blue friend comes in through the mail slot) | heart | candy shop |
