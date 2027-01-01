@@ -5,7 +5,7 @@ at the end. Drawn and scored in code (cairo + numpy), rendered and published by 
 and says so in its description. Audience: everyone (not made for kids).
 
 - **Stop publishing:** set `"upload": false` in `settings.json` (or Actions > publish > Disable workflow).
-- **Times:** `slots_utc` in `settings.json` (13:10, 15:10, 17:10, 19:10, 21:10 UTC = US daytime, European evening).
+- **Times:** `slots_utc` in `settings.json` (ten a day, 11:10 to 01:10 UTC = US daytime and evening, European afternoon and evening).
   Each short goes up private and YouTube makes it public at its slot.
 - **What goes out:** entries in `queue.json` with `"ready": true`, only after the short was watched in full against the quality gate.
 - **Numbers:** `stats.json` (views, likes per short) and `channel.json` (the channel page as viewers see it), every 6 hours.

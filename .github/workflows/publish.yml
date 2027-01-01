@@ -1,10 +1,10 @@
 # Makes the ready shorts in queue.json and, when settings.json says "upload": true, uploads them.
 # Public uploads go up private and YouTube makes each one public at the next free slot in settings.json "slots_utc".
-# It runs once a day, and right away when settings.json or queue.json changes on main.
+# It runs three times a day (a run that YouTube refuses stops at once), and right away when settings.json or queue.json changes on main.
 name: publish
 on:
   schedule:
-    - cron: "20 11 * * *"
+    - cron: "20 7,11,19 * * *"
   push:
     branches: [main]
     paths: [settings.json, queue.json]
