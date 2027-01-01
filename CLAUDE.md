@@ -25,6 +25,7 @@ A YouTube channel of short jelly cartoons for viewers in the USA and Europe. Eve
 7. The ending is a real surprise and, where it can, runs back into the first frame.
 8. Nothing for small children only, nothing scary for its own sake, no real people, no copied characters, music or scripts.
 9. Render time stays under two minutes per short.
+10. No held ending: after the twist, at most about 1.5 seconds on a still shot with a label. Keep something moving or cut.
 
 ## Publishing
 The owner sees every batch (titles, descriptions, times) and says yes before `ready` is set. Then a push to `main`

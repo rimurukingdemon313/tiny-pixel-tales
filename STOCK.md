@@ -30,3 +30,17 @@ approved > scheduled > public.
 | 18 | 6 seconds to escape the freezer 🧊 (built: he lands in iced lemonade) | timer | freezer |
 | 19 | He just wants one friend ❄️ (built: a mitten outside draws a smiley back) | heart | winter window |
 | 20 | Hide from the robot vacuum! 🤖 (built: he ends up riding it) | hide and seek | living room |
+
+## Batch 3 ideas (21 to 30)
+| # | Idea | Shape | Place |
+|---|---|---|---|
+| 21 | Five balloons carry him over the desert; cactus, bird, wind pop them one by one; he lands on a birthday cake | descent countdown | desert sky |
+| 22 | He makes friends with his reflection in a puddle; the sun dries it up; then the rain comes back | heart | rainy street |
+| 23 | Which one is NOT a jelly? Five lookalikes, one is a bar of soap | guess | bathroom |
+| 24 | The magician's hat: he pulls out a rabbit, a dove, a bigger hat... then the magician | magic | stage |
+| 25 | Ten dominoes to ring a bell; the last domino is the cat's tail | chain reaction | playroom |
+| 26 | The elevator stops at every floor and every floor is stranger | rounds | hotel |
+| 27 | Tug of war with an ant army over one sugar cube | rivals | picnic |
+| 28 | Learning to ride a bike; the big jelly holding on let go long ago | heart | park path |
+| 29 | Five shots into a paper cup; the last one bounces off everything | tries | kitchen table |
+| 30 | The room keeps turning; up becomes down | physics trick | space station |
