@@ -27,10 +27,15 @@ def call(method, url, body=None, headers=None, ok=(200, 201)):
         raise RuntimeError(f"HTTP {e.code} from {urllib.parse.urlsplit(url).path}: {text[:600].decode(errors='replace')}") from None
 
 
+LIFE = {}
+
+
 def token():
     form = {"client_id": os.environ["YT_CLIENT_ID"].strip(), "client_secret": os.environ["YT_CLIENT_SECRET"].strip(),
             "refresh_token": os.environ["YT_REFRESH_TOKEN"].strip(), "grant_type": "refresh_token"}
-    return json.loads(call("POST", "https://oauth2.googleapis.com/token", urllib.parse.urlencode(form).encode())[2])["access_token"]
+    r = json.loads(call("POST", "https://oauth2.googleapis.com/token", urllib.parse.urlencode(form).encode())[2])
+    LIFE.update(fields=sorted(r), left=r.get("refresh_token_expires_in"))      # never the tokens themselves
+    return r["access_token"]
 
 
 def state():
@@ -173,6 +178,9 @@ if __name__ == "__main__":
                             headers={"Authorization": f"Bearer {t}"})[2])
         names = [c["snippet"]["title"] for c in r.get("items", [])]
         print("YouTube connection is alive. Channel:", ", ".join(names) or "none found")
+        left = LIFE.get("left")
+        print("Sign-in end date:", f"in {left / 86400:.1f} days (the Google project is probably still in Testing)" if left
+              else "none given by Google", "| answer fields:", ", ".join(LIFE["fields"]))
     elif sys.argv[1] == "next":
         print(next_slug())
     else:
