@@ -1,10 +1,9 @@
 # What wins, and why 
 
-Updated by hand after each batch from `stats.json` (ours) and other public shorts (another shorts channel, read only,
-copied by the stats workflow). When a short takes off, make more of the same KIND of idea in a new story: never the
+Updated by hand after each batch from `stats.json` and other public shorts we study. When a short takes off, make more of the same KIND of idea in a new story: never the
 same short again, never the same world, villain or twist.
 
-## another shorts channel, Jan 1 2027 (60 videos, median 1,197 views)
+## A paper-craft shorts channel we studied, Jan 1 2027 (60 videos, median 1,197 views)
 | Views | Short | Kind |
 |---|---|---|
 | 33,733 | Nobody uses the WHITE one | left-out little thing, feelings |

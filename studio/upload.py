@@ -1,4 +1,4 @@
-"""Upload a finished video to YouTube (adapted from the another shorts channel studio).
+"""Upload a finished video to YouTube.
 
     python studio/upload.py check        is the channel connection alive?
     python studio/upload.py <out_dir>    upload video.mp4 with meta.json

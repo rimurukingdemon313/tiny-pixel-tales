@@ -1,7 +1,8 @@
 # Tiny Jelly Tales: how this repository works
 
 A YouTube channel of short jelly cartoons for viewers in the USA and Europe. Everything public is in simple English.
-
+Keep everything public free of anything that points to who runs the channel: no names, emails, places, languages or
+links to other channels, in files, commits, titles, descriptions, tags or translations.
 
 | Piece | What it does |
 |---|---|
@@ -15,7 +16,7 @@ A YouTube channel of short jelly cartoons for viewers in the USA and Europe. Eve
 | `.github/workflows/publish.yml`, `stats.yml` | publish the ready queue; collect numbers |
 
 ## Quality gate (every short, before it enters the queue)
-1. Watch it start to end, then look at a contact sheet of at least 30 frames. Compare with a strong another shorts channel short.
+1. Watch it start to end, then look at a contact sheet of at least 30 frames. Compare with our best shorts so far.
 2. The goal or question is on screen in the first second. Something changes at least every second.
 3. A new world, villain, shape and opening: never repeat the previous five shorts in any of the four.
    Shapes so far: chase, guess, tries, walk, rounds, nested, mirror, suspense, stealth.

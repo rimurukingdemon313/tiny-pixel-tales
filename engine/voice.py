@@ -1,4 +1,4 @@
-"""The narrator: Kokoro, a free open voice (the one another shorts channel's old documentaries used).
+"""The narrator: Kokoro, a free open voice.
 
 narrate(lines) turns [(words, feeling), ...] into one track at 44.1 kHz and the start and end
 of every line, so pictures and captions follow the real voice."""
