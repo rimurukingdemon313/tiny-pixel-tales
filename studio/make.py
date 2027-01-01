@@ -35,7 +35,7 @@ def make(slug, out):
     if e.get("engine") == "jelly":
         disclosure = make_jelly(e, out)
         desc = e["description"].strip() + "\n\n" + disclosure + "\n\n" + " ".join(e.get("hashtags", ["#shorts"]))
-        meta = {"slug": slug, "kind": e["kind"], "title": e["title"], "description": desc, "tags": e.get("tags", []),
+        meta = {"slug": slug, "kind": e["kind"], "title": e["title"], "description": desc, "tags": e.get("tags", []), "localizations": e.get("localizations", {}),
                 "category": "1"}
         (out / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1))
         print("made", slug, "->", out / "video.mp4")
@@ -56,7 +56,7 @@ def make(slug, out):
                     "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart",
                     str(out / "video.mp4")], check=True)
     desc = e["description"].strip() + "\n\n" + DISCLOSURE + "\n\n" + " ".join(e.get("hashtags", ["#shorts", "#story", "#pixelart"]))
-    meta = {"slug": slug, "kind": e["kind"], "title": e["title"], "description": desc, "tags": e.get("tags", []),
+    meta = {"slug": slug, "kind": e["kind"], "title": e["title"], "description": desc, "tags": e.get("tags", []), "localizations": e.get("localizations", {}),
             "category": "1"}
     (out / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1))
     print("made", slug, "->", out / "video.mp4")

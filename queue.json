@@ -125,5 +125,241 @@
   ],
   "shape": "rounds",
   "place": "haunted"
+ },
+ {
+  "slug": "whats-in-the-box",
+  "engine": "jelly",
+  "module": "s_box",
+  "kind": "short",
+  "ready": false,
+  "shape": "nested",
+  "place": "party",
+  "title": "What's in the box? The last one is tiny... 🎁",
+  "description": "A gift inside a gift inside a gift. Keep opening. The smallest box has the biggest surprise.",
+  "tags": [
+   "jelly",
+   "gift box",
+   "birthday",
+   "surprise",
+   "funny animation",
+   "party",
+   "shorts"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#animation",
+   "#funny"
+  ],
+  "localizations": {
+   "de": {
+    "title": "Was ist in der Box? Die letzte ist winzig... 🎁",
+    "description": "Ein Geschenk in einem Geschenk in einem Geschenk. Weiter auspacken. Die kleinste Box hat die größte Überraschung.\n\nEine kurze erfundene Geschichte. Animation und Musik sind mit KI-Hilfe in Code gemacht.\n\n#shorts #animation #funny"
+   },
+   "fr": {
+    "title": "Qu'y a-t-il dans la boîte ? La dernière est minuscule... 🎁",
+    "description": "Un cadeau dans un cadeau dans un cadeau. Continue d'ouvrir. La plus petite boîte cache la plus grosse surprise.\n\nUne courte histoire inventée. L'animation et la musique sont faites en code avec l'aide de l'IA.\n\n#shorts #animation #funny"
+   },
+   "es": {
+    "title": "¿Qué hay en la caja? La última es diminuta... 🎁",
+    "description": "Un regalo dentro de un regalo dentro de un regalo. Sigue abriendo. La caja más pequeña trae la sorpresa más grande.\n\nUna historia corta de ficción. La animación y la música están hechas en código con ayuda de IA.\n\n#shorts #animation #funny"
+   },
+   "it": {
+    "title": "Cosa c'è nella scatola? L'ultima è minuscola... 🎁",
+    "description": "Un regalo dentro un regalo dentro un regalo. Continua ad aprire. La scatola più piccola ha la sorpresa più grande.\n\nUna breve storia di fantasia. Animazione e musica sono fatte in codice con l'aiuto dell'IA.\n\n#shorts #animation #funny"
+   },
+   "pt": {
+    "title": "O que tem na caixa? A última é minúscula... 🎁",
+    "description": "Um presente dentro de um presente dentro de um presente. Continue abrindo. A menor caixa tem a maior surpresa.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #funny"
+   }
+  }
+ },
+ {
+  "slug": "copy-me",
+  "engine": "jelly",
+  "module": "s_mirror",
+  "kind": "short",
+  "ready": false,
+  "shape": "mirror",
+  "place": "bathroom",
+  "title": "His reflection is 0.5 seconds late... 🪞",
+  "description": "He makes faces at the mirror. The mirror makes faces back. Then it stops copying him.",
+  "tags": [
+   "jelly",
+   "mirror",
+   "reflection",
+   "creepy cute",
+   "funny animation",
+   "twist ending",
+   "shorts"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#animation",
+   "#funny"
+  ],
+  "localizations": {
+   "de": {
+    "title": "Sein Spiegelbild ist 0,5 Sekunden zu spät... 🪞",
+    "description": "Er schneidet Grimassen vor dem Spiegel. Der Spiegel macht mit. Dann hört er auf, ihn nachzumachen.\n\nEine kurze erfundene Geschichte. Animation und Musik sind mit KI-Hilfe in Code gemacht.\n\n#shorts #animation #funny"
+   },
+   "fr": {
+    "title": "Son reflet a 0,5 seconde de retard... 🪞",
+    "description": "Il fait des grimaces au miroir. Le miroir lui répond. Puis il arrête de l'imiter.\n\nUne courte histoire inventée. L'animation et la musique sont faites en code avec l'aide de l'IA.\n\n#shorts #animation #funny"
+   },
+   "es": {
+    "title": "Su reflejo va 0,5 segundos tarde... 🪞",
+    "description": "Hace muecas al espejo. El espejo se las devuelve. Luego deja de copiarle.\n\nUna historia corta de ficción. La animación y la música están hechas en código con ayuda de IA.\n\n#shorts #animation #funny"
+   },
+   "it": {
+    "title": "Il suo riflesso è in ritardo di 0,5 secondi... 🪞",
+    "description": "Fa le smorfie allo specchio. Lo specchio le rifà. Poi smette di copiarlo.\n\nUna breve storia di fantasia. Animazione e musica sono fatte in codice con l'aiuto dell'IA.\n\n#shorts #animation #funny"
+   },
+   "pt": {
+    "title": "O reflexo dele está 0,5 segundo atrasado... 🪞",
+    "description": "Ele faz caretas para o espelho. O espelho faz de volta. Até que para de copiá-lo.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #funny"
+   }
+  }
+ },
+ {
+  "slug": "shark-tank",
+  "engine": "jelly",
+  "module": "s_tank",
+  "kind": "short",
+  "ready": false,
+  "shape": "suspense",
+  "place": "pet shop",
+  "title": "Shark in the fish tank?! Wait for it... 🦈",
+  "description": "A fin is circling. Mint hides. Then the fin comes out of the weeds... and that's not even the twist.",
+  "tags": [
+   "jelly",
+   "shark",
+   "fish tank",
+   "goldfish",
+   "twist ending",
+   "funny animation",
+   "shorts"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#animation",
+   "#funny"
+  ],
+  "localizations": {
+   "de": {
+    "title": "Ein Hai im Aquarium?! Warte ab... 🦈",
+    "description": "Eine Flosse kreist. Mint versteckt sich. Dann kommt die Flosse aus dem Seegras... und das ist noch nicht mal die Wendung.\n\nEine kurze erfundene Geschichte. Animation und Musik sind mit KI-Hilfe in Code gemacht.\n\n#shorts #animation #funny"
+   },
+   "fr": {
+    "title": "Un requin dans l'aquarium ?! Attends la fin... 🦈",
+    "description": "Un aileron tourne. Mint se cache. Puis l'aileron sort des algues... et ce n'est même pas la surprise.\n\nUne courte histoire inventée. L'animation et la musique sont faites en code avec l'aide de l'IA.\n\n#shorts #animation #funny"
+   },
+   "es": {
+    "title": "¿¡Un tiburón en la pecera!? Espera... 🦈",
+    "description": "Una aleta da vueltas. Mint se esconde. Luego la aleta sale de las algas... y ese ni siquiera es el giro.\n\nUna historia corta de ficción. La animación y la música están hechas en código con ayuda de IA.\n\n#shorts #animation #funny"
+   },
+   "it": {
+    "title": "Uno squalo nell'acquario?! Aspetta... 🦈",
+    "description": "Una pinna gira in tondo. Mint si nasconde. Poi la pinna esce dalle alghe... e non è nemmeno quella la sorpresa.\n\nUna breve storia di fantasia. Animazione e musica sono fatte in codice con l'aiuto dell'IA.\n\n#shorts #animation #funny"
+   },
+   "pt": {
+    "title": "Tubarão no aquário?! Espera só... 🦈",
+    "description": "Uma barbatana está rondando. Mint se esconde. Então a barbatana sai das algas... e essa nem é a reviravolta.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #funny"
+   }
+  }
+ },
+ {
+  "slug": "shh-dont-wake-him",
+  "engine": "jelly",
+  "module": "s_shh",
+  "kind": "short",
+  "ready": false,
+  "shape": "stealth",
+  "place": "bedroom",
+  "title": "Shh... don't wake him 🐶",
+  "description": "One cookie. One giant sleeping dog. Every step is a little too squishy.",
+  "tags": [
+   "jelly",
+   "sneaking",
+   "sleeping dog",
+   "stealth",
+   "funny animation",
+   "twist ending",
+   "shorts"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#animation",
+   "#funny"
+  ],
+  "localizations": {
+   "de": {
+    "title": "Psst... weck ihn nicht auf 🐶",
+    "description": "Ein Keks. Ein riesiger schlafender Hund. Jeder Schritt ist ein bisschen zu quietschig.\n\nEine kurze erfundene Geschichte. Animation und Musik sind mit KI-Hilfe in Code gemacht.\n\n#shorts #animation #funny"
+   },
+   "fr": {
+    "title": "Chut... ne le réveille pas 🐶",
+    "description": "Un cookie. Un chien géant qui dort. Chaque pas fait un peu trop de bruit.\n\nUne courte histoire inventée. L'animation et la musique sont faites en code avec l'aide de l'IA.\n\n#shorts #animation #funny"
+   },
+   "es": {
+    "title": "Shh... no lo despiertes 🐶",
+    "description": "Una galleta. Un perro gigante dormido. Cada paso suena un poco demasiado.\n\nUna historia corta de ficción. La animación y la música están hechas en código con ayuda de IA.\n\n#shorts #animation #funny"
+   },
+   "it": {
+    "title": "Shh... non svegliarlo 🐶",
+    "description": "Un biscotto. Un cane gigante che dorme. Ogni passo è un po' troppo rumoroso.\n\nUna breve storia di fantasia. Animazione e musica sono fatte in codice con l'aiuto dell'IA.\n\n#shorts #animation #funny"
+   },
+   "pt": {
+    "title": "Shh... não acorda ele 🐶",
+    "description": "Um biscoito. Um cachorro gigante dormindo. Cada passo faz um pouco de barulho demais.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #funny"
+   }
+  }
+ },
+ {
+  "slug": "sugar-tower",
+  "engine": "jelly",
+  "module": "s_stack",
+  "kind": "short",
+  "ready": false,
+  "shape": "tower",
+  "place": "cafe",
+  "title": "10 sugar cubes for one strawberry 🍓",
+  "description": "Mint stacks sugar cubes to reach the strawberry on top of the cake. Ten to go. Nobody told him whose table it is.",
+  "tags": [
+   "jelly",
+   "strawberry",
+   "sugar cubes",
+   "cake",
+   "coffee",
+   "twist ending",
+   "funny animation",
+   "shorts"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#animation",
+   "#funny"
+  ],
+  "localizations": {
+   "de": {
+    "title": "10 Zuckerwürfel für eine Erdbeere 🍓",
+    "description": "Mint stapelt Zuckerwürfel, um die Erdbeere oben auf der Torte zu erreichen. Noch zehn. Keiner hat ihm gesagt, wessen Tisch das ist.\n\nEine kurze erfundene Geschichte. Animation und Musik sind mit KI-Hilfe in Code gemacht.\n\n#shorts #animation #funny"
+   },
+   "fr": {
+    "title": "10 sucres pour une fraise 🍓",
+    "description": "Mint empile des sucres pour atteindre la fraise en haut du gâteau. Encore dix. Personne ne lui a dit à qui était cette table.\n\nUne courte histoire inventée. L'animation et la musique sont faites en code avec l'aide de l'IA.\n\n#shorts #animation #funny"
+   },
+   "es": {
+    "title": "10 terrones de azúcar por una fresa 🍓",
+    "description": "Mint apila terrones de azúcar para llegar a la fresa de la tarta. Faltan diez. Nadie le dijo de quién es la mesa.\n\nUna historia corta de ficción. La animación y la música están hechas en código con ayuda de IA.\n\n#shorts #animation #funny"
+   },
+   "it": {
+    "title": "10 zollette per una fragola 🍓",
+    "description": "Mint impila zollette di zucchero per arrivare alla fragola in cima alla torta. Ne mancano dieci. Nessuno gli ha detto di chi è il tavolo.\n\nUna breve storia di fantasia. Animazione e musica sono fatte in codice con l'aiuto dell'IA.\n\n#shorts #animation #funny"
+   },
+   "pt": {
+    "title": "10 cubos de açúcar por um morango 🍓",
+    "description": "Mint empilha cubos de açúcar para alcançar o morango no topo do bolo. Faltam dez. Ninguém contou de quem é a mesa.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #funny"
+   }
+  }
  }
 ]

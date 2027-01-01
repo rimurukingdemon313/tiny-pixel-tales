@@ -133,7 +133,9 @@ def main(out):
     body = json.dumps({
         "snippet": {"title": meta["title"], "description": meta["description"], "tags": meta["tags"],
                     "categoryId": meta.get("category", "1"), "defaultLanguage": "en", "defaultAudioLanguage": "en"},
-        "status": {"privacyStatus": privacy, "selfDeclaredMadeForKids": False, "license": "youtube"}}).encode()
+        "status": {"privacyStatus": privacy, "selfDeclaredMadeForKids": False, "license": "youtube"},
+        **({"localizations": meta["localizations"]} if meta.get("localizations") else {})}).encode()
+    parts = "snippet,status" + (",localizations" if meta.get("localizations") else "")
     video = out / "video.mp4"
     goes = None
     if privacy == "public":                  # YouTube makes it public at the slot
@@ -142,7 +144,7 @@ def main(out):
     s[meta["slug"]] = {"status": "uploading", "at": time.strftime("%Y-%m-%dT%H:%MZ", time.gmtime())}
     save(s)
     try:
-        head = call("POST", f"{API}/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status", body,
+        head = call("POST", f"{API}/upload/youtube/v3/videos?uploadType=resumable&part={parts}", body,
                     {**auth, "Content-Type": "application/json; charset=UTF-8", "X-Upload-Content-Type": "video/mp4",
                      "X-Upload-Content-Length": str(video.stat().st_size)})[1]
     except RuntimeError as exc:  # refused at the door: nothing was sent, so it can go out later

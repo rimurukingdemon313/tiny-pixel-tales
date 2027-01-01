@@ -1,0 +1,32 @@
+# Stock of shorts (target: about 100, then keep going)
+
+Made in batches of ten: ideas first, then built, watched start to end against the quality gate in CLAUDE.md,
+fixed or dropped. A batch goes out only after the owner's yes to its titles. Status: idea > built > checked >
+approved > scheduled > public.
+
+| # | Slug | Shape | Place | Title | Status |
+|---|---|---|---|---|---|
+| 1 | toast-chase | chase | kitchen | The toast wants his jelly 🍞 | scheduled Jan 1 |
+| 2 | where-is-pinky | guess | beach | Where is Pinky? Follow the right bucket 🐚 | scheduled Jan 1 |
+| 3 | five-ways-in | tries | garden | He tried 5 ways in. The 5th is embarrassing 😂 | scheduled Jan 1 |
+| 4 | dont-look-down | walk | city | Don't look down... wait for the ending 🏙️ | scheduled Jan 1 |
+| 5 | which-door | rounds | haunted house | Which door is safe? The ending flips it 👻 | scheduled Jan 1 |
+| 6 | whats-in-the-box | nested | party | What's in the box? The last one is tiny... 🎁 | checked, waiting for yes |
+| 7 | copy-me | mirror | bathroom | His reflection is 0.5 seconds late... 🪞 | checked, waiting for yes |
+| 8 | shark-tank | suspense | pet shop | Shark in the fish tank?! Wait for it... 🦈 | checked, waiting for yes |
+| 9 | shh-dont-wake-him | stealth | bedroom | Shh... don't wake him 🐶 | checked, waiting for yes |
+| 10 | sugar-tower | tower | café | 10 sugar cubes for one strawberry 🍓 | checked, waiting for yes |
+
+## Batch 2 ideas (next ten)
+| # | Idea | Shape | Place |
+|---|---|---|---|
+| 11 | Nobody picks the blue jelly at the candy shop... until a kid does | heart | candy shop |
+| 12 | Will he find the other half of his heart-shaped jelly? | heart | fridge |
+| 13 | Tiny heist: steal one gummy bear past a laser grid of toothpicks | heist | bakery at night |
+| 14 | Rival jellies race down a rainy window | race | window |
+| 15 | Impossible choice: red button or blue button, both wrong | choice | lab |
+| 16 | He plays the piano keys by jumping; the last note is a burp | music | music room |
+| 17 | Optical trick: is the jelly big or the room tiny? | illusion | dollhouse |
+| 18 | Too cold to move: thaw before the freezer door shuts | timer | freezer |
+| 19 | Lonely snowman jelly on a winter window wants a friend | heart | winter window |
+| 20 | Hide and seek with a vacuum cleaner | hide and seek | living room |
