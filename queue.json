@@ -794,5 +794,54 @@
     "description": "Um quarto aconchegante, do tamanho dele. Mas o relógio, a porta e a janela não batem. Você acha as três antes dele?\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #puzzle"
    }
   }
+ },
+ {
+  "slug": "waited-all-day",
+  "engine": "jelly",
+  "module": "s_wait",
+  "kind": "short",
+  "ready": false,
+  "shape": "heart",
+  "place": "park",
+  "title": "He waited all day for his best friend 🐌",
+  "description": "Two lollipops. One bench. Morning, rain, sunset, night. He keeps waiting. His best friend is on the way... slowly.",
+  "tags": [
+   "jelly",
+   "friendship",
+   "waiting",
+   "snail",
+   "wholesome",
+   "cute",
+   "park",
+   "animation",
+   "shorts"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#animation",
+   "#cute"
+  ],
+  "localizations": {
+   "de": {
+    "title": "Er hat den ganzen Tag auf seinen besten Freund gewartet 🐌",
+    "description": "Zwei Lutscher. Eine Bank. Morgen, Regen, Sonnenuntergang, Nacht. Er wartet weiter. Sein bester Freund ist unterwegs... langsam.\n\nEine kurze erfundene Geschichte. Animation und Musik sind mit KI-Hilfe in Code gemacht.\n\n#shorts #animation #cute"
+   },
+   "fr": {
+    "title": "Il a attendu son meilleur ami toute la journée 🐌",
+    "description": "Deux sucettes. Un banc. Le matin, la pluie, le coucher du soleil, la nuit. Il attend encore. Son meilleur ami arrive... lentement.\n\nUne courte histoire inventée. L'animation et la musique sont faites en code avec l'aide de l'IA.\n\n#shorts #animation #cute"
+   },
+   "es": {
+    "title": "Esperó todo el día a su mejor amigo 🐌",
+    "description": "Dos piruletas. Un banco. Mañana, lluvia, atardecer, noche. Sigue esperando. Su mejor amigo está en camino... despacito.\n\nUna historia corta de ficción. La animación y la música están hechas en código con ayuda de IA.\n\n#shorts #animation #cute"
+   },
+   "it": {
+    "title": "Ha aspettato tutto il giorno il suo migliore amico 🐌",
+    "description": "Due lecca-lecca. Una panchina. Mattina, pioggia, tramonto, notte. Lui aspetta ancora. Il suo migliore amico sta arrivando... piano piano.\n\nUna breve storia di fantasia. Animazione e musica sono fatte in codice con l'aiuto dell'IA.\n\n#shorts #animation #cute"
+   },
+   "pt": {
+    "title": "Ele esperou o dia todo pelo melhor amigo 🐌",
+    "description": "Dois pirulitos. Um banco. Manhã, chuva, pôr do sol, noite. Ele continua esperando. O melhor amigo está a caminho... devagar.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #cute"
+   }
+  }
  }
 ]

@@ -17,11 +17,11 @@ approved > scheduled > public.
 | 9 | shh-dont-wake-him | stealth | bedroom | Shh... don't wake him 🐶 | checked, waiting for yes |
 | 10 | sugar-tower | tower | café | 10 sugar cubes for one strawberry 🍓 | checked, waiting for yes |
 
-## Batch 2 ideas (next ten)
+## Batch 2 (built and checked, waiting for the owner's yes)
 | # | Idea | Shape | Place |
 |---|---|---|---|
 | 11 | Will anyone pick him? 💙 (built: everyone gets picked, a tiny blue friend comes in through the mail slot) | heart | candy shop |
-| 12 | Will he find the other half of his heart-shaped jelly? | heart | fridge |
+| 12 | He waited all day for his best friend 🐌 (built: the friend is a snail) | heart | park |
 | 13 | The gummy heist: 4 lasers, 1 bear 🐻 (built: the 5th laser is the cat's toy) | heist | bakery at night |
 | 14 | Raindrop race: first to the bottom wins 🌧️ (built: the car is in a car wash) | race | car window |
 | 15 | Red or blue? Both are a trap... 🔴🔵 (built: he presses both) | choice | lab |
