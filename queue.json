@@ -458,5 +458,53 @@
     "description": "Meia-noite na padaria. Quatro raios vermelhos entre Mint e o último ursinho de goma. Ele tem um plano para cada um. Não para o quinto.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #funny"
    }
   }
+ },
+ {
+  "slug": "raindrop-race",
+  "engine": "jelly",
+  "module": "s_race",
+  "kind": "short",
+  "ready": false,
+  "shape": "race",
+  "place": "car window",
+  "title": "Raindrop race: first to the bottom wins 🌧️",
+  "description": "Two jellies, one rainy window, one rule. It's close. Then they find out where the car is parked.",
+  "tags": [
+   "jelly",
+   "race",
+   "rain",
+   "raindrops",
+   "car wash",
+   "twist ending",
+   "funny animation",
+   "shorts"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#animation",
+   "#funny"
+  ],
+  "localizations": {
+   "de": {
+    "title": "Regentropfen-Rennen: wer zuerst unten ist, gewinnt 🌧️",
+    "description": "Zwei Gummis, ein verregnetes Fenster, eine Regel. Es wird knapp. Dann merken sie, wo das Auto steht.\n\nEine kurze erfundene Geschichte. Animation und Musik sind mit KI-Hilfe in Code gemacht.\n\n#shorts #animation #funny"
+   },
+   "fr": {
+    "title": "Course de gouttes : le premier en bas gagne 🌧️",
+    "description": "Deux bonbons, une vitre sous la pluie, une seule règle. C'est serré. Puis ils découvrent où la voiture est garée.\n\nUne courte histoire inventée. L'animation et la musique sont faites en code avec l'aide de l'IA.\n\n#shorts #animation #funny"
+   },
+   "es": {
+    "title": "Carrera de gotas: el primero en llegar abajo gana 🌧️",
+    "description": "Dos gominolas, una ventana con lluvia, una regla. Está reñido. Luego descubren dónde está aparcado el coche.\n\nUna historia corta de ficción. La animación y la música están hechas en código con ayuda de IA.\n\n#shorts #animation #funny"
+   },
+   "it": {
+    "title": "Gara di gocce: chi arriva primo in fondo vince 🌧️",
+    "description": "Due caramelle, un finestrino sotto la pioggia, una regola. È un testa a testa. Poi scoprono dov'è parcheggiata l'auto.\n\nUna breve storia di fantasia. Animazione e musica sono fatte in codice con l'aiuto dell'IA.\n\n#shorts #animation #funny"
+   },
+   "pt": {
+    "title": "Corrida de gotas: quem chegar primeiro embaixo ganha 🌧️",
+    "description": "Duas balas, uma janela com chuva, uma regra. Está apertado. Até que descobrem onde o carro está estacionado.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #funny"
+   }
+  }
  }
 ]
