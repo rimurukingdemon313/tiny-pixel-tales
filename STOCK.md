@@ -38,7 +38,7 @@ approved > scheduled > public.
 | 22 | His only friend was a puddle 💧 (built: a real friend arrives in the rain) | heart | rainy street |
 | 23 | Which one is NOT a jelly? 🧼 (built: and one is a frog) | guess | bathroom |
 | 24 | The magician's hat: he pulls out a rabbit, a dove, a bigger hat... then the magician | magic | stage |
-| 25 | Ten dominoes to ring a bell; the last domino is the cat's tail | chain reaction | playroom |
+| 25 | 10 dominoes to ring the bell 🔔 (built: he fills the gap, the cat rings it) | chain reaction | playroom |
 | 26 | The elevator stops at every floor and every floor is stranger | rounds | hotel |
 | 27 | Tug of war with an ant army over one sugar cube | rivals | picnic |
 | 28 | Learning to ride a bike; the big jelly holding on let go long ago | heart | park path |

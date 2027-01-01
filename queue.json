@@ -990,5 +990,54 @@
     "description": "Cinco bolinhas verdes. Uma é um sabonete. Mint cutuca para descobrir. Você tem três segundos para adivinhar antes.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #puzzle"
    }
   }
+ },
+ {
+  "slug": "ten-dominoes",
+  "engine": "jelly",
+  "module": "s_domino",
+  "kind": "short",
+  "ready": false,
+  "shape": "chain reaction",
+  "place": "playroom",
+  "title": "10 dominoes to ring the bell 🔔 (he becomes one)",
+  "description": "Ten dominoes, one bell. The gap at seven is too wide. So Mint does what any jelly would do.",
+  "tags": [
+   "jelly",
+   "dominoes",
+   "chain reaction",
+   "satisfying",
+   "cat",
+   "playroom",
+   "twist ending",
+   "funny animation",
+   "shorts"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#animation",
+   "#satisfying"
+  ],
+  "localizations": {
+   "de": {
+    "title": "10 Dominosteine für die Glocke 🔔 (er wird selbst einer)",
+    "description": "Zehn Dominosteine, eine Glocke. Die Lücke bei sieben ist zu groß. Also macht Mint, was jedes Gummi tun würde.\n\nEine kurze erfundene Geschichte. Animation und Musik sind mit KI-Hilfe in Code gemacht.\n\n#shorts #animation #satisfying"
+   },
+   "fr": {
+    "title": "10 dominos pour sonner la cloche 🔔 (il en devient un)",
+    "description": "Dix dominos, une cloche. L'espace au numéro sept est trop grand. Alors Mint fait ce que ferait n'importe quel bonbon.\n\nUne courte histoire inventée. L'animation et la musique sont faites en code avec l'aide de l'IA.\n\n#shorts #animation #satisfying"
+   },
+   "es": {
+    "title": "10 fichas de dominó para tocar la campana 🔔 (él se vuelve una)",
+    "description": "Diez fichas, una campana. El hueco en la siete es demasiado grande. Así que Mint hace lo que haría cualquier gominola.\n\nUna historia corta de ficción. La animación y la música están hechas en código con ayuda de IA.\n\n#shorts #animation #satisfying"
+   },
+   "it": {
+    "title": "10 tessere del domino per suonare la campana 🔔 (lui diventa una)",
+    "description": "Dieci tessere, una campana. Lo spazio al numero sette è troppo grande. Così Mint fa quello che farebbe qualsiasi caramella.\n\nUna breve storia di fantasia. Animazione e musica sono fatte in codice con l'aiuto dell'IA.\n\n#shorts #animation #satisfying"
+   },
+   "pt": {
+    "title": "10 dominós para tocar o sino 🔔 (ele vira um)",
+    "description": "Dez dominós, um sino. O espaço no sete é grande demais. Então Mint faz o que qualquer bala faria.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #satisfying"
+   }
+  }
  }
 ]
