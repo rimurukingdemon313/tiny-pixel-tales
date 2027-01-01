@@ -29,6 +29,6 @@ links to other channels, in files, commits, titles, descriptions, tags or transl
 10. No held ending: after the twist, at most about 1.5 seconds on a still shot with a label. Keep something moving or cut.
 
 ## Publishing
-The owner gave a standing yes for everything to the end of 2027: no list to approve, no question to ask. What decides is
+The owner gave a standing yes for everything, with no end date: no list to approve, no question to ask. What decides is
 the quality gate: `ready: true` only for a short that was rendered and looked at from start to end. Then a push to `main`
 uploads them, a few at a time (YouTube took 10 in one day from this new channel, then refused; the daily run goes on). After each upload, check `published.json` for the id and `public_at`.
