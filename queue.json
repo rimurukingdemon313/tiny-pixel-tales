@@ -2271,5 +2271,260 @@
    }
   },
   "built": "2027-01-01"
+ },
+ {
+  "slug": "who-ate-the-cake",
+  "engine": "jelly",
+  "module": "s_cake",
+  "kind": "short",
+  "ready": true,
+  "shape": "whodunit",
+  "place": "party room",
+  "title": "Who ate the cake? 🍰 (the clue is there from the start)",
+  "description": "One empty plate, three suspects, one very serious detective. Did you see the clue in the first second?",
+  "tags": [
+   "jelly",
+   "who did it",
+   "detective",
+   "mystery",
+   "spot the clue",
+   "cake",
+   "guess",
+   "plot twist",
+   "funny animation",
+   "shorts"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#animation",
+   "#funny"
+  ],
+  "localizations": {
+   "de": {
+    "title": "Wer hat den Kuchen gegessen? 🍰 (der Hinweis ist von Anfang an da)",
+    "description": "Ein leerer Teller, drei Verdächtige, ein sehr ernster Detektiv. Hast du den Hinweis in der ersten Sekunde gesehen?\n\nEine kurze erfundene Geschichte. Animation und Musik sind mit KI-Hilfe in Code gemacht.\n\n#shorts #animation #funny"
+   },
+   "fr": {
+    "title": "Qui a mangé le gâteau ? 🍰 (l'indice est là dès le début)",
+    "description": "Une assiette vide, trois suspects, un détective très sérieux. As-tu vu l'indice dès la première seconde ?\n\nUne courte histoire inventée. L'animation et la musique sont faites en code avec l'aide de l'IA.\n\n#shorts #animation #funny"
+   },
+   "es": {
+    "title": "¿Quién se comió el pastel? 🍰 (la pista está desde el principio)",
+    "description": "Un plato vacío, tres sospechosos, un detective muy serio. ¿Viste la pista en el primer segundo?\n\nUna historia corta de ficción. La animación y la música están hechas en código con ayuda de IA.\n\n#shorts #animation #funny"
+   },
+   "it": {
+    "title": "Chi ha mangiato la torta? 🍰 (l'indizio c'è dall'inizio)",
+    "description": "Un piatto vuoto, tre sospettati, un detective molto serio. Hai visto l'indizio nel primo secondo?\n\nUna breve storia di fantasia. Animazione e musica sono fatte in codice con l'aiuto dell'IA.\n\n#shorts #animation #funny"
+   },
+   "pt": {
+    "title": "Quem comeu o bolo? 🍰 (a pista está lá desde o começo)",
+    "description": "Um prato vazio, três suspeitos, um detetive muito sério. Você viu a pista no primeiro segundo?\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #funny"
+   }
+  },
+  "built": "2027-01-01"
+ },
+ {
+  "slug": "ten-second-robot",
+  "engine": "jelly",
+  "module": "s_robot",
+  "kind": "short",
+  "ready": true,
+  "shape": "care that runs out and comes back",
+  "place": "scrapyard",
+  "title": "His best friend only works for 10 seconds 🤖 (so he...)",
+  "description": "He found a little robot that stops every ten seconds. So he winds it up again. And again. Until he can't.",
+  "tags": [
+   "jelly",
+   "robot",
+   "friendship",
+   "wind up toy",
+   "heartwarming",
+   "wholesome",
+   "emotional",
+   "best friend",
+   "animation",
+   "shorts"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#animation",
+   "#cute"
+  ],
+  "localizations": {
+   "de": {
+    "title": "Sein bester Freund läuft nur 10 Sekunden 🤖 (also...)",
+    "description": "Er findet einen kleinen Roboter, der alle zehn Sekunden stehen bleibt. Also zieht er ihn wieder auf. Und wieder. Bis er nicht mehr kann.\n\nEine kurze erfundene Geschichte. Animation und Musik sind mit KI-Hilfe in Code gemacht.\n\n#shorts #animation #cute"
+   },
+   "fr": {
+    "title": "Son meilleur ami ne marche que 10 secondes 🤖 (alors...)",
+    "description": "Il trouve un petit robot qui s'arrête toutes les dix secondes. Alors il le remonte. Encore. Et encore. Jusqu'à ne plus pouvoir.\n\nUne courte histoire inventée. L'animation et la musique sont faites en code avec l'aide de l'IA.\n\n#shorts #animation #cute"
+   },
+   "es": {
+    "title": "Su mejor amigo solo funciona 10 segundos 🤖 (así que...)",
+    "description": "Encontró un pequeño robot que se para cada diez segundos. Así que le da cuerda otra vez. Y otra. Hasta que ya no puede más.\n\nUna historia corta de ficción. La animación y la música están hechas en código con ayuda de IA.\n\n#shorts #animation #cute"
+   },
+   "it": {
+    "title": "Il suo migliore amico funziona solo 10 secondi 🤖 (così...)",
+    "description": "Ha trovato un piccolo robot che si ferma ogni dieci secondi. Così lo ricarica. Ancora. E ancora. Finché non ce la fa più.\n\nUna breve storia di fantasia. Animazione e musica sono fatte in codice con l'aiuto dell'IA.\n\n#shorts #animation #cute"
+   },
+   "pt": {
+    "title": "O melhor amigo dele só funciona por 10 segundos 🤖 (então...)",
+    "description": "Ele achou um robozinho que para a cada dez segundos. Então dá corda de novo. E de novo. Até não aguentar mais.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #cute"
+   }
+  },
+  "built": "2027-01-01"
+ },
+ {
+  "slug": "strange-forest",
+  "engine": "jelly",
+  "module": "s_forest",
+  "kind": "short",
+  "ready": true,
+  "shape": "zoom out",
+  "place": "salad forest",
+  "title": "Something is wrong with this forest 🌳 (zoom out)",
+  "description": "Round trees. Red boulders. Rain that smells like lemon. Can you guess where he is before the camera goes up?",
+  "tags": [
+   "jelly",
+   "zoom out",
+   "illusion",
+   "guess where",
+   "forest",
+   "optical illusion",
+   "plot twist",
+   "unexpected",
+   "funny animation",
+   "shorts"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#animation",
+   "#funny"
+  ],
+  "localizations": {
+   "de": {
+    "title": "Mit diesem Wald stimmt etwas nicht 🌳 (rauszoomen)",
+    "description": "Runde Bäume. Rote Felsen. Regen, der nach Zitrone riecht. Errätst du, wo er ist, bevor die Kamera hochfährt?\n\nEine kurze erfundene Geschichte. Animation und Musik sind mit KI-Hilfe in Code gemacht.\n\n#shorts #animation #funny"
+   },
+   "fr": {
+    "title": "Cette forêt est bizarre 🌳 (dézoome)",
+    "description": "Des arbres ronds. Des rochers rouges. Une pluie qui sent le citron. Devines-tu où il est avant que la caméra monte ?\n\nUne courte histoire inventée. L'animation et la musique sont faites en code avec l'aide de l'IA.\n\n#shorts #animation #funny"
+   },
+   "es": {
+    "title": "Algo raro pasa en este bosque 🌳 (aleja la cámara)",
+    "description": "Árboles redondos. Rocas rojas. Lluvia que huele a limón. ¿Adivinas dónde está antes de que suba la cámara?\n\nUna historia corta de ficción. La animación y la música están hechas en código con ayuda de IA.\n\n#shorts #animation #funny"
+   },
+   "it": {
+    "title": "C'è qualcosa di strano in questa foresta 🌳 (allarga)",
+    "description": "Alberi tondi. Massi rossi. Pioggia che sa di limone. Indovini dov'è prima che la telecamera salga?\n\nUna breve storia di fantasia. Animazione e musica sono fatte in codice con l'aiuto dell'IA.\n\n#shorts #animation #funny"
+   },
+   "pt": {
+    "title": "Tem algo errado com esta floresta 🌳 (afaste a câmera)",
+    "description": "Árvores redondas. Pedras vermelhas. Chuva com cheiro de limão. Você adivinha onde ele está antes de a câmera subir?\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #funny"
+   }
+  },
+  "built": "2027-01-01"
+ },
+ {
+  "slug": "maze-10-seconds",
+  "engine": "jelly",
+  "module": "s_maze",
+  "kind": "short",
+  "ready": true,
+  "shape": "puzzle with a clock",
+  "place": "hedge maze",
+  "title": "Can you find the way out before him? 🌀 (10 seconds)",
+  "description": "A real maze. Ten seconds. Pause if you need to. He has his own way of solving it.",
+  "tags": [
+   "jelly",
+   "maze",
+   "puzzle",
+   "can you solve it",
+   "10 seconds",
+   "brain game",
+   "challenge",
+   "labyrinth",
+   "funny animation",
+   "shorts"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#animation",
+   "#funny"
+  ],
+  "localizations": {
+   "de": {
+    "title": "Findest du den Ausgang vor ihm? 🌀 (10 Sekunden)",
+    "description": "Ein echtes Labyrinth. Zehn Sekunden. Drück auf Pause, wenn du musst. Er hat seine eigene Lösung.\n\nEine kurze erfundene Geschichte. Animation und Musik sind mit KI-Hilfe in Code gemacht.\n\n#shorts #animation #funny"
+   },
+   "fr": {
+    "title": "Trouves-tu la sortie avant lui ? 🌀 (10 secondes)",
+    "description": "Un vrai labyrinthe. Dix secondes. Mets sur pause si besoin. Lui, il a sa propre méthode.\n\nUne courte histoire inventée. L'animation et la musique sont faites en code avec l'aide de l'IA.\n\n#shorts #animation #funny"
+   },
+   "es": {
+    "title": "¿Encuentras la salida antes que él? 🌀 (10 segundos)",
+    "description": "Un laberinto de verdad. Diez segundos. Pausa si lo necesitas. Él tiene su propia forma de resolverlo.\n\nUna historia corta de ficción. La animación y la música están hechas en código con ayuda de IA.\n\n#shorts #animation #funny"
+   },
+   "it": {
+    "title": "Trovi l'uscita prima di lui? 🌀 (10 secondi)",
+    "description": "Un vero labirinto. Dieci secondi. Metti in pausa se serve. Lui ha il suo modo di risolverlo.\n\nUna breve storia di fantasia. Animazione e musica sono fatte in codice con l'aiuto dell'IA.\n\n#shorts #animation #funny"
+   },
+   "pt": {
+    "title": "Você acha a saída antes dele? 🌀 (10 segundos)",
+    "description": "Um labirinto de verdade. Dez segundos. Pause se precisar. Ele tem o próprio jeito de resolver.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #funny"
+   }
+  },
+  "built": "2027-01-01"
+ },
+ {
+  "slug": "who-is-fishing",
+  "engine": "jelly",
+  "module": "s_fish",
+  "kind": "short",
+  "ready": true,
+  "shape": "roles turn",
+  "place": "lake",
+  "title": "He's been fishing for 6 hours 🎣 (who's fishing who?)",
+  "description": "A boot. A tire. A lamp. No fish today. Then a donut comes down on a string, and he doesn't ask why.",
+  "tags": [
+   "jelly",
+   "fishing",
+   "donut",
+   "lake",
+   "trap",
+   "reverse",
+   "plot twist",
+   "unexpected",
+   "funny animation",
+   "shorts"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#animation",
+   "#funny"
+  ],
+  "localizations": {
+   "de": {
+    "title": "Er angelt seit 6 Stunden 🎣 (wer angelt hier wen?)",
+    "description": "Ein Stiefel. Ein Reifen. Eine Lampe. Kein Fisch. Dann kommt ein Donut an einer Schnur, und er fragt nicht, warum.\n\nEine kurze erfundene Geschichte. Animation und Musik sind mit KI-Hilfe in Code gemacht.\n\n#shorts #animation #funny"
+   },
+   "fr": {
+    "title": "Il pêche depuis 6 heures 🎣 (qui pêche qui ?)",
+    "description": "Une botte. Un pneu. Une lampe. Pas de poisson. Puis un donut descend au bout d'un fil, et il ne se pose pas de questions.\n\nUne courte histoire inventée. L'animation et la musique sont faites en code avec l'aide de l'IA.\n\n#shorts #animation #funny"
+   },
+   "es": {
+    "title": "Lleva 6 horas pescando 🎣 (¿quién pesca a quién?)",
+    "description": "Una bota. Una rueda. Una lámpara. Ni un pez. Luego baja una dona colgada de un hilo, y él no pregunta por qué.\n\nUna historia corta de ficción. La animación y la música están hechas en código con ayuda de IA.\n\n#shorts #animation #funny"
+   },
+   "it": {
+    "title": "Pesca da 6 ore 🎣 (chi pesca chi?)",
+    "description": "Uno stivale. Una gomma. Una lampada. Nessun pesce. Poi scende una ciambella appesa a un filo, e lui non si fa domande.\n\nUna breve storia di fantasia. Animazione e musica sono fatte in codice con l'aiuto dell'IA.\n\n#shorts #animation #funny"
+   },
+   "pt": {
+    "title": "Ele está pescando há 6 horas 🎣 (quem pesca quem?)",
+    "description": "Uma bota. Um pneu. Uma luminária. Nenhum peixe. Aí desce um donut em uma linha, e ele nem pergunta por quê.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #funny"
+   }
+  },
+  "built": "2027-01-01"
  }
 ]

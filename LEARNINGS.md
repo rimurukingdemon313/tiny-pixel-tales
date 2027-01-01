@@ -25,3 +25,5 @@ someone), the rest comedy shapes. Titles ask a question the ending answers.
 First five went public Jan 1, 2027. Numbers start filling in from the 6-hourly stats run.
 
 First look, Jan 1 13:22 UTC: "Where is Pinky?" (guess, beach) had 53 views 12 minutes after going public. Too early to rank anything.
+
+Jan 1 18:22 UTC, three public: "Where is Pinky?" (guess, 5 h) 1118 views, "Five ways in" (tries, 3 h) 838, "The toast wants his jelly" (chase, 1 h) 509. All three took off at once; likes are few (4, 1, 6). Hours differ too much to rank shapes yet.

@@ -61,3 +61,8 @@ fixed or dropped. Status: idea > built > checked > scheduled > public.
 | 46 | How high can he jump? 🚀 (the last one is silly) (built) | heights and a swap | trampoline to the moon |
 | 47 | Sheep number 4 won't jump 🐑 (he can't sleep) (built) | stuck queue | dream meadow |
 | 48 | One normal ID photo. That's all he wants 📸 (built) | tries shown as pictures | photo booth |
+| 49 | Who ate the cake? 🍰 (the clue is there from the start) (built) | whodunit | party room |
+| 50 | His best friend only works for 10 seconds 🤖 (so he...) (built) | care that runs out and comes back | scrapyard |
+| 51 | Something is wrong with this forest 🌳 (zoom out) (built) | zoom out | salad forest |
+| 52 | Can you find the way out before him? 🌀 (10 seconds) (built) | puzzle with a clock | hedge maze |
+| 53 | He's been fishing for 6 hours 🎣 (who's fishing who?) (built) | roles turn | lake |

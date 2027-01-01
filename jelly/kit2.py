@@ -42,6 +42,7 @@ def jelly2(cv, x, y, r, col, t, squash=1.0, rot=0.0, wob=0.0, face=None, vel=(0.
            peak=1.0, alpha=0.9):
     """A see-through glossy jelly. (x, y) is its base point on the ground. face: dict for draw_face."""
     c = cv.c
+    noface = face is False                                   # False: seen from behind
     face = face or {}
     if ground is not None:                           # coloured light through the jelly, and a contact shadow
         h = max(0.0, ground - y)
@@ -118,7 +119,8 @@ def jelly2(cv, x, y, r, col, t, squash=1.0, rot=0.0, wob=0.0, face=None, vel=(0.
     c.restore()
     _smooth_path(c, pts)
     cv.stroke(mix(col, "#1C1326", 0.5), r * 0.035, 0.75)
-    draw_face(cv, r, t, **face)
+    if not noface:
+        draw_face(cv, r, t, **face)
     c.restore()
 
 
