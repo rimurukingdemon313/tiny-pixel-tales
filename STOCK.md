@@ -25,7 +25,7 @@ approved > scheduled > public.
 | 13 | The gummy heist: 4 lasers, 1 bear 🐻 (built: the 5th laser is the cat's toy) | heist | bakery at night |
 | 14 | Raindrop race: first to the bottom wins 🌧️ (built: the car is in a car wash) | race | car window |
 | 15 | Impossible choice: red button or blue button, both wrong | choice | lab |
-| 16 | He plays the piano keys by jumping; the last note is a burp | music | music room |
+| 16 | He plays the piano by jumping 🎹 (built: a mouse choir pops out of the piano) | music | concert hall |
 | 17 | Optical trick: is the jelly big or the room tiny? | illusion | dollhouse |
 | 18 | Too cold to move: thaw before the freezer door shuts | timer | freezer |
 | 19 | He just wants one friend ❄️ (built: a mitten outside draws a smiley back) | heart | winter window |

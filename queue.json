@@ -555,5 +555,53 @@
     "description": "Uma janela com neve. Um floco, um passarinho e uma balinha que não para de acenar. A terceira tentativa é a que vale.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #cute"
    }
   }
+ },
+ {
+  "slug": "piano-hop",
+  "engine": "jelly",
+  "module": "s_piano",
+  "kind": "short",
+  "ready": false,
+  "shape": "music",
+  "place": "concert hall",
+  "title": "He plays the piano by jumping 🎹 (8 notes)",
+  "description": "Eight keys, eight jumps, one little song. One key is sticky, one is bouncy, one is slippery. And somebody is listening.",
+  "tags": [
+   "jelly",
+   "piano",
+   "music",
+   "mice",
+   "choir",
+   "twist ending",
+   "funny animation",
+   "shorts"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#animation",
+   "#music"
+  ],
+  "localizations": {
+   "de": {
+    "title": "Er spielt Klavier, indem er springt 🎹 (8 Töne)",
+    "description": "Acht Tasten, acht Sprünge, ein kleines Lied. Eine Taste klebt, eine federt, eine ist rutschig. Und jemand hört zu.\n\nEine kurze erfundene Geschichte. Animation und Musik sind mit KI-Hilfe in Code gemacht.\n\n#shorts #animation #music"
+   },
+   "fr": {
+    "title": "Il joue du piano en sautant 🎹 (8 notes)",
+    "description": "Huit touches, huit sauts, une petite chanson. Une touche colle, une rebondit, une glisse. Et quelqu'un écoute.\n\nUne courte histoire inventée. L'animation et la musique sont faites en code avec l'aide de l'IA.\n\n#shorts #animation #music"
+   },
+   "es": {
+    "title": "Toca el piano saltando 🎹 (8 notas)",
+    "description": "Ocho teclas, ocho saltos, una cancioncita. Una tecla se pega, otra rebota, otra resbala. Y alguien está escuchando.\n\nUna historia corta de ficción. La animación y la música están hechas en código con ayuda de IA.\n\n#shorts #animation #music"
+   },
+   "it": {
+    "title": "Suona il piano saltando 🎹 (8 note)",
+    "description": "Otto tasti, otto salti, una canzoncina. Un tasto è appiccicoso, uno rimbalza, uno scivola. E qualcuno sta ascoltando.\n\nUna breve storia di fantasia. Animazione e musica sono fatte in codice con l'aiuto dell'IA.\n\n#shorts #animation #music"
+   },
+   "pt": {
+    "title": "Ele toca piano pulando 🎹 (8 notas)",
+    "description": "Oito teclas, oito pulos, uma musiquinha. Uma tecla gruda, uma quica, uma escorrega. E alguém está ouvindo.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #music"
+   }
+  }
  }
 ]
