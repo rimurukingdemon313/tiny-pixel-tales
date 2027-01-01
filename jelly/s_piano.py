@@ -7,7 +7,7 @@ import numpy as np
 import cairocffi as cairo
 from kit2 import *
 
-END = 12.0
+END = 11.2
 GY = 1380                 # key tops
 MINT = "#5FE36A"
 KW = 180                  # white key width

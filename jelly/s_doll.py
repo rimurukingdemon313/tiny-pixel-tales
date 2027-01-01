@@ -7,7 +7,7 @@ import numpy as np
 import cairocffi as cairo
 from kit2 import *
 
-END = 12.0
+END = 11.0
 GY = 1400
 MINT = "#5FE36A"
 CLUES = [1.6, 3.4, 5.2]      # clock, door button, eye

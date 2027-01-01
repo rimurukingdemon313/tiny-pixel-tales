@@ -7,7 +7,7 @@ import numpy as np
 import cairocffi as cairo
 from kit2 import *
 
-END = 11.2
+END = 10.6
 GY = 1400                  # freezer shelf
 MINT = "#5FE36A"
 OPEN, C0, SHUT = 0.2, 1.0, 7.0            # door opens, countdown starts, door shut

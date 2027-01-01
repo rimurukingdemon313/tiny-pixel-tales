@@ -7,7 +7,7 @@ import numpy as np
 import cairocffi as cairo
 from kit2 import *
 
-END = 12.0
+END = 10.9
 GY = 1450
 MINT = "#5FE36A"
 RX, BX = 390, 690           # button x

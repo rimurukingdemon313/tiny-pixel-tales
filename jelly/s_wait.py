@@ -8,7 +8,7 @@ import numpy as np
 import cairocffi as cairo
 from kit2 import *
 
-END = 12.4
+END = 11.8
 GY = 1500                  # ground
 SEAT = GY - 330            # bench seat height
 MINT = "#5FE36A"
