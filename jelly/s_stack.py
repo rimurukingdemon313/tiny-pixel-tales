@@ -344,7 +344,7 @@ def scene(t):
         strawberry(cv, px + 85, my - 120, 0.9, 0.3)
     if t >= UP:                                           # foam moustache and the strawberry hat
         for s in (-1, 1):
-            cv.ellipse(px + s * 38, my - 92, 46, 22)
+            cv.ellipse(px + s * 34, my - 62, 40, 17)
             cv.fill("#F4E1C8")
         strawberry(cv, px, my - 250, 0.75, 0.2)
     if inside_cup:                                        # front rim of the cup hides his bottom half
