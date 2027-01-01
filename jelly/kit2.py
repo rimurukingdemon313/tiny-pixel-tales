@@ -204,7 +204,7 @@ def draw_face(cv, r, t, look=(0.0, 0.0), mouth="smile", wide=0.0, blink=False, b
 def droplets(cv, x, y, col, t0, t, n=6, r=14, spread=220, seed=3):
     """Jelly drops flying off on an impact at t0."""
     u = t - t0
-    if u < 0 or u > 0.7:
+    if u < 0 or u >= 0.7:
         return
     rng = np.random.default_rng(seed)
     for k in range(n):
@@ -213,6 +213,8 @@ def droplets(cv, x, y, col, t0, t, n=6, r=14, spread=220, seed=3):
         dx = math.cos(a) * v * u * 2
         dy = math.sin(a) * v * u * 2 + 900 * u * u
         rr = r * (0.6 + 0.6 * rng.random()) * (1 - u / 0.7)
+        if rr < 0.5:
+            continue
         cv.ellipse(x + dx, y + dy, rr, rr * 1.15)
         cv.fill(col, 0.85)
         cv.ellipse(x + dx - rr * 0.3, y + dy - rr * 0.35, rr * 0.3, rr * 0.3)

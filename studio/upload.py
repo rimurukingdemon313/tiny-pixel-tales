@@ -47,14 +47,20 @@ def settings():
 
 
 def next_slot(now=None):
-    """The next daily slot (UTC, e.g. "17:10") at least 20 minutes away, as epoch seconds."""
+    """The next free daily slot (UTC, from settings.json "slots_utc") at least 20 minutes away, as epoch seconds.
+    A slot already given to a scheduled video in published.json is skipped."""
     now = now or time.time()
-    hh, mm = (int(v) for v in settings().get("slot_utc", "17:10").split(":"))
+    slots = settings().get("slots_utc") or [settings().get("slot_utc", "17:10")]
+    taken = {v.get("public_at") for v in state().values() if v.get("public_at")}
     day = time.gmtime(now)
-    t = time.mktime((day.tm_year, day.tm_mon, day.tm_mday, hh, mm, 0, 0, 0, 0)) - time.timezone
-    while t < now + 20 * 60:
-        t += 86400
-    return t
+    midnight = time.mktime((day.tm_year, day.tm_mon, day.tm_mday, 0, 0, 0, 0, 0, 0)) - time.timezone
+    for d in range(0, 30):
+        for sl in sorted(slots):
+            hh, mm = (int(v) for v in sl.split(":"))
+            t = midnight + d * 86400 + hh * 3600 + mm * 60
+            if t >= now + 20 * 60 and time.strftime("%Y-%m-%dT%H:%M:00Z", time.gmtime(t)) not in taken:
+                return t
+    raise RuntimeError("no free slot in the next 30 days")
 
 
 def on_channel(title, auth):

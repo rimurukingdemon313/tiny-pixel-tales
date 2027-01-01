@@ -24,6 +24,99 @@
   ]
  },
  {
+  "slug": "where-is-pinky",
+  "module": "s_cups",
+  "title": "Where is Pinky? Follow the right bucket 🐚",
+  "description": "Pinky hides under a bucket. The seagull shuffles. Keep your eyes on the right one... or don't.",
+  "tags": [
+   "jelly",
+   "shell game",
+   "which cup",
+   "puzzle",
+   "seagull",
+   "funny animation",
+   "beach",
+   "shorts"
+  ],
+  "engine": "jelly",
+  "kind": "short",
+  "ready": false,
+  "hashtags": [
+   "#shorts",
+   "#animation",
+   "#funny"
+  ]
+ },
+ {
+  "slug": "dont-look-down",
+  "module": "s_wire",
+  "title": "Don't look down... wait for the ending 🏙️",
+  "description": "Ten steps on a wire to reach her. What could go wrong? Watch the ending twice.",
+  "tags": [
+   "jelly",
+   "tightrope",
+   "city",
+   "twist ending",
+   "funny animation",
+   "cat",
+   "shorts"
+  ],
+  "engine": "jelly",
+  "kind": "short",
+  "ready": false,
+  "hashtags": [
+   "#shorts",
+   "#animation",
+   "#funny"
+  ]
+ },
+ {
+  "slug": "which-door",
+  "module": "s_ghost",
+  "title": "Which door is safe? The ending flips it 👻",
+  "description": "Three doors. One ghost. Pick one before he does... and watch what happens when the lights go out.",
+  "tags": [
+   "jelly",
+   "which door",
+   "ghost",
+   "puzzle",
+   "haunted house",
+   "funny animation",
+   "shorts"
+  ],
+  "engine": "jelly",
+  "kind": "short",
+  "ready": false,
+  "hashtags": [
+   "#shorts",
+   "#animation",
+   "#funny"
+  ]
+ },
+ {
+  "slug": "five-ways-in",
+  "module": "s_gate",
+  "title": "He tried 5 ways in. The 5th is embarrassing 😂",
+  "description": "A smug padlock, a tall fence and an ice cream on the other side. Keep count... then look at the gate.",
+  "tags": [
+   "jelly",
+   "padlock",
+   "fail",
+   "funny animation",
+   "garden",
+   "twist ending",
+   "shorts"
+  ],
+  "engine": "jelly",
+  "kind": "short",
+  "ready": false,
+  "hashtags": [
+   "#shorts",
+   "#animation",
+   "#funny"
+  ]
+ },
+ {
   "slug": "floor13",
   "kind": "short",
   "family": "place",

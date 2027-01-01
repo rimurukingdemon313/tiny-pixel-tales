@@ -1,22 +1,22 @@
-# Makes the next ready short in queue.json and, when settings.json says "upload": true, uploads it.
-# Public uploads go up private and YouTube makes them public at settings.json "slot_utc" (17:10 UTC by default).
-# It runs once a day before the slot, and right away when settings.json or queue.json changes on main.
+# Makes the ready shorts in queue.json and, when settings.json says "upload": true, uploads them.
+# Public uploads go up private and YouTube makes each one public at the next free slot in settings.json "slots_utc".
+# It runs once a day, and right away when settings.json or queue.json changes on main.
 name: publish
 on:
   schedule:
-    - cron: "20 14 * * *"
+    - cron: "20 11 * * *"
   push:
     branches: [main]
     paths: [settings.json, queue.json]
   workflow_dispatch:
     inputs:
-      slug: {description: "Story to make (empty = next in the queue). Making by name never uploads.", default: ""}
+      slug: {description: "Story to make (empty = the ready queue). Making by name never uploads.", default: ""}
 permissions: {contents: write}
 concurrency: {group: publish, cancel-in-progress: false}
 jobs:
   make:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 60
     env:
       YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
@@ -25,30 +25,30 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.13", cache: pip}
-      - id: plan
-        run: |
-          slug="${{ inputs.slug }}"; [ -n "$slug" ] || slug=$(python studio/upload.py next)
-          on=$(python -c "import json;print(str(json.load(open('settings.json')).get('upload', False)).lower())")
-          upload=false
-          if [ -n "$YT_REFRESH_TOKEN" ] && [ "$on" = true ] && [ -z "${{ inputs.slug }}" ]; then upload=true; fi
-          echo "slug=$slug" >> "$GITHUB_OUTPUT"; echo "upload=$upload" >> "$GITHUB_OUTPUT"
-          echo "next: '$slug' upload: $upload" | tee -a "$GITHUB_STEP_SUMMARY"
-      - if: steps.plan.outputs.slug != ''
-        run: |
+      - run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libcairo2 >/dev/null
           pip install -q numpy==2.6.0 pillow==13.0.0 cairocffi==1.7.1
-      - if: steps.plan.outputs.slug != ''
-        run: python studio/make.py "${{ steps.plan.outputs.slug }}" out
-      - if: steps.plan.outputs.upload == 'true' && steps.plan.outputs.slug != ''
-        run: |
-          python studio/upload.py check
-          python studio/upload.py out | tee -a "$GITHUB_STEP_SUMMARY"
-      - if: always() && steps.plan.outputs.upload == 'true' && steps.plan.outputs.slug != ''
+      - name: make and upload
         run: |
           git config user.name pixel-bot
           git config user.email pixel-bot@users.noreply.github.com
-          git add published.json
-          git diff --cached --quiet || { git commit -qm "Published ${{ steps.plan.outputs.slug }}" && git pull -q --rebase origin main && git push -q; }
-      - if: always() && steps.plan.outputs.slug != ''
+          if [ -n "${{ inputs.slug }}" ]; then
+            python studio/make.py "${{ inputs.slug }}" "out/${{ inputs.slug }}"; exit 0
+          fi
+          on=$(python -c "import json;print(str(json.load(open('settings.json')).get('upload', False)).lower())")
+          per=$(python -c "import json;print(json.load(open('settings.json')).get('per_run', 1))")
+          [ -n "$YT_REFRESH_TOKEN" ] || on=false
+          echo "upload: $on, up to $per" | tee -a "$GITHUB_STEP_SUMMARY"
+          [ "$on" = true ] && python studio/upload.py check
+          for i in $(seq 1 "$per"); do
+            slug=$(python studio/upload.py next)
+            [ -n "$slug" ] || break
+            python studio/make.py "$slug" "out/$slug"
+            [ "$on" = true ] || break
+            python studio/upload.py "out/$slug" | tee -a "$GITHUB_STEP_SUMMARY"
+            git add published.json
+            git diff --cached --quiet || { git commit -qm "Published $slug" && git pull -q --rebase origin main && git push -q; }
+          done
+      - if: always()
         uses: actions/upload-artifact@v4
-        with: {name: "${{ steps.plan.outputs.slug }}", path: "out/video.mp4", retention-days: 14}
+        with: {name: videos, path: "out/*/video.mp4", retention-days: 14, if-no-files-found: ignore}
