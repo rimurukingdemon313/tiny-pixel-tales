@@ -915,6 +915,156 @@
   "built": "2027-01-01"
  },
  {
+  "slug": "missing-piece",
+  "engine": "jelly",
+  "module": "s_shapes",
+  "kind": "short",
+  "ready": true,
+  "shape": "heart",
+  "place": "nursery",
+  "title": "Will he ever fit in? 🔺🟦 (wait for it)",
+  "description": "Every block has its own hole. Mint doesn't fit any of them. Then he remembers what he's made of.",
+  "tags": [
+   "jelly",
+   "fit in",
+   "shapes",
+   "satisfying",
+   "heartwarming",
+   "be yourself",
+   "wholesome",
+   "cute",
+   "shorts"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#animation",
+   "#cute"
+  ],
+  "localizations": {
+   "de": {
+    "title": "Passt er irgendwo rein? 🔺🟦 (warte ab)",
+    "description": "Jeder Baustein hat sein eigenes Loch. Mint passt in keins. Dann fällt ihm ein, woraus er gemacht ist.\n\nEine kurze erfundene Geschichte. Animation und Musik sind mit KI-Hilfe in Code gemacht.\n\n#shorts #animation #cute"
+   },
+   "fr": {
+    "title": "Trouvera-t-il sa place ? 🔺🟦 (attends la fin)",
+    "description": "Chaque bloc a son trou. Mint n'entre dans aucun. Puis il se souvient de quoi il est fait.\n\nUne courte histoire inventée. L'animation et la musique sont faites en code avec l'aide de l'IA.\n\n#shorts #animation #cute"
+   },
+   "es": {
+    "title": "¿Encajará alguna vez? 🔺🟦 (espera al final)",
+    "description": "Cada bloque tiene su hueco. Mint no encaja en ninguno. Entonces recuerda de qué está hecho.\n\nUna historia corta de ficción. La animación y la música están hechas en código con ayuda de IA.\n\n#shorts #animation #cute"
+   },
+   "it": {
+    "title": "Troverà mai il suo posto? 🔺🟦 (aspetta)",
+    "description": "Ogni blocco ha il suo foro. Mint non entra in nessuno. Poi si ricorda di cosa è fatto.\n\nUna breve storia di fantasia. Animazione e musica sono fatte in codice con l'aiuto dell'IA.\n\n#shorts #animation #cute"
+   },
+   "pt": {
+    "title": "Será que ele vai se encaixar? 🔺🟦 (espere)",
+    "description": "Cada bloco tem o seu buraco. Mint não cabe em nenhum. Então ele lembra do que é feito.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #cute"
+   }
+  },
+  "built": "2027-01-01"
+ },
+ {
+  "slug": "cup-shots",
+  "engine": "jelly",
+  "module": "s_cup",
+  "kind": "short",
+  "ready": true,
+  "shape": "hidden clue",
+  "place": "kitchen table",
+  "title": "5 perfect shots. Why does he keep missing? 🏀",
+  "description": "Watch the cup, not the ball. Five trick shots, four misses, and one very good reason.",
+  "tags": [
+   "jelly",
+   "trick shot",
+   "ping pong",
+   "watch closely",
+   "hidden clue",
+   "crab",
+   "twist ending",
+   "funny animation",
+   "shorts"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#animation",
+   "#funny"
+  ],
+  "localizations": {
+   "de": {
+    "title": "5 perfekte Würfe. Warum trifft er nie? 🏀",
+    "description": "Achte auf den Becher, nicht auf den Ball. Fünf Trickwürfe, vier daneben und ein sehr guter Grund.\n\nEine kurze erfundene Geschichte. Animation und Musik sind mit KI-Hilfe in Code gemacht.\n\n#shorts #animation #funny"
+   },
+   "fr": {
+    "title": "5 tirs parfaits. Pourquoi rate-t-il toujours ? 🏀",
+    "description": "Regarde le gobelet, pas la balle. Cinq tirs, quatre ratés et une très bonne raison.\n\nUne courte histoire inventée. L'animation et la musique sont faites en code avec l'aide de l'IA.\n\n#shorts #animation #funny"
+   },
+   "es": {
+    "title": "5 tiros perfectos. ¿Por qué siempre falla? 🏀",
+    "description": "Mira el vaso, no la pelota. Cinco tiros, cuatro fallos y una muy buena razón.\n\nUna historia corta de ficción. La animación y la música están hechas en código con ayuda de IA.\n\n#shorts #animation #funny"
+   },
+   "it": {
+    "title": "5 tiri perfetti. Perché sbaglia sempre? 🏀",
+    "description": "Guarda il bicchiere, non la pallina. Cinque tiri, quattro errori e un ottimo motivo.\n\nUna breve storia di fantasia. Animazione e musica sono fatte in codice con l'aiuto dell'IA.\n\n#shorts #animation #funny"
+   },
+   "pt": {
+    "title": "5 arremessos perfeitos. Por que ele sempre erra? 🏀",
+    "description": "Olhe para o copo, não para a bola. Cinco arremessos, quatro erros e um ótimo motivo.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #funny"
+   }
+  },
+  "built": "2027-01-01"
+ },
+ {
+  "slug": "the-shadow",
+  "engine": "jelly",
+  "module": "s_shadow",
+  "kind": "short",
+  "ready": true,
+  "shape": "suspense reveal",
+  "place": "night street",
+  "title": "Something is following him... 🌙 (it gets bigger)",
+  "description": "A dark street, one small jelly, and a shadow that keeps growing. Look at what he drops in the first second.",
+  "tags": [
+   "jelly",
+   "shadow",
+   "night",
+   "suspense",
+   "kitten",
+   "wholesome twist",
+   "cute",
+   "twist ending",
+   "shorts"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#animation",
+   "#cute"
+  ],
+  "localizations": {
+   "de": {
+    "title": "Etwas verfolgt ihn... 🌙 (es wird größer)",
+    "description": "Eine dunkle Straße, ein kleines Jelly und ein Schatten, der immer weiter wächst. Achte darauf, was er am Anfang verliert.\n\nEine kurze erfundene Geschichte. Animation und Musik sind mit KI-Hilfe in Code gemacht.\n\n#shorts #animation #cute"
+   },
+   "fr": {
+    "title": "Quelque chose le suit... 🌙 (et ça grandit)",
+    "description": "Une rue sombre, une petite gelée et une ombre qui grandit. Regarde ce qu'il perd au tout début.\n\nUne courte histoire inventée. L'animation et la musique sont faites en code avec l'aide de l'IA.\n\n#shorts #animation #cute"
+   },
+   "es": {
+    "title": "Algo lo está siguiendo... 🌙 (y crece)",
+    "description": "Una calle oscura, una pequeña gelatina y una sombra que no para de crecer. Fíjate en lo que se le cae al principio.\n\nUna historia corta de ficción. La animación y la música están hechas en código con ayuda de IA.\n\n#shorts #animation #cute"
+   },
+   "it": {
+    "title": "Qualcosa lo sta seguendo... 🌙 (e cresce)",
+    "description": "Una strada buia, una piccola gelatina e un'ombra che continua a crescere. Guarda cosa perde all'inizio.\n\nUna breve storia di fantasia. Animazione e musica sono fatte in codice con l'aiuto dell'IA.\n\n#shorts #animation #cute"
+   },
+   "pt": {
+    "title": "Algo está seguindo ele... 🌙 (e está crescendo)",
+    "description": "Uma rua escura, uma pequena gelatina e uma sombra que não para de crescer. Veja o que ele deixa cair no começo.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #cute"
+   }
+  },
+  "built": "2027-01-01"
+ },
+ {
   "slug": "puddle-friend",
   "engine": "jelly",
   "module": "s_puddle",
@@ -960,6 +1110,206 @@
    "pt": {
     "title": "O único amigo dele era uma poça 💧",
     "description": "Depois da chuva, Mint encontra um amigo numa poça. Então o sol aparece.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #cute"
+   }
+  },
+  "built": "2027-01-01"
+ },
+ {
+  "slug": "ten-dominoes",
+  "engine": "jelly",
+  "module": "s_domino",
+  "kind": "short",
+  "ready": true,
+  "shape": "chain reaction",
+  "place": "playroom",
+  "title": "10 dominoes to ring the bell 🔔 (he becomes one)",
+  "description": "Ten dominoes, one bell. The gap at seven is too wide. So Mint does what any jelly would do.",
+  "tags": [
+   "jelly",
+   "dominoes",
+   "chain reaction",
+   "satisfying",
+   "cat",
+   "playroom",
+   "twist ending",
+   "funny animation",
+   "shorts"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#animation",
+   "#satisfying"
+  ],
+  "localizations": {
+   "de": {
+    "title": "10 Dominosteine für die Glocke 🔔 (er wird selbst einer)",
+    "description": "Zehn Dominosteine, eine Glocke. Die Lücke bei sieben ist zu groß. Also macht Mint, was jedes Gummi tun würde.\n\nEine kurze erfundene Geschichte. Animation und Musik sind mit KI-Hilfe in Code gemacht.\n\n#shorts #animation #satisfying"
+   },
+   "fr": {
+    "title": "10 dominos pour sonner la cloche 🔔 (il en devient un)",
+    "description": "Dix dominos, une cloche. L'espace au numéro sept est trop grand. Alors Mint fait ce que ferait n'importe quel bonbon.\n\nUne courte histoire inventée. L'animation et la musique sont faites en code avec l'aide de l'IA.\n\n#shorts #animation #satisfying"
+   },
+   "es": {
+    "title": "10 fichas de dominó para tocar la campana 🔔 (él se vuelve una)",
+    "description": "Diez fichas, una campana. El hueco en la siete es demasiado grande. Así que Mint hace lo que haría cualquier gominola.\n\nUna historia corta de ficción. La animación y la música están hechas en código con ayuda de IA.\n\n#shorts #animation #satisfying"
+   },
+   "it": {
+    "title": "10 tessere del domino per suonare la campana 🔔 (lui diventa una)",
+    "description": "Dieci tessere, una campana. Lo spazio al numero sette è troppo grande. Così Mint fa quello che farebbe qualsiasi caramella.\n\nUna breve storia di fantasia. Animazione e musica sono fatte in codice con l'aiuto dell'IA.\n\n#shorts #animation #satisfying"
+   },
+   "pt": {
+    "title": "10 dominós para tocar o sino 🔔 (ele vira um)",
+    "description": "Dez dominós, um sino. O espaço no sete é grande demais. Então Mint faz o que qualquer bala faria.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #satisfying"
+   }
+  },
+  "built": "2027-01-01"
+ },
+ {
+  "slug": "first-bike",
+  "engine": "jelly",
+  "module": "s_bike",
+  "kind": "short",
+  "ready": true,
+  "shape": "heart",
+  "place": "park path",
+  "title": "He promised not to let go 🚲 (look back)",
+  "description": "Mint's first bike ride. Blue promised to hold on. Then Mint looks back.",
+  "tags": [
+   "jelly",
+   "first bike",
+   "learning to ride",
+   "friendship",
+   "wholesome",
+   "heartwarming",
+   "cute",
+   "animation",
+   "shorts"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#animation",
+   "#cute"
+  ],
+  "localizations": {
+   "de": {
+    "title": "Er versprach, nicht loszulassen 🚲 (schau zurück)",
+    "description": "Mints erste Fahrt mit dem Rad. Blue wollte festhalten. Dann schaut Mint zurück.\n\nEine kurze erfundene Geschichte. Animation und Musik sind mit KI-Hilfe in Code gemacht.\n\n#shorts #animation #cute"
+   },
+   "fr": {
+    "title": "Il avait promis de ne pas lâcher 🚲 (regarde derrière)",
+    "description": "Le premier tour à vélo de Mint. Blue devait le tenir. Puis Mint se retourne.\n\nUne courte histoire inventée. L'animation et la musique sont faites en code avec l'aide de l'IA.\n\n#shorts #animation #cute"
+   },
+   "es": {
+    "title": "Prometió no soltarlo 🚲 (mira atrás)",
+    "description": "El primer paseo en bici de Mint. Blue prometió sujetarlo. Entonces Mint mira atrás.\n\nUna historia corta de ficción. La animación y la música están hechas en código con ayuda de IA.\n\n#shorts #animation #cute"
+   },
+   "it": {
+    "title": "Aveva promesso di non lasciarlo 🚲 (guarda indietro)",
+    "description": "Il primo giro in bici di Mint. Blue aveva promesso di tenerlo. Poi Mint si volta.\n\nUna breve storia di fantasia. Animazione e musica sono fatte in codice con l'aiuto dell'IA.\n\n#shorts #animation #cute"
+   },
+   "pt": {
+    "title": "Ele prometeu não soltar 🚲 (olhe para trás)",
+    "description": "O primeiro passeio de bicicleta do Mint. Blue prometeu segurar. Então Mint olha para trás.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #cute"
+   }
+  },
+  "built": "2027-01-01"
+ },
+ {
+  "slug": "magic-hat",
+  "engine": "jelly",
+  "module": "s_hat",
+  "kind": "short",
+  "ready": true,
+  "shape": "magic",
+  "place": "theatre stage",
+  "title": "He pulled a rabbit out of his hat... then this 🎩",
+  "description": "Trick one: a rabbit. Trick two: a dove. Trick four: something in the hat pulls back.",
+  "tags": [
+   "jelly",
+   "magic show",
+   "magician",
+   "rabbit",
+   "magic hat",
+   "surprise",
+   "funny animation",
+   "twist ending",
+   "shorts"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#animation",
+   "#funny"
+  ],
+  "localizations": {
+   "de": {
+    "title": "Er zog ein Kaninchen aus dem Hut... dann das 🎩",
+    "description": "Trick eins: ein Kaninchen. Trick zwei: eine Taube. Trick vier: Etwas im Hut zieht zurück.\n\nEine kurze erfundene Geschichte. Animation und Musik sind mit KI-Hilfe in Code gemacht.\n\n#shorts #animation #funny"
+   },
+   "fr": {
+    "title": "Il sort un lapin de son chapeau... puis ça 🎩",
+    "description": "Tour un : un lapin. Tour deux : une colombe. Tour quatre : quelque chose tire depuis le chapeau.\n\nUne courte histoire inventée. L'animation et la musique sont faites en code avec l'aide de l'IA.\n\n#shorts #animation #funny"
+   },
+   "es": {
+    "title": "Sacó un conejo del sombrero... y luego esto 🎩",
+    "description": "Truco uno: un conejo. Truco dos: una paloma. Truco cuatro: algo tira desde el sombrero.\n\nUna historia corta de ficción. La animación y la música están hechas en código con ayuda de IA.\n\n#shorts #animation #funny"
+   },
+   "it": {
+    "title": "Ha tirato fuori un coniglio dal cappello... poi questo 🎩",
+    "description": "Trucco uno: un coniglio. Trucco due: una colomba. Trucco quattro: qualcosa nel cappello tira.\n\nUna breve storia di fantasia. Animazione e musica sono fatte in codice con l'aiuto dell'IA.\n\n#shorts #animation #funny"
+   },
+   "pt": {
+    "title": "Ele tirou um coelho da cartola... e depois isso 🎩",
+    "description": "Truque um: um coelho. Truque dois: uma pomba. Truque quatro: algo na cartola puxa de volta.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #funny"
+   }
+  },
+  "built": "2027-01-01"
+ },
+ {
+  "slug": "turning-room",
+  "engine": "jelly",
+  "module": "s_turnroom",
+  "kind": "short",
+  "ready": true,
+  "shape": "physics loop",
+  "place": "space station",
+  "title": "He chased it 4 times. Then he just waited 🍪",
+  "description": "Every time Mint gets close to the cookie, the whole room turns. So he tries something new: nothing.",
+  "tags": [
+   "jelly",
+   "space station",
+   "cookie",
+   "satisfying",
+   "patience",
+   "funny animation",
+   "twist ending",
+   "cute",
+   "shorts"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#animation",
+   "#satisfying"
+  ],
+  "localizations": {
+   "de": {
+    "title": "Er jagte ihn 4 Mal. Dann wartete er einfach 🍪",
+    "description": "Jedes Mal, wenn Mint dem Keks nahe kommt, dreht sich der ganze Raum. Also probiert er etwas Neues: nichts.\n\nEine kurze erfundene Geschichte. Animation und Musik sind mit KI-Hilfe in Code gemacht.\n\n#shorts #animation #satisfying"
+   },
+   "fr": {
+    "title": "Il l'a poursuivi 4 fois. Puis il a juste attendu 🍪",
+    "description": "Dès que Mint approche du cookie, toute la pièce tourne. Alors il essaie autre chose : ne rien faire.\n\nUne courte histoire inventée. L'animation et la musique sont faites en code avec l'aide de l'IA.\n\n#shorts #animation #satisfying"
+   },
+   "es": {
+    "title": "Lo persiguió 4 veces. Luego solo esperó 🍪",
+    "description": "Cada vez que Mint se acerca a la galleta, gira toda la sala. Así que prueba algo nuevo: nada.\n\nUna historia corta de ficción. La animación y la música están hechas en código con ayuda de IA.\n\n#shorts #animation #satisfying"
+   },
+   "it": {
+    "title": "L'ha inseguito 4 volte. Poi ha solo aspettato 🍪",
+    "description": "Ogni volta che Mint si avvicina al biscotto, la stanza gira. Così prova qualcosa di nuovo: niente.\n\nUna breve storia di fantasia. Animazione e musica sono fatte in codice con l'aiuto dell'IA.\n\n#shorts #animation #satisfying"
+   },
+   "pt": {
+    "title": "Ele correu atrás 4 vezes. Depois só esperou 🍪",
+    "description": "Toda vez que Mint chega perto do biscoito, a sala inteira gira. Então ele tenta algo novo: nada.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #satisfying"
    }
   },
   "built": "2027-01-01"
@@ -1015,51 +1365,101 @@
   "built": "2027-01-01"
  },
  {
-  "slug": "ten-dominoes",
+  "slug": "jelly-vs-ants",
   "engine": "jelly",
-  "module": "s_domino",
+  "module": "s_ants",
   "kind": "short",
   "ready": true,
-  "shape": "chain reaction",
-  "place": "playroom",
-  "title": "10 dominoes to ring the bell 🔔 (he becomes one)",
-  "description": "Ten dominoes, one bell. The gap at seven is too wide. So Mint does what any jelly would do.",
+  "shape": "rivals",
+  "place": "picnic",
+  "title": "1 jelly vs 20 ants 🐜 (why won't they let go?)",
+  "description": "One sugar cube. One jelly. Twenty very stubborn ants. Then Mint sees why they need it.",
   "tags": [
    "jelly",
-   "dominoes",
-   "chain reaction",
-   "satisfying",
-   "cat",
-   "playroom",
-   "twist ending",
+   "ants",
+   "tug of war",
+   "picnic",
+   "kindness",
+   "wholesome",
    "funny animation",
+   "twist ending",
    "shorts"
   ],
   "hashtags": [
    "#shorts",
    "#animation",
-   "#satisfying"
+   "#funny"
   ],
   "localizations": {
    "de": {
-    "title": "10 Dominosteine für die Glocke 🔔 (er wird selbst einer)",
-    "description": "Zehn Dominosteine, eine Glocke. Die Lücke bei sieben ist zu groß. Also macht Mint, was jedes Gummi tun würde.\n\nEine kurze erfundene Geschichte. Animation und Musik sind mit KI-Hilfe in Code gemacht.\n\n#shorts #animation #satisfying"
+    "title": "1 Jelly gegen 20 Ameisen 🐜 (warum geben sie nicht auf?)",
+    "description": "Ein Stück Zucker. Ein Jelly. Zwanzig sture Ameisen. Dann sieht Mint, wofür sie ihn brauchen.\n\nEine kurze erfundene Geschichte. Animation und Musik sind mit KI-Hilfe in Code gemacht.\n\n#shorts #animation #funny"
    },
    "fr": {
-    "title": "10 dominos pour sonner la cloche 🔔 (il en devient un)",
-    "description": "Dix dominos, une cloche. L'espace au numéro sept est trop grand. Alors Mint fait ce que ferait n'importe quel bonbon.\n\nUne courte histoire inventée. L'animation et la musique sont faites en code avec l'aide de l'IA.\n\n#shorts #animation #satisfying"
+    "title": "1 gelée contre 20 fourmis 🐜 (pourquoi insistent-elles ?)",
+    "description": "Un morceau de sucre. Une gelée. Vingt fourmis têtues. Puis Mint comprend pourquoi elles en ont besoin.\n\nUne courte histoire inventée. L'animation et la musique sont faites en code avec l'aide de l'IA.\n\n#shorts #animation #funny"
    },
    "es": {
-    "title": "10 fichas de dominó para tocar la campana 🔔 (él se vuelve una)",
-    "description": "Diez fichas, una campana. El hueco en la siete es demasiado grande. Así que Mint hace lo que haría cualquier gominola.\n\nUna historia corta de ficción. La animación y la música están hechas en código con ayuda de IA.\n\n#shorts #animation #satisfying"
+    "title": "1 gelatina contra 20 hormigas 🐜 (¿por qué no sueltan?)",
+    "description": "Un terrón de azúcar. Una gelatina. Veinte hormigas muy tercas. Entonces Mint ve por qué lo necesitan.\n\nUna historia corta de ficción. La animación y la música están hechas en código con ayuda de IA.\n\n#shorts #animation #funny"
    },
    "it": {
-    "title": "10 tessere del domino per suonare la campana 🔔 (lui diventa una)",
-    "description": "Dieci tessere, una campana. Lo spazio al numero sette è troppo grande. Così Mint fa quello che farebbe qualsiasi caramella.\n\nUna breve storia di fantasia. Animazione e musica sono fatte in codice con l'aiuto dell'IA.\n\n#shorts #animation #satisfying"
+    "title": "1 gelatina contro 20 formiche 🐜 (perché non mollano?)",
+    "description": "Una zolletta di zucchero. Una gelatina. Venti formiche testarde. Poi Mint capisce perché ne hanno bisogno.\n\nUna breve storia di fantasia. Animazione e musica sono fatte in codice con l'aiuto dell'IA.\n\n#shorts #animation #funny"
    },
    "pt": {
-    "title": "10 dominós para tocar o sino 🔔 (ele vira um)",
-    "description": "Dez dominós, um sino. O espaço no sete é grande demais. Então Mint faz o que qualquer bala faria.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #satisfying"
+    "title": "1 gelatina contra 20 formigas 🐜 (por que elas não soltam?)",
+    "description": "Um cubo de açúcar. Uma gelatina. Vinte formigas teimosas. Então Mint vê por que elas precisam dele.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #funny"
+   }
+  },
+  "built": "2027-01-01"
+ },
+ {
+  "slug": "floor-five",
+  "engine": "jelly",
+  "module": "s_lift",
+  "kind": "short",
+  "ready": true,
+  "shape": "floors",
+  "place": "elevator",
+  "title": "He just wants floor 5 🛗 (every door is wrong)",
+  "description": "One tired jelly, one strange elevator. Floor 5 is his bed. First he has to survive floors 1 to 4.",
+  "tags": [
+   "jelly",
+   "elevator",
+   "strange floors",
+   "surreal",
+   "bedtime",
+   "guess what's next",
+   "funny animation",
+   "twist ending",
+   "shorts"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#animation",
+   "#funny"
+  ],
+  "localizations": {
+   "de": {
+    "title": "Er will nur in den 5. Stock 🛗 (jede Tür ist falsch)",
+    "description": "Ein müdes Jelly, ein seltsamer Aufzug. Im 5. Stock steht sein Bett. Erst muss er Stock 1 bis 4 überstehen.\n\nEine kurze erfundene Geschichte. Animation und Musik sind mit KI-Hilfe in Code gemacht.\n\n#shorts #animation #funny"
+   },
+   "fr": {
+    "title": "Il veut juste l'étage 5 🛗 (aucune porte n'est la bonne)",
+    "description": "Une gelée fatiguée, un ascenseur étrange. Son lit est au 5e. Il faut d'abord survivre aux étages 1 à 4.\n\nUne courte histoire inventée. L'animation et la musique sont faites en code avec l'aide de l'IA.\n\n#shorts #animation #funny"
+   },
+   "es": {
+    "title": "Solo quiere el piso 5 🛗 (ninguna puerta es la correcta)",
+    "description": "Una gelatina cansada, un ascensor extraño. Su cama está en el piso 5. Antes tiene que sobrevivir a los pisos 1 a 4.\n\nUna historia corta de ficción. La animación y la música están hechas en código con ayuda de IA.\n\n#shorts #animation #funny"
+   },
+   "it": {
+    "title": "Vuole solo il piano 5 🛗 (ogni porta è sbagliata)",
+    "description": "Una gelatina stanca, un ascensore strano. Il suo letto è al piano 5. Prima deve superare i piani da 1 a 4.\n\nUna breve storia di fantasia. Animazione e musica sono fatte in codice con l'aiuto dell'IA.\n\n#shorts #animation #funny"
+   },
+   "pt": {
+    "title": "Ele só quer o andar 5 🛗 (toda porta está errada)",
+    "description": "Uma gelatina cansada, um elevador estranho. A cama dele fica no andar 5. Antes ele precisa sobreviver aos andares 1 a 4.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #funny"
    }
   },
   "built": "2027-01-01"

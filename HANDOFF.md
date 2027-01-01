@@ -21,7 +21,9 @@ The repo is public: never put a name, email, place, language, link to another ch
 1. Copy a similar `jelly/s_*.py`. Each file has `END` (seconds), `META` (title, description, tags), `scene(t)` that
    returns a Canvas, and `sound(path)`. `jelly/kit.py` is the canvas, text layer (screen space only), synth and
    renderer; `jelly/kit2.py` has `jelly2` (the glossy jelly with faces), `Cam` (camera with parallax), `droplets`,
-   `vignette`, `sunbeams`.
+   `vignette`, `sunbeams`. `jelly/kit3.py` adds keyframes (`key`), headlines, hearts, confetti, music beds and `run()`:
+   start new shorts from `s_shapes.py` or `s_bike.py`. After a conditional `clip()` call `new_path()`, or the next fill
+   paints the whole clip box.
 2. Test stills: `python jelly/s_name.py out/test 0.5 3.0 6.0 9.0` writes PNGs; look at them, fix, then render:
    `python jelly/s_name.py out/name` (about 30 to 40 seconds on 4 cores).
 3. Watch it start to end and make a contact sheet (`ffmpeg -i video.mp4 -vf "fps=2,scale=180:-1,tile=8x3"`).

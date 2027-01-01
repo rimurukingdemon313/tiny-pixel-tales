@@ -36,10 +36,12 @@ fixed or dropped. Status: idea > built > checked > scheduled > public.
 | 21 | 5 balloons, 1 jelly, 0 plan 🎈 (built) | descent countdown | desert sky |
 | 22 | His only friend was a puddle 💧 (built: a real friend arrives in the rain) | heart | rainy street |
 | 23 | Which one is NOT a jelly? 🧼 (built: and one is a frog) | guess | bathroom |
-| 24 | The magician's hat: he pulls out a rabbit, a dove, a bigger hat... then the magician | magic | stage |
+| 24 | He pulled a rabbit out of his hat... then this 🎩 (built: the hat pulls him in) | magic | stage |
 | 25 | 10 dominoes to ring the bell 🔔 (built: he fills the gap, the cat rings it) | chain reaction | playroom |
-| 26 | The elevator stops at every floor and every floor is stranger | rounds | hotel |
-| 27 | Tug of war with an ant army over one sugar cube | rivals | picnic |
-| 28 | Learning to ride a bike; the big jelly holding on let go long ago | heart | park path |
-| 29 | Five shots into a paper cup; the last one bounces off everything | tries | kitchen table |
-| 30 | The room keeps turning; up becomes down | physics trick | space station |
+| 26 | He just wants floor 5 🛗 (built: the bed is an elevator too) | rounds | hotel |
+| 27 | 1 jelly vs 20 ants 🐜 (built: it was for the baby ant) | rivals | picnic |
+| 28 | He promised not to let go 🚲 (built: roles swap at the end) | heart | park path |
+| 29 | 5 perfect shots, why does he miss? 🏀 (built: a crab lives in the cup) | tries | kitchen table |
+| 30 | He chased it 4 times, then he waited 🍪 (built) | physics trick | space station |
+| 31 | Will he ever fit in? 🔺🟦 (built: the star hole was his all along) | heart | nursery |
+| 32 | Something is following him... 🌙 (built: a kitten with his scarf) | suspense reveal | night street |
