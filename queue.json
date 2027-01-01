@@ -4,7 +4,7 @@
   "engine": "jelly",
   "module": "s_toast",
   "kind": "short",
-  "ready": false,
+  "ready": true,
   "title": "The toast wants his jelly 🍞",
   "description": "Mint is a lime jelly. The toast is very hungry. 100 to go... watch till the end.",
   "tags": [

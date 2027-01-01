@@ -57,6 +57,23 @@ def next_slot(now=None):
     return t
 
 
+def on_channel(title, auth):
+    """Is a video with this exact title already on the channel (its newest 50 uploads)?"""
+    ch = json.loads(call("GET", f"{API}/youtube/v3/channels?part=contentDetails&mine=true", headers=auth)[2])
+    items = ch.get("items") or []
+    if not items:
+        return False
+    up = items[0]["contentDetails"]["relatedPlaylists"]["uploads"]
+    try:
+        pl = json.loads(call("GET", f"{API}/youtube/v3/playlistItems?part=snippet&maxResults=50&playlistId={up}",
+                             headers=auth)[2])
+    except RuntimeError as exc:                          # a brand-new channel has no uploads list yet
+        if "HTTP 404" in str(exc):
+            return False
+        raise
+    return any(i["snippet"]["title"].strip() == title.strip() for i in pl.get("items", []))
+
+
 def next_slug():
     done = state()
     for e in json.loads((ROOT / "queue.json").read_text()):
@@ -101,6 +118,12 @@ def main(out):
     if meta["slug"] in s:
         sys.exit(f"{meta['slug']} is already in published.json")
     auth = {"Authorization": "Bearer " + token()}
+    if on_channel(meta["title"], auth):
+        s[meta["slug"]] = {"status": "done", "note": "same title already on the channel; not uploaded again",
+                           "at": time.strftime("%Y-%m-%dT%H:%MZ", time.gmtime())}
+        save(s)
+        print("SKIPPED: a video titled", repr(meta["title"]), "is already on the channel")
+        return
     body = json.dumps({
         "snippet": {"title": meta["title"], "description": meta["description"], "tags": meta["tags"],
                     "categoryId": meta.get("category", "1"), "defaultLanguage": "en", "defaultAudioLanguage": "en"},
