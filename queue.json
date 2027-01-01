@@ -2017,5 +2017,259 @@
    }
   },
   "built": "2027-01-01"
+ },
+ {
+  "slug": "saved-seat",
+  "engine": "jelly",
+  "module": "s_seat",
+  "kind": "short",
+  "ready": true,
+  "shape": "refusals",
+  "place": "cinema",
+  "title": "He saved this seat for somebody... 🍿 (not who you think)",
+  "description": "The movie is sold out and everyone wants the seat next to Mint. It's taken. But by who?",
+  "tags": [
+   "jelly",
+   "movie theater",
+   "cinema",
+   "saved seat",
+   "monster",
+   "popcorn",
+   "plot twist",
+   "unexpected",
+   "funny animation",
+   "shorts"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#animation",
+   "#funny"
+  ],
+  "localizations": {
+   "de": {
+    "title": "Er hält diesen Platz für jemanden frei... 🍿 (nicht wer du denkst)",
+    "description": "Das Kino ist ausverkauft und alle wollen den Platz neben Mint. Er ist besetzt. Aber von wem?\n\nEine kurze erfundene Geschichte. Animation und Musik sind mit KI-Hilfe in Code gemacht.\n\n#shorts #animation #funny"
+   },
+   "fr": {
+    "title": "Il garde cette place pour quelqu'un... 🍿 (pas qui tu crois)",
+    "description": "La salle est pleine et tout le monde veut la place à côté de Mint. Elle est prise. Mais par qui ?\n\nUne courte histoire inventée. L'animation et la musique sont faites en code avec l'aide de l'IA.\n\n#shorts #animation #funny"
+   },
+   "es": {
+    "title": "Guardó este asiento para alguien... 🍿 (no es quien crees)",
+    "description": "El cine está lleno y todos quieren el asiento junto a Mint. Está ocupado. ¿Pero por quién?\n\nUna historia corta de ficción. La animación y la música están hechas en código con ayuda de IA.\n\n#shorts #animation #funny"
+   },
+   "it": {
+    "title": "Ha tenuto questo posto per qualcuno... 🍿 (non chi pensi)",
+    "description": "Il cinema è pieno e tutti vogliono il posto accanto a Mint. È occupato. Ma da chi?\n\nUna breve storia di fantasia. Animazione e musica sono fatte in codice con l'aiuto dell'IA.\n\n#shorts #animation #funny"
+   },
+   "pt": {
+    "title": "Ele guardou este lugar para alguém... 🍿 (não é quem você pensa)",
+    "description": "O cinema está lotado e todos querem o lugar ao lado do Mint. Está ocupado. Mas por quem?\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #funny"
+   }
+  },
+  "built": "2027-01-01"
+ },
+ {
+  "slug": "last-color",
+  "engine": "jelly",
+  "module": "s_color",
+  "kind": "short",
+  "ready": true,
+  "shape": "gift that empties the giver",
+  "place": "grey meadow",
+  "title": "He gave away all his color 🎨 (what happens next...)",
+  "description": "One green jelly in a grey world. He gives a little color to everyone who asks. Soon there is none left for him.",
+  "tags": [
+   "jelly",
+   "color",
+   "grey world",
+   "kindness",
+   "heartwarming",
+   "wholesome",
+   "satisfying",
+   "rainbow",
+   "animation",
+   "shorts"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#animation",
+   "#cute"
+  ],
+  "localizations": {
+   "de": {
+    "title": "Er verschenkte seine ganze Farbe 🎨 (was dann passiert...)",
+    "description": "Ein grünes Jelly in einer grauen Welt. Es gibt jedem ein wenig Farbe. Bald bleibt keine mehr für ihn.\n\nEine kurze erfundene Geschichte. Animation und Musik sind mit KI-Hilfe in Code gemacht.\n\n#shorts #animation #cute"
+   },
+   "fr": {
+    "title": "Il a donné toute sa couleur 🎨 (et ensuite...)",
+    "description": "Une gelée verte dans un monde gris. Il donne un peu de couleur à chacun. Bientôt, il n'en reste plus pour lui.\n\nUne courte histoire inventée. L'animation et la musique sont faites en code avec l'aide de l'IA.\n\n#shorts #animation #cute"
+   },
+   "es": {
+    "title": "Regaló todo su color 🎨 (lo que pasa después...)",
+    "description": "Una gelatina verde en un mundo gris. Le da un poco de color a cada uno. Pronto no queda nada para él.\n\nUna historia corta de ficción. La animación y la música están hechas en código con ayuda de IA.\n\n#shorts #animation #cute"
+   },
+   "it": {
+    "title": "Ha regalato tutto il suo colore 🎨 (e poi...)",
+    "description": "Una gelatina verde in un mondo grigio. Dà un po' di colore a tutti. Presto non ne resta più per lui.\n\nUna breve storia di fantasia. Animazione e musica sono fatte in codice con l'aiuto dell'IA.\n\n#shorts #animation #cute"
+   },
+   "pt": {
+    "title": "Ele deu toda a sua cor 🎨 (o que acontece depois...)",
+    "description": "Uma gelatina verde em um mundo cinza. Ele dá um pouco de cor a cada um. Logo não sobra nada para ele.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #cute"
+   }
+  },
+  "built": "2027-01-01"
+ },
+ {
+  "slug": "how-high",
+  "engine": "jelly",
+  "module": "s_bounce",
+  "kind": "short",
+  "ready": true,
+  "shape": "heights and a swap",
+  "place": "trampoline to the moon",
+  "title": "How high can he jump? 🚀 (the last one is silly)",
+  "description": "One trampoline. The roof. The birds. An airplane. And then the moon, where somebody is already jumping.",
+  "tags": [
+   "jelly",
+   "trampoline",
+   "how high",
+   "moon",
+   "jump",
+   "satisfying",
+   "funny animation",
+   "space",
+   "wait for it",
+   "shorts"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#animation",
+   "#funny"
+  ],
+  "localizations": {
+   "de": {
+    "title": "Wie hoch kann er springen? 🚀 (der letzte ist verrückt)",
+    "description": "Ein Trampolin. Das Dach. Die Vögel. Ein Flugzeug. Und dann der Mond, auf dem schon jemand springt.\n\nEine kurze erfundene Geschichte. Animation und Musik sind mit KI-Hilfe in Code gemacht.\n\n#shorts #animation #funny"
+   },
+   "fr": {
+    "title": "Jusqu'où peut-il sauter ? 🚀 (le dernier est fou)",
+    "description": "Un trampoline. Le toit. Les oiseaux. Un avion. Et puis la Lune, où quelqu'un saute déjà.\n\nUne courte histoire inventée. L'animation et la musique sont faites en code avec l'aide de l'IA.\n\n#shorts #animation #funny"
+   },
+   "es": {
+    "title": "¿Qué tan alto puede saltar? 🚀 (el último es una locura)",
+    "description": "Una cama elástica. El tejado. Los pájaros. Un avión. Y luego la Luna, donde alguien ya está saltando.\n\nUna historia corta de ficción. La animación y la música están hechas en código con ayuda de IA.\n\n#shorts #animation #funny"
+   },
+   "it": {
+    "title": "Quanto in alto può saltare? 🚀 (l'ultimo è assurdo)",
+    "description": "Un trampolino. Il tetto. Gli uccelli. Un aereo. E poi la Luna, dove qualcuno sta già saltando.\n\nUna breve storia di fantasia. Animazione e musica sono fatte in codice con l'aiuto dell'IA.\n\n#shorts #animation #funny"
+   },
+   "pt": {
+    "title": "Até que altura ele consegue pular? 🚀 (o último é uma loucura)",
+    "description": "Um trampolim. O telhado. Os pássaros. Um avião. E depois a Lua, onde alguém já está pulando.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #funny"
+   }
+  },
+  "built": "2027-01-01"
+ },
+ {
+  "slug": "sheep-number-4",
+  "engine": "jelly",
+  "module": "s_sheep",
+  "kind": "short",
+  "ready": true,
+  "shape": "stuck queue",
+  "place": "dream meadow",
+  "title": "Sheep number 4 won't jump 🐑 (he can't sleep)",
+  "description": "One, two, three... and then number four just stands there. So he gets out of bed to help. Big mistake.",
+  "tags": [
+   "jelly",
+   "counting sheep",
+   "can't sleep",
+   "sheep",
+   "insomnia",
+   "relatable",
+   "stubborn",
+   "funny animation",
+   "wait for it",
+   "shorts"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#animation",
+   "#funny"
+  ],
+  "localizations": {
+   "de": {
+    "title": "Schaf Nummer 4 will nicht springen 🐑 (er kann nicht schlafen)",
+    "description": "Eins, zwei, drei... und Nummer vier steht einfach da. Also steigt er aus dem Bett und hilft. Großer Fehler.\n\nEine kurze erfundene Geschichte. Animation und Musik sind mit KI-Hilfe in Code gemacht.\n\n#shorts #animation #funny"
+   },
+   "fr": {
+    "title": "Le mouton numéro 4 refuse de sauter 🐑 (il n'arrive pas à dormir)",
+    "description": "Un, deux, trois... et le numéro quatre reste planté là. Alors il sort du lit pour l'aider. Grosse erreur.\n\nUne courte histoire inventée. L'animation et la musique sont faites en code avec l'aide de l'IA.\n\n#shorts #animation #funny"
+   },
+   "es": {
+    "title": "La oveja número 4 no quiere saltar 🐑 (no puede dormir)",
+    "description": "Una, dos, tres... y la número cuatro se queda ahí parada. Así que sale de la cama a ayudar. Gran error.\n\nUna historia corta de ficción. La animación y la música están hechas en código con ayuda de IA.\n\n#shorts #animation #funny"
+   },
+   "it": {
+    "title": "La pecora numero 4 non vuole saltare 🐑 (non riesce a dormire)",
+    "description": "Uno, due, tre... e la numero quattro resta lì ferma. Così scende dal letto per aiutarla. Grosso errore.\n\nUna breve storia di fantasia. Animazione e musica sono fatte in codice con l'aiuto dell'IA.\n\n#shorts #animation #funny"
+   },
+   "pt": {
+    "title": "A ovelha número 4 não quer pular 🐑 (ele não consegue dormir)",
+    "description": "Uma, duas, três... e a número quatro fica parada. Então ele sai da cama para ajudar. Grande erro.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #funny"
+   }
+  },
+  "built": "2027-01-01"
+ },
+ {
+  "slug": "id-photo",
+  "engine": "jelly",
+  "module": "s_idphoto",
+  "kind": "short",
+  "ready": true,
+  "shape": "tries shown as pictures",
+  "place": "photo booth",
+  "title": "One normal ID photo. That's all he wants 📸",
+  "description": "Four tries, one photo booth, zero normal pictures. Guess which one ends up on his ID card.",
+  "tags": [
+   "jelly",
+   "id photo",
+   "passport photo",
+   "photo booth",
+   "relatable",
+   "fail",
+   "funny animation",
+   "don't blink",
+   "shorts"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#animation",
+   "#funny"
+  ],
+  "localizations": {
+   "de": {
+    "title": "Ein normales Passfoto. Mehr will er nicht 📸",
+    "description": "Vier Versuche, ein Fotoautomat, kein normales Bild. Rate, welches auf seinem Ausweis landet.\n\nEine kurze erfundene Geschichte. Animation und Musik sind mit KI-Hilfe in Code gemacht.\n\n#shorts #animation #funny"
+   },
+   "fr": {
+    "title": "Une photo d'identité normale. C'est tout ce qu'il veut 📸",
+    "description": "Quatre essais, un photomaton, zéro photo normale. Devine laquelle finit sur sa carte.\n\nUne courte histoire inventée. L'animation et la musique sont faites en code avec l'aide de l'IA.\n\n#shorts #animation #funny"
+   },
+   "es": {
+    "title": "Una foto de carnet normal. Es todo lo que quiere 📸",
+    "description": "Cuatro intentos, un fotomatón, cero fotos normales. Adivina cuál acaba en su carnet.\n\nUna historia corta de ficción. La animación y la música están hechas en código con ayuda de IA.\n\n#shorts #animation #funny"
+   },
+   "it": {
+    "title": "Una fototessera normale. Non chiede altro 📸",
+    "description": "Quattro tentativi, una cabina, zero foto normali. Indovina quale finisce sul suo documento.\n\nUna breve storia di fantasia. Animazione e musica sono fatte in codice con l'aiuto dell'IA.\n\n#shorts #animation #funny"
+   },
+   "pt": {
+    "title": "Uma foto de documento normal. É só o que ele quer 📸",
+    "description": "Quatro tentativas, uma cabine, nenhuma foto normal. Adivinhe qual vai parar no documento.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #funny"
+   }
+  },
+  "built": "2027-01-01"
  }
 ]

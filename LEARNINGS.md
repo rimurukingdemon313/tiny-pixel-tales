@@ -23,3 +23,5 @@ someone), the rest comedy shapes. Titles ask a question the ending answers.
 
 ## Tiny Jelly Tales
 First five went public Jan 1, 2027. Numbers start filling in from the 6-hourly stats run.
+
+First look, Jan 1 13:22 UTC: "Where is Pinky?" (guess, beach) had 53 views 12 minutes after going public. Too early to rank anything.

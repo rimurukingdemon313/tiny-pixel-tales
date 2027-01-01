@@ -96,7 +96,7 @@ class Canvas:
         c = self.c
         c.save()
         c.translate(x, y)
-        c.scale(rx, ry)
+        c.scale(rx if abs(rx) > 1e-3 else 1e-3, ry if abs(ry) > 1e-3 else 1e-3)     # a size of zero would stop cairo
         c.arc(0, 0, 1, 0, TAU)
         c.restore()
 
@@ -326,7 +326,10 @@ def place(buf, clip, at):
 
 
 def save_wav(path, a):
-    a = a / max(1.0, np.abs(a).max() / 0.95)
+    # even loudness: bring quiet mixes up to about -18 dB, and round off single sharp peaks instead of turning everything down
+    a = a * np.clip(0.125 / max(1e-6, np.sqrt(np.mean(a ** 2))), 0.7, 3.5)
+    p = np.abs(a)
+    a = np.where(p > 0.7, np.sign(a) * (0.7 + 0.24 * np.tanh((p - 0.7) / 0.24)), a)
     with wave.open(path, "w") as w:
         w.setnchannels(1)
         w.setsampwidth(2)

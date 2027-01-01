@@ -56,3 +56,8 @@ fixed or dropped. Status: idea > built > checked > scheduled > public.
 | 41 | He made ONE tiny snowball ❄️ (watch it grow) (built) | growing roll | snow mountain |
 | 42 | "Just 5 more minutes" ⏰ (look at the window) (built) | one button again and again | bedroom |
 | 43 | The claw machine is rigged 🧸 (so he climbed in) (built) | trade places | arcade |
+| 44 | He saved this seat for somebody... 🍿 (not who you think) (built) | refusals | cinema |
+| 45 | He gave away all his color 🎨 (what happens next...) (built) | gift that empties the giver | grey meadow |
+| 46 | How high can he jump? 🚀 (the last one is silly) (built) | heights and a swap | trampoline to the moon |
+| 47 | Sheep number 4 won't jump 🐑 (he can't sleep) (built) | stuck queue | dream meadow |
+| 48 | One normal ID photo. That's all he wants 📸 (built) | tries shown as pictures | photo booth |
