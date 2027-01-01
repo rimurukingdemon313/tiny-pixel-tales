@@ -45,3 +45,9 @@ fixed or dropped. Status: idea > built > checked > scheduled > public.
 | 30 | He chased it 4 times, then he waited 🍪 (built) | physics trick | space station |
 | 31 | Will he ever fit in? 🔺🟦 (built: the star hole was his all along) | heart | nursery |
 | 32 | Something is following him... 🌙 (built: a kitten with his scarf) | suspense reveal | night street |
+| 33 | Nobody ever wrote back... 🍾 (day 100) (built) | day counter | island |
+| 34 | Can he lift an elephant? 🐘 (wait for the last one) (built) | balance pile | playground |
+| 35 | What's at the very bottom of the ocean? 🌊 (don't pull it) (built) | descent meter | deep sea |
+| 36 | He did everything. It never grew. 🌱 (or did it?) (built) | world turned over | tiny planet |
+| 37 | Count the people in the painting 🖼️ (every time it blinks) (built) | countdown the viewer sees first | museum |
+| 38 | Nobody knows what this line is for 🤔 (built) | mystery circle | town square |

@@ -1463,5 +1463,307 @@
    }
   },
   "built": "2027-01-01"
+ },
+ {
+  "slug": "bottle-day-100",
+  "engine": "jelly",
+  "module": "s_bottle",
+  "kind": "short",
+  "ready": true,
+  "shape": "day counter",
+  "place": "island",
+  "title": "Nobody ever wrote back... 🍾 (day 100)",
+  "description": "One tiny island, one message in a bottle every day. On day 100 he stops waiting. Then: clink.",
+  "tags": [
+   "jelly",
+   "message in a bottle",
+   "island",
+   "lonely",
+   "friendship",
+   "heartwarming",
+   "wholesome",
+   "twist ending",
+   "shorts"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#animation",
+   "#cute"
+  ],
+  "localizations": {
+   "de": {
+    "title": "Niemand hat je geantwortet... 🍾 (Tag 100)",
+    "description": "Eine winzige Insel, jeden Tag eine Flaschenpost. An Tag 100 hört er auf zu warten. Dann: klirr.\n\nEine kurze erfundene Geschichte. Animation und Musik sind mit KI-Hilfe in Code gemacht.\n\n#shorts #animation #cute"
+   },
+   "fr": {
+    "title": "Personne n'a jamais répondu... 🍾 (jour 100)",
+    "description": "Une île minuscule, une bouteille à la mer chaque jour. Au jour 100, il n'attend plus. Et là : cling.\n\nUne courte histoire inventée. L'animation et la musique sont faites en code avec l'aide de l'IA.\n\n#shorts #animation #cute"
+   },
+   "es": {
+    "title": "Nadie le respondió nunca... 🍾 (día 100)",
+    "description": "Una isla diminuta, un mensaje en una botella cada día. El día 100 deja de esperar. Entonces: clin.\n\nUna historia corta de ficción. La animación y la música están hechas en código con ayuda de IA.\n\n#shorts #animation #cute"
+   },
+   "it": {
+    "title": "Nessuno ha mai risposto... 🍾 (giorno 100)",
+    "description": "Un'isola minuscola, un messaggio in bottiglia ogni giorno. Al giorno 100 smette di aspettare. Poi: clin.\n\nUna breve storia di fantasia. Animazione e musica sono fatte in codice con l'aiuto dell'IA.\n\n#shorts #animation #cute"
+   },
+   "pt": {
+    "title": "Ninguém nunca respondeu... 🍾 (dia 100)",
+    "description": "Uma ilha minúscula, uma mensagem na garrafa todo dia. No dia 100 ele para de esperar. Então: plim.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #cute"
+   }
+  },
+  "built": "2027-01-01"
+ },
+ {
+  "slug": "lift-the-elephant",
+  "engine": "jelly",
+  "module": "s_seesaw",
+  "kind": "short",
+  "ready": true,
+  "shape": "balance pile",
+  "place": "playground",
+  "title": "Can he lift an elephant? 🐘 (wait for the last one)",
+  "description": "A brick. An anvil. A piano. A car. The elephant still won't move. Then something very small lands on top.",
+  "tags": [
+   "jelly",
+   "elephant",
+   "seesaw",
+   "balance",
+   "physics",
+   "playground",
+   "ladybug",
+   "twist ending",
+   "funny animation",
+   "shorts"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#animation",
+   "#funny"
+  ],
+  "localizations": {
+   "de": {
+    "title": "Kann er einen Elefanten heben? 🐘 (warte auf das Letzte)",
+    "description": "Ein Ziegel. Ein Amboss. Ein Klavier. Ein Auto. Der Elefant bewegt sich nicht. Dann landet etwas ganz Kleines oben drauf.\n\nEine kurze erfundene Geschichte. Animation und Musik sind mit KI-Hilfe in Code gemacht.\n\n#shorts #animation #funny"
+   },
+   "fr": {
+    "title": "Peut-il soulever un éléphant ? 🐘 (attends le dernier)",
+    "description": "Une brique. Une enclume. Un piano. Une voiture. L'éléphant ne bouge pas. Puis quelque chose de tout petit se pose au sommet.\n\nUne courte histoire inventée. L'animation et la musique sont faites en code avec l'aide de l'IA.\n\n#shorts #animation #funny"
+   },
+   "es": {
+    "title": "¿Puede levantar un elefante? 🐘 (espera al último)",
+    "description": "Un ladrillo. Un yunque. Un piano. Un coche. El elefante no se mueve. Entonces algo muy pequeño se posa arriba.\n\nUna historia corta de ficción. La animación y la música están hechas en código con ayuda de IA.\n\n#shorts #animation #funny"
+   },
+   "it": {
+    "title": "Riesce a sollevare un elefante? 🐘 (aspetta l'ultimo)",
+    "description": "Un mattone. Un'incudine. Un pianoforte. Un'auto. L'elefante non si muove. Poi qualcosa di piccolissimo si posa in cima.\n\nUna breve storia di fantasia. Animazione e musica sono fatte in codice con l'aiuto dell'IA.\n\n#shorts #animation #funny"
+   },
+   "pt": {
+    "title": "Ele consegue levantar um elefante? 🐘 (espere o último)",
+    "description": "Um tijolo. Uma bigorna. Um piano. Um carro. O elefante não se mexe. Então algo bem pequeno pousa no topo.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #funny"
+   }
+  },
+  "built": "2027-01-01"
+ },
+ {
+  "slug": "bottom-of-the-ocean",
+  "engine": "jelly",
+  "module": "s_dive",
+  "kind": "short",
+  "ready": true,
+  "shape": "descent meter",
+  "place": "deep sea",
+  "title": "What's at the very bottom of the ocean? 🌊 (don't pull it)",
+  "description": "10 meters. 100. 1,000. 10,000. The deeper he goes, the darker it gets. And at the bottom, there's a sign.",
+  "tags": [
+   "jelly",
+   "deep sea",
+   "ocean",
+   "how deep",
+   "whale",
+   "bottom of the ocean",
+   "twist ending",
+   "funny animation",
+   "shorts"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#animation",
+   "#funny"
+  ],
+  "localizations": {
+   "de": {
+    "title": "Was ist ganz unten im Ozean? 🌊 (nicht ziehen)",
+    "description": "10 Meter. 100. 1.000. 10.000. Je tiefer er sinkt, desto dunkler wird es. Und ganz unten steht ein Schild.\n\nEine kurze erfundene Geschichte. Animation und Musik sind mit KI-Hilfe in Code gemacht.\n\n#shorts #animation #funny"
+   },
+   "fr": {
+    "title": "Qu'y a-t-il tout au fond de l'océan ? 🌊 (ne tire pas)",
+    "description": "10 mètres. 100. 1 000. 10 000. Plus il descend, plus il fait noir. Et tout au fond, il y a un panneau.\n\nUne courte histoire inventée. L'animation et la musique sont faites en code avec l'aide de l'IA.\n\n#shorts #animation #funny"
+   },
+   "es": {
+    "title": "¿Qué hay en el fondo del océano? 🌊 (no tires)",
+    "description": "10 metros. 100. 1.000. 10.000. Cuanto más baja, más oscuro está. Y en el fondo hay un cartel.\n\nUna historia corta de ficción. La animación y la música están hechas en código con ayuda de IA.\n\n#shorts #animation #funny"
+   },
+   "it": {
+    "title": "Cosa c'è in fondo all'oceano? 🌊 (non tirare)",
+    "description": "10 metri. 100. 1.000. 10.000. Più scende, più è buio. E sul fondo c'è un cartello.\n\nUna breve storia di fantasia. Animazione e musica sono fatte in codice con l'aiuto dell'IA.\n\n#shorts #animation #funny"
+   },
+   "pt": {
+    "title": "O que há no fundo do oceano? 🌊 (não puxe)",
+    "description": "10 metros. 100. 1.000. 10.000. Quanto mais fundo, mais escuro. E lá no fundo há uma placa.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #funny"
+   }
+  },
+  "built": "2027-01-01"
+ },
+ {
+  "slug": "the-seed",
+  "engine": "jelly",
+  "module": "s_seed",
+  "kind": "short",
+  "ready": true,
+  "shape": "world turned over",
+  "place": "tiny planet",
+  "title": "He did everything. It never grew. 🌱 (or did it?)",
+  "description": "One tiny planet, one seed. Water, sunshine, a song, a hug: nothing. Then look at the other side.",
+  "tags": [
+   "jelly",
+   "seed",
+   "flower",
+   "tiny planet",
+   "patience",
+   "never give up",
+   "heartwarming",
+   "wholesome",
+   "twist ending",
+   "shorts"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#animation",
+   "#cute"
+  ],
+  "localizations": {
+   "de": {
+    "title": "Er tat alles. Sie wuchs nie. 🌱 (oder doch?)",
+    "description": "Ein winziger Planet, ein Samen. Wasser, Sonne, ein Lied, eine Umarmung: nichts. Dann schau auf die andere Seite.\n\nEine kurze erfundene Geschichte. Animation und Musik sind mit KI-Hilfe in Code gemacht.\n\n#shorts #animation #cute"
+   },
+   "fr": {
+    "title": "Il a tout fait. Elle n'a jamais poussé. 🌱 (ou si ?)",
+    "description": "Une planète minuscule, une graine. De l'eau, du soleil, une chanson, un câlin : rien. Puis regarde de l'autre côté.\n\nUne courte histoire inventée. L'animation et la musique sont faites en code avec l'aide de l'IA.\n\n#shorts #animation #cute"
+   },
+   "es": {
+    "title": "Lo hizo todo. Nunca creció. 🌱 (¿o sí?)",
+    "description": "Un planeta diminuto, una semilla. Agua, sol, una canción, un abrazo: nada. Ahora mira el otro lado.\n\nUna historia corta de ficción. La animación y la música están hechas en código con ayuda de IA.\n\n#shorts #animation #cute"
+   },
+   "it": {
+    "title": "Ha fatto di tutto. Non è mai cresciuto. 🌱 (o forse sì?)",
+    "description": "Un pianeta minuscolo, un seme. Acqua, sole, una canzone, un abbraccio: niente. Poi guarda dall'altra parte.\n\nUna breve storia di fantasia. Animazione e musica sono fatte in codice con l'aiuto dell'IA.\n\n#shorts #animation #cute"
+   },
+   "pt": {
+    "title": "Ele fez de tudo. Nunca cresceu. 🌱 (ou cresceu?)",
+    "description": "Um planeta minúsculo, uma semente. Água, sol, uma canção, um abraço: nada. Agora olhe o outro lado.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #cute"
+   }
+  },
+  "built": "2027-01-01"
+ },
+ {
+  "slug": "count-the-painting",
+  "engine": "jelly",
+  "module": "s_paint",
+  "kind": "short",
+  "ready": true,
+  "shape": "countdown the viewer sees first",
+  "place": "museum",
+  "title": "Count the people in the painting 🖼️ (every time it blinks)",
+  "description": "A quiet night at the museum. Five friends in one painting. The light blinks, and then there are four.",
+  "tags": [
+   "jelly",
+   "museum",
+   "painting",
+   "night guard",
+   "count them",
+   "spot the difference",
+   "surprise",
+   "twist ending",
+   "shorts"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#animation",
+   "#funny"
+  ],
+  "localizations": {
+   "de": {
+    "title": "Zähl die Leute im Bild 🖼️ (jedes Mal, wenn es blinkt)",
+    "description": "Eine ruhige Nacht im Museum. Fünf Freunde auf einem Bild. Das Licht flackert, und dann sind es vier.\n\nEine kurze erfundene Geschichte. Animation und Musik sind mit KI-Hilfe in Code gemacht.\n\n#shorts #animation #funny"
+   },
+   "fr": {
+    "title": "Compte les personnages du tableau 🖼️ (à chaque clignotement)",
+    "description": "Une nuit calme au musée. Cinq amis sur un tableau. La lumière clignote, et ils ne sont plus que quatre.\n\nUne courte histoire inventée. L'animation et la musique sont faites en code avec l'aide de l'IA.\n\n#shorts #animation #funny"
+   },
+   "es": {
+    "title": "Cuenta a los del cuadro 🖼️ (cada vez que parpadea)",
+    "description": "Una noche tranquila en el museo. Cinco amigos en un cuadro. La luz parpadea y entonces son cuatro.\n\nUna historia corta de ficción. La animación y la música están hechas en código con ayuda de IA.\n\n#shorts #animation #funny"
+   },
+   "it": {
+    "title": "Conta i personaggi nel quadro 🖼️ (ogni volta che lampeggia)",
+    "description": "Una notte tranquilla al museo. Cinque amici in un quadro. La luce lampeggia, e poi sono quattro.\n\nUna breve storia di fantasia. Animazione e musica sono fatte in codice con l'aiuto dell'IA.\n\n#shorts #animation #funny"
+   },
+   "pt": {
+    "title": "Conte quem está no quadro 🖼️ (toda vez que pisca)",
+    "description": "Uma noite calma no museu. Cinco amigos em um quadro. A luz pisca, e então são quatro.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #funny"
+   }
+  },
+  "built": "2027-01-01"
+ },
+ {
+  "slug": "what-is-this-line",
+  "engine": "jelly",
+  "module": "s_line",
+  "kind": "short",
+  "ready": true,
+  "shape": "mystery circle",
+  "place": "town square",
+  "title": "Nobody knows what this line is for 🤔",
+  "description": "Mint joins a very long line. Everyone is waiting. Nobody can say for what. So he goes to look at the front.",
+  "tags": [
+   "jelly",
+   "waiting in line",
+   "mystery",
+   "plot twist",
+   "relatable",
+   "funny animation",
+   "loop",
+   "comedy",
+   "shorts"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#animation",
+   "#funny"
+  ],
+  "localizations": {
+   "de": {
+    "title": "Keiner weiß, wofür diese Schlange ist 🤔",
+    "description": "Mint stellt sich in eine sehr lange Schlange. Alle warten. Keiner weiß worauf. Also geht er nach vorne schauen.\n\nEine kurze erfundene Geschichte. Animation und Musik sind mit KI-Hilfe in Code gemacht.\n\n#shorts #animation #funny"
+   },
+   "fr": {
+    "title": "Personne ne sait à quoi sert cette file 🤔",
+    "description": "Mint rejoint une très longue file. Tout le monde attend. Personne ne sait quoi. Alors il va voir devant.\n\nUne courte histoire inventée. L'animation et la musique sont faites en code avec l'aide de l'IA.\n\n#shorts #animation #funny"
+   },
+   "es": {
+    "title": "Nadie sabe para qué es esta fila 🤔",
+    "description": "Mint se pone en una fila larguísima. Todos esperan. Nadie sabe qué. Así que va a mirar al principio.\n\nUna historia corta de ficción. La animación y la música están hechas en código con ayuda de IA.\n\n#shorts #animation #funny"
+   },
+   "it": {
+    "title": "Nessuno sa per cosa sia questa fila 🤔",
+    "description": "Mint si mette in una fila lunghissima. Tutti aspettano. Nessuno sa cosa. Così va a guardare davanti.\n\nUna breve storia di fantasia. Animazione e musica sono fatte in codice con l'aiuto dell'IA.\n\n#shorts #animation #funny"
+   },
+   "pt": {
+    "title": "Ninguém sabe para que é esta fila 🤔",
+    "description": "Mint entra em uma fila muito longa. Todos esperam. Ninguém sabe o quê. Então ele vai olhar na frente.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #funny"
+   }
+  },
+  "built": "2027-01-01"
  }
 ]
