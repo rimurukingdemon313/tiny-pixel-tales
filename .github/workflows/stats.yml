@@ -1,0 +1,31 @@
+# Read-only: records what viewers see on the channel page (channel.json) and each short's numbers (stats.json).
+# Runs every 6 hours and when the stats code changes. Changes nothing on YouTube.
+name: stats
+on:
+  schedule:
+    - cron: "40 */6 * * *"
+  push:
+    branches: [main]
+    paths: [studio/stats.py, .github/workflows/stats.yml]
+  workflow_dispatch:
+permissions: {contents: write}
+concurrency: {group: stats, cancel-in-progress: false}
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13"}
+      - run: python studio/stats.py | tee -a "$GITHUB_STEP_SUMMARY"
+      - run: python studio/adapt.py | tee -a "$GITHUB_STEP_SUMMARY"
+      - run: |
+          git config user.name pixel-bot
+          git config user.email pixel-bot@users.noreply.github.com
+          git add stats.json channel.json
+          git diff --cached --quiet || { git commit -qm "Stats $(date -u +%F_%H%M)" && git pull -q --rebase origin main && git push -q; }

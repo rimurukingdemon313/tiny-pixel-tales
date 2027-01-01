@@ -1,11 +1,16 @@
-# Tiny Pixel Tales
+# Tiny Jelly Tales
 
-Short pixel-art "what if" stories with a twist, drawn in code, narrated by a free AI voice and published by GitHub Actions. Every story is fiction and says so in its description.
+Short, wordless jelly cartoons for viewers in the USA and Europe: a goal you see in the first second, fast gags, a twist
+at the end. Drawn and scored in code (cairo + numpy), rendered and published by GitHub Actions. Every short is fiction
+and says so in its description. Audience: everyone (not made for kids).
 
-- **Stop it:** Actions > publish > "..." > Disable workflow.
-- **Switch uploads on:** Settings > Secrets and variables > Actions > Variables > `UPLOAD` = `on`.
-- **Go public:** the same place, `PRIVACY` = `public`. Without it, uploads are private.
+- **Stop publishing:** set `"upload": false` in `settings.json` (or Actions > publish > Disable workflow).
+- **Times:** `slots_utc` in `settings.json` (13:10, 15:10, 17:10, 19:10, 21:10 UTC = US daytime, European evening).
+  Each short goes up private and YouTube makes it public at its slot.
+- **What goes out:** entries in `queue.json` with `"ready": true`, only after the owner said yes to that batch.
+- **Numbers:** `stats.json` (views, likes per short) and `channel.json` (the channel page as viewers see it), every 6 hours.
 - **Channel connection (Secrets):** `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`.
 - **Site and privacy policy:** `docs/` (GitHub Pages).
 
-Music and sound are made in code (`engine/chip.py`). The narrator is Kokoro (open model, kokoro-onnx).
+The first looks (pixel art with a narrator, and 3D clay) were dropped; their code stays in `engine/`, `shorts/` and
+`archive/pixel_queue.json` and is not used.

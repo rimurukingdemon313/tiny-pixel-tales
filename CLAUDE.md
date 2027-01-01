@@ -1,28 +1,31 @@
-# Tiny Pixel Tales: how this repository works
+# Tiny Jelly Tales: how this repository works
 
-A YouTube channel of short pixel-art "what if" stories with a twist, for viewers in the USA and Europe.
-Everything public is in simple English. 
+A YouTube channel of short jelly cartoons for viewers in the USA and Europe. Everything public is in simple English.
 
 
 | Piece | What it does |
 |---|---|
-| `engine/px.py` | 270x480 pixel canvas scaled 4x to 1080x1920, 5x7 pixel font, hook strip, captions |
-| `engine/sprites.py` | characters and props drawn as text |
-| `engine/voice.py` | Kokoro narrator; times every line so pictures follow the voice |
-| `engine/chip.py` | 8-bit music and sound effects made in code |
-| `engine/story.py` | glue: a story module in `shorts/` defines HOOK, LINES, draw(), sfx() |
-| `queue.json` | stories in publishing order; `ready: true` means checked and allowed to go out |
-| `studio/make.py`, `studio/upload.py` | render one story; upload it (state in `published.json`) |
-| `.github/workflows/publish.yml` | three runs a day, 17:10, 19:10, 21:10 UTC (evening in Europe, afternoon in the USA) |
+| `jelly/kit.py` | canvas (1080x1920, 30 fps), text layer, sound synth, render to mp4 |
+| `jelly/kit2.py` | the see-through gumdrop jelly (`jelly2`), faces, camera with parallax, droplets, light |
+| `jelly/s_*.py` | one short each: `scene(t)`, `sound(path)`, `END`, `META` |
+| `queue.json` | shorts in order; `shape` and `place` feed the learning; `ready: true` only after the owner's yes |
+| `settings.json` | upload on/off, privacy, daily slots, shorts per run |
+| `studio/make.py`, `studio/upload.py` | render one short; upload it private with a publish time (state in `published.json`) |
+| `studio/stats.py`, `studio/adapt.py` | read-only numbers every 6 hours; which shapes, places and hours do best |
+| `.github/workflows/publish.yml`, `stats.yml` | publish the ready queue; collect numbers |
 
-## Rules for every short (from another shorts channel's numbers)
-- 15 to 30 seconds, 35 to 60 words. The promise is on the yellow strip from the first frame (at most 20 letters).
-- The hero talks to you in the first person, short spoken sentences, a feeling on every line.
-- One idea anyone gets without knowledge. The ending turns the story round and runs back into the first frame. No end card.
-- Something on screen counts (a clock, a floor number, a level). Hide one golden detail for a second viewing.
-- Every story is new: never the same situation or ending twice (YouTube removes monetization for repetitive, templated content).
-- Fiction only, and the description says so. No real people, no real tragedies, nothing made to upset for views, nothing for small children.
-- Never buy views, never misleading titles, never copy another channel's story, words or characters.
+## Quality gate (every short, before it enters the queue)
+1. Watch it start to end, then look at a contact sheet of at least 30 frames. Compare with a strong another shorts channel short.
+2. The goal or question is on screen in the first second. Something changes at least every second.
+3. A new world, villain, shape and opening: never repeat the previous five shorts in any of the four.
+   Shapes so far: chase, guess, tries, walk, rounds, nested, mirror, suspense, stealth.
+4. Text never covers a face or a character. Move the camera or put the text at the bottom.
+5. Every gag has a sound. The music changes at the twist.
+6. The title's promise really arrives in the video. No fake numbers ("only 1% can...").
+7. The ending is a real surprise and, where it can, runs back into the first frame.
+8. Nothing for small children only, nothing scary for its own sake, no real people, no copied characters, music or scripts.
+9. Render time stays under two minutes per short.
 
 ## Publishing
-Nothing uploads until the owner has seen the first batch and `UPLOAD` is `on`. Uploads stay private until `PRIVACY` = `public`.
+The owner sees every batch (titles, descriptions, times) and says yes before `ready` is set. Then a push to `main`
+uploads them. After each upload, check `published.json` for the id and `public_at`.
