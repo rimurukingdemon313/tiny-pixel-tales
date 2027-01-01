@@ -747,5 +747,52 @@
     "description": "Dois botões. Três rodadas. Toda escolha dá errado. Então na terceira rodada Mint tem uma ideia nova.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #funny"
    }
   }
+ },
+ {
+  "slug": "dollhouse",
+  "engine": "jelly",
+  "module": "s_doll",
+  "kind": "short",
+  "ready": false,
+  "shape": "illusion",
+  "place": "dollhouse",
+  "title": "Something is wrong with this room... 🏠 (3 clues)",
+  "description": "A cosy room, just his size. But the clock, the door and the window don't add up. Can you spot all three before he does?",
+  "tags": [
+   "jelly",
+   "illusion",
+   "dollhouse",
+   "spot the difference",
+   "twist ending",
+   "funny animation",
+   "shorts"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#animation",
+   "#puzzle"
+  ],
+  "localizations": {
+   "de": {
+    "title": "Mit diesem Zimmer stimmt was nicht... 🏠 (3 Hinweise)",
+    "description": "Ein gemütliches Zimmer, genau seine Größe. Aber die Uhr, die Tür und das Fenster passen nicht zusammen. Findest du alle drei vor ihm?\n\nEine kurze erfundene Geschichte. Animation und Musik sind mit KI-Hilfe in Code gemacht.\n\n#shorts #animation #puzzle"
+   },
+   "fr": {
+    "title": "Quelque chose cloche dans cette pièce... 🏠 (3 indices)",
+    "description": "Une pièce douillette, pile à sa taille. Mais l'horloge, la porte et la fenêtre ne collent pas. Tu trouves les trois avant lui ?\n\nUne courte histoire inventée. L'animation et la musique sont faites en code avec l'aide de l'IA.\n\n#shorts #animation #puzzle"
+   },
+   "es": {
+    "title": "Algo raro pasa en esta habitación... 🏠 (3 pistas)",
+    "description": "Una habitación acogedora, justo de su tamaño. Pero el reloj, la puerta y la ventana no cuadran. ¿Encuentras las tres antes que él?\n\nUna historia corta de ficción. La animación y la música están hechas en código con ayuda de IA.\n\n#shorts #animation #puzzle"
+   },
+   "it": {
+    "title": "C'è qualcosa che non va in questa stanza... 🏠 (3 indizi)",
+    "description": "Una stanza accogliente, proprio della sua misura. Ma l'orologio, la porta e la finestra non tornano. Li trovi tutti e tre prima di lui?\n\nUna breve storia di fantasia. Animazione e musica sono fatte in codice con l'aiuto dell'IA.\n\n#shorts #animation #puzzle"
+   },
+   "pt": {
+    "title": "Tem algo errado neste quarto... 🏠 (3 pistas)",
+    "description": "Um quarto aconchegante, do tamanho dele. Mas o relógio, a porta e a janela não batem. Você acha as três antes dele?\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #puzzle"
+   }
+  }
  }
 ]
