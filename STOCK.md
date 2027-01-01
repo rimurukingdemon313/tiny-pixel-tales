@@ -34,7 +34,7 @@ approved > scheduled > public.
 ## Batch 3 ideas (21 to 30)
 | # | Idea | Shape | Place |
 |---|---|---|---|
-| 21 | Five balloons carry him over the desert; cactus, bird, wind pop them one by one; he lands on a birthday cake | descent countdown | desert sky |
+| 21 | 5 balloons, 1 jelly, 0 plan 🎈 (built) | descent countdown | desert sky |
 | 22 | He makes friends with his reflection in a puddle; the sun dries it up; then the rain comes back | heart | rainy street |
 | 23 | Which one is NOT a jelly? Five lookalikes, one is a bar of soap | guess | bathroom |
 | 24 | The magician's hat: he pulls out a rabbit, a dove, a bigger hat... then the magician | magic | stage |
