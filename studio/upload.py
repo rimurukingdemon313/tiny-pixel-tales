@@ -150,6 +150,10 @@ def main(out):
     except RuntimeError as exc:  # refused at the door: nothing was sent, so it can go out later
         s.pop(meta["slug"]); save(s)
         print(f"YouTube refused {meta['slug']}: {exc}")
+        rf = ROOT / "refused.json"
+        log = json.loads(rf.read_text()) if rf.exists() else []
+        log.append({"slug": meta["slug"], "at": time.strftime("%Y-%m-%dT%H:%MZ", time.gmtime()), "reason": str(exc)[:400]})
+        rf.write_text(json.dumps(log[-20:], indent=1) + "\n")
         sys.exit(3 if "xceeded" in str(exc) or "HTTP 429" in str(exc) else 1)
     done = send({k.lower(): v for k, v in head.items()}["location"], video, auth)
     st = done.get("status", {})

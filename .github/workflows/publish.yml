@@ -45,9 +45,11 @@ jobs:
             [ -n "$slug" ] || break
             python studio/make.py "$slug" "out/$slug"
             [ "$on" = true ] || break
-            python studio/upload.py "out/$slug" | tee -a "$GITHUB_STEP_SUMMARY"
-            git add published.json
-            git diff --cached --quiet || { git commit -qm "Published $slug" && git pull -q --rebase origin main && git push -q; }
+            set +e; python studio/upload.py "out/$slug" > up.log 2>&1; rc=$?; set -e
+            cat up.log | tee -a "$GITHUB_STEP_SUMMARY"
+            git add published.json; [ -f refused.json ] && git add refused.json
+            git diff --cached --quiet || { git commit -qm "Published $slug (exit $rc)" && git pull -q --rebase origin main && git push -q; }
+            [ "$rc" -eq 0 ] || break             # refused: stop here and try again on the next run
           done
       - if: always()
         uses: actions/upload-artifact@v4
