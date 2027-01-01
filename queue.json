@@ -892,5 +892,54 @@
     "description": "Ele flutua sobre o deserto com cinco balões. O deserto tem outros planos. Conte com ele.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #funny"
    }
   }
+ },
+ {
+  "slug": "puddle-friend",
+  "engine": "jelly",
+  "module": "s_puddle",
+  "kind": "short",
+  "ready": false,
+  "shape": "heart",
+  "place": "rainy street",
+  "title": "His only friend was a puddle 💧",
+  "description": "After the rain, Mint finds a friend in a puddle. Then the sun comes out.",
+  "tags": [
+   "jelly",
+   "puddle",
+   "rain",
+   "reflection",
+   "friendship",
+   "wholesome",
+   "cute",
+   "animation",
+   "shorts"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#animation",
+   "#cute"
+  ],
+  "localizations": {
+   "de": {
+    "title": "Sein einziger Freund war eine Pfütze 💧",
+    "description": "Nach dem Regen findet Mint einen Freund in einer Pfütze. Dann kommt die Sonne raus.\n\nEine kurze erfundene Geschichte. Animation und Musik sind mit KI-Hilfe in Code gemacht.\n\n#shorts #animation #cute"
+   },
+   "fr": {
+    "title": "Son seul ami était une flaque 💧",
+    "description": "Après la pluie, Mint se fait un ami dans une flaque. Puis le soleil se lève.\n\nUne courte histoire inventée. L'animation et la musique sont faites en code avec l'aide de l'IA.\n\n#shorts #animation #cute"
+   },
+   "es": {
+    "title": "Su único amigo era un charco 💧",
+    "description": "Después de la lluvia, Mint encuentra un amigo en un charco. Luego sale el sol.\n\nUna historia corta de ficción. La animación y la música están hechas en código con ayuda de IA.\n\n#shorts #animation #cute"
+   },
+   "it": {
+    "title": "Il suo unico amico era una pozzanghera 💧",
+    "description": "Dopo la pioggia, Mint trova un amico in una pozzanghera. Poi esce il sole.\n\nUna breve storia di fantasia. Animazione e musica sono fatte in codice con l'aiuto dell'IA.\n\n#shorts #animation #cute"
+   },
+   "pt": {
+    "title": "O único amigo dele era uma poça 💧",
+    "description": "Depois da chuva, Mint encontra um amigo numa poça. Então o sol aparece.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #cute"
+   }
+  }
  }
 ]
