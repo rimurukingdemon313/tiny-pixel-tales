@@ -361,5 +361,53 @@
     "description": "Mint empilha cubos de açúcar para alcançar o morango no topo do bolo. Faltam dez. Ninguém contou de quem é a mesa.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #funny"
    }
   }
+ },
+ {
+  "slug": "will-anyone-pick-him",
+  "engine": "jelly",
+  "module": "s_blue",
+  "kind": "short",
+  "ready": false,
+  "shape": "heart",
+  "place": "candy shop",
+  "title": "Will anyone pick him? 💙",
+  "description": "Every jelly in the jar gets picked. One by one. He waits. He waves. He waits some more.",
+  "tags": [
+   "jelly",
+   "candy shop",
+   "cute",
+   "wholesome",
+   "lonely",
+   "friendship",
+   "animation",
+   "shorts"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#animation",
+   "#cute"
+  ],
+  "localizations": {
+   "de": {
+    "title": "Wird ihn jemand aussuchen? 💙",
+    "description": "Jedes Gummi im Glas wird ausgesucht. Eins nach dem anderen. Er wartet. Er winkt. Er wartet weiter.\n\nEine kurze erfundene Geschichte. Animation und Musik sind mit KI-Hilfe in Code gemacht.\n\n#shorts #animation #cute"
+   },
+   "fr": {
+    "title": "Est-ce que quelqu'un va le choisir ? 💙",
+    "description": "Chaque bonbon du bocal est choisi. Un par un. Il attend. Il fait coucou. Il attend encore.\n\nUne courte histoire inventée. L'animation et la musique sont faites en code avec l'aide de l'IA.\n\n#shorts #animation #cute"
+   },
+   "es": {
+    "title": "¿Alguien lo elegirá? 💙",
+    "description": "Todas las gominolas del frasco son elegidas. Una a una. Él espera. Saluda. Sigue esperando.\n\nUna historia corta de ficción. La animación y la música están hechas en código con ayuda de IA.\n\n#shorts #animation #cute"
+   },
+   "it": {
+    "title": "Qualcuno lo sceglierà? 💙",
+    "description": "Ogni caramella nel barattolo viene scelta. Una alla volta. Lui aspetta. Saluta. Aspetta ancora.\n\nUna breve storia di fantasia. Animazione e musica sono fatte in codice con l'aiuto dell'IA.\n\n#shorts #animation #cute"
+   },
+   "pt": {
+    "title": "Alguém vai escolher ele? 💙",
+    "description": "Cada bala do pote é escolhida. Uma por uma. Ele espera. Acena. Continua esperando.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #cute"
+   }
+  }
  }
 ]

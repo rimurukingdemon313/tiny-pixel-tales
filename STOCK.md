@@ -20,7 +20,7 @@ approved > scheduled > public.
 ## Batch 2 ideas (next ten)
 | # | Idea | Shape | Place |
 |---|---|---|---|
-| 11 | Nobody picks the blue jelly at the candy shop... until a kid does | heart | candy shop |
+| 11 | Will anyone pick him? 💙 (built: everyone gets picked, a tiny blue friend comes in through the mail slot) | heart | candy shop |
 | 12 | Will he find the other half of his heart-shaped jelly? | heart | fridge |
 | 13 | Tiny heist: steal one gummy bear past a laser grid of toothpicks | heist | bakery at night |
 | 14 | Rival jellies race down a rainy window | race | window |
