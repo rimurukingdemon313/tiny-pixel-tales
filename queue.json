@@ -131,7 +131,7 @@
   "engine": "jelly",
   "module": "s_box",
   "kind": "short",
-  "ready": false,
+  "ready": true,
   "shape": "nested",
   "place": "party",
   "title": "What's in the box? The last one is tiny... 🎁",
@@ -178,7 +178,7 @@
   "engine": "jelly",
   "module": "s_mirror",
   "kind": "short",
-  "ready": false,
+  "ready": true,
   "shape": "mirror",
   "place": "bathroom",
   "title": "His reflection is 0.5 seconds late... 🪞",
@@ -225,7 +225,7 @@
   "engine": "jelly",
   "module": "s_tank",
   "kind": "short",
-  "ready": false,
+  "ready": true,
   "shape": "suspense",
   "place": "pet shop",
   "title": "Shark in the fish tank?! Wait for it... 🦈",
@@ -272,7 +272,7 @@
   "engine": "jelly",
   "module": "s_shh",
   "kind": "short",
-  "ready": false,
+  "ready": true,
   "shape": "stealth",
   "place": "bedroom",
   "title": "Shh... don't wake him 🐶",
@@ -319,7 +319,7 @@
   "engine": "jelly",
   "module": "s_stack",
   "kind": "short",
-  "ready": false,
+  "ready": true,
   "shape": "tower",
   "place": "cafe",
   "title": "10 sugar cubes for one strawberry 🍓",
@@ -367,7 +367,7 @@
   "engine": "jelly",
   "module": "s_blue",
   "kind": "short",
-  "ready": false,
+  "ready": true,
   "shape": "heart",
   "place": "candy shop",
   "title": "Will anyone pick him? 💙",
@@ -415,7 +415,7 @@
   "engine": "jelly",
   "module": "s_heist",
   "kind": "short",
-  "ready": false,
+  "ready": true,
   "shape": "heist",
   "place": "bakery",
   "title": "The gummy heist: 4 lasers, 1 bear 🐻",
@@ -464,7 +464,7 @@
   "engine": "jelly",
   "module": "s_race",
   "kind": "short",
-  "ready": false,
+  "ready": true,
   "shape": "race",
   "place": "car window",
   "title": "Raindrop race: first to the bottom wins 🌧️",
@@ -512,7 +512,7 @@
   "engine": "jelly",
   "module": "s_friend",
   "kind": "short",
-  "ready": false,
+  "ready": true,
   "shape": "heart",
   "place": "winter window",
   "title": "He just wants one friend ❄️",
@@ -561,7 +561,7 @@
   "engine": "jelly",
   "module": "s_piano",
   "kind": "short",
-  "ready": false,
+  "ready": true,
   "shape": "music",
   "place": "concert hall",
   "title": "He plays the piano by jumping 🎹 (8 notes)",
@@ -609,7 +609,7 @@
   "engine": "jelly",
   "module": "s_freeze",
   "kind": "short",
-  "ready": false,
+  "ready": true,
   "shape": "timer",
   "place": "freezer",
   "title": "6 seconds to escape the freezer 🧊",
@@ -654,58 +654,11 @@
   }
  },
  {
-  "slug": "robot-vacuum",
-  "engine": "jelly",
-  "module": "s_vacuum",
-  "kind": "short",
-  "ready": false,
-  "shape": "hide and seek",
-  "place": "living room",
-  "title": "Hide from the robot vacuum! 🤖 (3 hiding spots)",
-  "description": "It beeps. It bumps. It never stops looking. Mint has three places to hide and one very bad idea.",
-  "tags": [
-   "jelly",
-   "robot vacuum",
-   "hide and seek",
-   "living room",
-   "twist ending",
-   "funny animation",
-   "shorts"
-  ],
-  "hashtags": [
-   "#shorts",
-   "#animation",
-   "#funny"
-  ],
-  "localizations": {
-   "de": {
-    "title": "Versteck dich vor dem Saugroboter! 🤖 (3 Verstecke)",
-    "description": "Er piept. Er stößt. Er sucht immer weiter. Mint hat drei Verstecke und eine sehr schlechte Idee.\n\nEine kurze erfundene Geschichte. Animation und Musik sind mit KI-Hilfe in Code gemacht.\n\n#shorts #animation #funny"
-   },
-   "fr": {
-    "title": "Cache-toi du robot aspirateur ! 🤖 (3 cachettes)",
-    "description": "Il bipe. Il cogne. Il ne s'arrête jamais de chercher. Mint a trois cachettes et une très mauvaise idée.\n\nUne courte histoire inventée. L'animation et la musique sont faites en code avec l'aide de l'IA.\n\n#shorts #animation #funny"
-   },
-   "es": {
-    "title": "¡Escóndete del robot aspirador! 🤖 (3 escondites)",
-    "description": "Pita. Choca. Nunca deja de buscar. Mint tiene tres escondites y una idea muy mala.\n\nUna historia corta de ficción. La animación y la música están hechas en código con ayuda de IA.\n\n#shorts #animation #funny"
-   },
-   "it": {
-    "title": "Nasconditi dal robot aspirapolvere! 🤖 (3 nascondigli)",
-    "description": "Fa bip. Sbatte. Non smette mai di cercare. Mint ha tre nascondigli e un'idea pessima.\n\nUna breve storia di fantasia. Animazione e musica sono fatte in codice con l'aiuto dell'IA.\n\n#shorts #animation #funny"
-   },
-   "pt": {
-    "title": "Se esconde do robô aspirador! 🤖 (3 esconderijos)",
-    "description": "Ele apita. Ele bate. Nunca para de procurar. Mint tem três esconderijos e uma ideia muito ruim.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #funny"
-   }
-  }
- },
- {
   "slug": "red-or-blue",
   "engine": "jelly",
   "module": "s_buttons",
   "kind": "short",
-  "ready": false,
+  "ready": true,
   "shape": "choice",
   "place": "lab",
   "title": "Red or blue? Both are a trap... 🔴🔵",
@@ -749,58 +702,11 @@
   }
  },
  {
-  "slug": "dollhouse",
-  "engine": "jelly",
-  "module": "s_doll",
-  "kind": "short",
-  "ready": false,
-  "shape": "illusion",
-  "place": "dollhouse",
-  "title": "Something is wrong with this room... 🏠 (3 clues)",
-  "description": "A cosy room, just his size. But the clock, the door and the window don't add up. Can you spot all three before he does?",
-  "tags": [
-   "jelly",
-   "illusion",
-   "dollhouse",
-   "spot the difference",
-   "twist ending",
-   "funny animation",
-   "shorts"
-  ],
-  "hashtags": [
-   "#shorts",
-   "#animation",
-   "#puzzle"
-  ],
-  "localizations": {
-   "de": {
-    "title": "Mit diesem Zimmer stimmt was nicht... 🏠 (3 Hinweise)",
-    "description": "Ein gemütliches Zimmer, genau seine Größe. Aber die Uhr, die Tür und das Fenster passen nicht zusammen. Findest du alle drei vor ihm?\n\nEine kurze erfundene Geschichte. Animation und Musik sind mit KI-Hilfe in Code gemacht.\n\n#shorts #animation #puzzle"
-   },
-   "fr": {
-    "title": "Quelque chose cloche dans cette pièce... 🏠 (3 indices)",
-    "description": "Une pièce douillette, pile à sa taille. Mais l'horloge, la porte et la fenêtre ne collent pas. Tu trouves les trois avant lui ?\n\nUne courte histoire inventée. L'animation et la musique sont faites en code avec l'aide de l'IA.\n\n#shorts #animation #puzzle"
-   },
-   "es": {
-    "title": "Algo raro pasa en esta habitación... 🏠 (3 pistas)",
-    "description": "Una habitación acogedora, justo de su tamaño. Pero el reloj, la puerta y la ventana no cuadran. ¿Encuentras las tres antes que él?\n\nUna historia corta de ficción. La animación y la música están hechas en código con ayuda de IA.\n\n#shorts #animation #puzzle"
-   },
-   "it": {
-    "title": "C'è qualcosa che non va in questa stanza... 🏠 (3 indizi)",
-    "description": "Una stanza accogliente, proprio della sua misura. Ma l'orologio, la porta e la finestra non tornano. Li trovi tutti e tre prima di lui?\n\nUna breve storia di fantasia. Animazione e musica sono fatte in codice con l'aiuto dell'IA.\n\n#shorts #animation #puzzle"
-   },
-   "pt": {
-    "title": "Tem algo errado neste quarto... 🏠 (3 pistas)",
-    "description": "Um quarto aconchegante, do tamanho dele. Mas o relógio, a porta e a janela não batem. Você acha as três antes dele?\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #puzzle"
-   }
-  }
- },
- {
   "slug": "waited-all-day",
   "engine": "jelly",
   "module": "s_wait",
   "kind": "short",
-  "ready": false,
+  "ready": true,
   "shape": "heart",
   "place": "park",
   "title": "He waited all day for his best friend 🐌",
@@ -841,6 +747,100 @@
    "pt": {
     "title": "Ele esperou o dia todo pelo melhor amigo 🐌",
     "description": "Dois pirulitos. Um banco. Manhã, chuva, pôr do sol, noite. Ele continua esperando. O melhor amigo está a caminho... devagar.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #cute"
+   }
+  }
+ },
+ {
+  "slug": "robot-vacuum",
+  "engine": "jelly",
+  "module": "s_vacuum",
+  "kind": "short",
+  "ready": true,
+  "shape": "hide and seek",
+  "place": "living room",
+  "title": "Hide from the robot vacuum! 🤖 (3 hiding spots)",
+  "description": "It beeps. It bumps. It never stops looking. Mint has three places to hide and one very bad idea.",
+  "tags": [
+   "jelly",
+   "robot vacuum",
+   "hide and seek",
+   "living room",
+   "twist ending",
+   "funny animation",
+   "shorts"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#animation",
+   "#funny"
+  ],
+  "localizations": {
+   "de": {
+    "title": "Versteck dich vor dem Saugroboter! 🤖 (3 Verstecke)",
+    "description": "Er piept. Er stößt. Er sucht immer weiter. Mint hat drei Verstecke und eine sehr schlechte Idee.\n\nEine kurze erfundene Geschichte. Animation und Musik sind mit KI-Hilfe in Code gemacht.\n\n#shorts #animation #funny"
+   },
+   "fr": {
+    "title": "Cache-toi du robot aspirateur ! 🤖 (3 cachettes)",
+    "description": "Il bipe. Il cogne. Il ne s'arrête jamais de chercher. Mint a trois cachettes et une très mauvaise idée.\n\nUne courte histoire inventée. L'animation et la musique sont faites en code avec l'aide de l'IA.\n\n#shorts #animation #funny"
+   },
+   "es": {
+    "title": "¡Escóndete del robot aspirador! 🤖 (3 escondites)",
+    "description": "Pita. Choca. Nunca deja de buscar. Mint tiene tres escondites y una idea muy mala.\n\nUna historia corta de ficción. La animación y la música están hechas en código con ayuda de IA.\n\n#shorts #animation #funny"
+   },
+   "it": {
+    "title": "Nasconditi dal robot aspirapolvere! 🤖 (3 nascondigli)",
+    "description": "Fa bip. Sbatte. Non smette mai di cercare. Mint ha tre nascondigli e un'idea pessima.\n\nUna breve storia di fantasia. Animazione e musica sono fatte in codice con l'aiuto dell'IA.\n\n#shorts #animation #funny"
+   },
+   "pt": {
+    "title": "Se esconde do robô aspirador! 🤖 (3 esconderijos)",
+    "description": "Ele apita. Ele bate. Nunca para de procurar. Mint tem três esconderijos e uma ideia muito ruim.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #funny"
+   }
+  }
+ },
+ {
+  "slug": "dollhouse",
+  "engine": "jelly",
+  "module": "s_doll",
+  "kind": "short",
+  "ready": true,
+  "shape": "illusion",
+  "place": "dollhouse",
+  "title": "Something is wrong with this room... 🏠 (3 clues)",
+  "description": "A cosy room, just his size. But the clock, the door and the window don't add up. Can you spot all three before he does?",
+  "tags": [
+   "jelly",
+   "illusion",
+   "dollhouse",
+   "spot the difference",
+   "twist ending",
+   "funny animation",
+   "shorts"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#animation",
+   "#puzzle"
+  ],
+  "localizations": {
+   "de": {
+    "title": "Mit diesem Zimmer stimmt was nicht... 🏠 (3 Hinweise)",
+    "description": "Ein gemütliches Zimmer, genau seine Größe. Aber die Uhr, die Tür und das Fenster passen nicht zusammen. Findest du alle drei vor ihm?\n\nEine kurze erfundene Geschichte. Animation und Musik sind mit KI-Hilfe in Code gemacht.\n\n#shorts #animation #puzzle"
+   },
+   "fr": {
+    "title": "Quelque chose cloche dans cette pièce... 🏠 (3 indices)",
+    "description": "Une pièce douillette, pile à sa taille. Mais l'horloge, la porte et la fenêtre ne collent pas. Tu trouves les trois avant lui ?\n\nUne courte histoire inventée. L'animation et la musique sont faites en code avec l'aide de l'IA.\n\n#shorts #animation #puzzle"
+   },
+   "es": {
+    "title": "Algo raro pasa en esta habitación... 🏠 (3 pistas)",
+    "description": "Una habitación acogedora, justo de su tamaño. Pero el reloj, la puerta y la ventana no cuadran. ¿Encuentras las tres antes que él?\n\nUna historia corta de ficción. La animación y la música están hechas en código con ayuda de IA.\n\n#shorts #animation #puzzle"
+   },
+   "it": {
+    "title": "C'è qualcosa che non va in questa stanza... 🏠 (3 indizi)",
+    "description": "Una stanza accogliente, proprio della sua misura. Ma l'orologio, la porta e la finestra non tornano. Li trovi tutti e tre prima di lui?\n\nUna breve storia di fantasia. Animazione e musica sono fatte in codice con l'aiuto dell'IA.\n\n#shorts #animation #puzzle"
+   },
+   "pt": {
+    "title": "Tem algo errado neste quarto... 🏠 (3 pistas)",
+    "description": "Um quarto aconchegante, do tamanho dele. Mas o relógio, a porta e a janela não batem. Você acha as três antes dele?\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #puzzle"
    }
   }
  },
