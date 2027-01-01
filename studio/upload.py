@@ -4,7 +4,8 @@
     python studio/upload.py <out_dir>    upload video.mp4 with meta.json
     python studio/upload.py next         print the next slug that is not published yet
 
-Secrets: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN. Setting: PRIVACY (private by default).
+Secrets: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN. Settings live in settings.json (upload on/off, privacy,
+the daily slot in UTC). A public upload goes up private and YouTube makes it public at the next slot.
 """
 import json, os, pathlib, sys, time, urllib.error, urllib.parse, urllib.request
 
@@ -38,6 +39,22 @@ def state():
 
 def save(s):
     STATE.write_text(json.dumps(s, ensure_ascii=False, indent=1) + "\n")
+
+
+def settings():
+    f = ROOT / "settings.json"
+    return json.loads(f.read_text()) if f.exists() else {}
+
+
+def next_slot(now=None):
+    """The next daily slot (UTC, e.g. "17:10") at least 20 minutes away, as epoch seconds."""
+    now = now or time.time()
+    hh, mm = (int(v) for v in settings().get("slot_utc", "17:10").split(":"))
+    day = time.gmtime(now)
+    t = time.mktime((day.tm_year, day.tm_mon, day.tm_mday, hh, mm, 0, 0, 0, 0)) - time.timezone
+    while t < now + 20 * 60:
+        t += 86400
+    return t
 
 
 def next_slug():
@@ -77,7 +94,7 @@ def send(session, path, auth):
 def main(out):
     out = pathlib.Path(out)
     meta = json.loads((out / "meta.json").read_text())
-    privacy = os.environ.get("PRIVACY") or "private"
+    privacy = os.environ.get("PRIVACY") or settings().get("privacy") or "private"
     if privacy not in ("private", "unlisted", "public"):
         sys.exit("PRIVACY must be private, unlisted or public")
     s = state()
@@ -89,6 +106,10 @@ def main(out):
                     "categoryId": meta.get("category", "1"), "defaultLanguage": "en", "defaultAudioLanguage": "en"},
         "status": {"privacyStatus": privacy, "selfDeclaredMadeForKids": False, "license": "youtube"}}).encode()
     video = out / "video.mp4"
+    goes = None
+    if privacy == "public":                  # YouTube makes it public at the slot
+        goes = time.strftime("%Y-%m-%dT%H:%M:00Z", time.gmtime(next_slot()))
+        b = json.loads(body); b["status"].update(privacyStatus="private", publishAt=goes); body = json.dumps(b).encode()
     s[meta["slug"]] = {"status": "uploading", "at": time.strftime("%Y-%m-%dT%H:%MZ", time.gmtime())}
     save(s)
     try:
@@ -100,10 +121,14 @@ def main(out):
         print(f"YouTube refused {meta['slug']}: {exc}")
         sys.exit(3 if "xceeded" in str(exc) or "HTTP 429" in str(exc) else 1)
     done = send({k.lower(): v for k, v in head.items()}["location"], video, auth)
-    s[meta["slug"]] = {"status": "done", "id": done["id"], "privacy": done["status"]["privacyStatus"],
+    st = done.get("status", {})
+    s[meta["slug"]] = {"status": "done", "id": done["id"], "privacy": st.get("privacyStatus"),
+                       "public_at": st.get("publishAt"), "upload": st.get("uploadStatus"),
                        "title": meta["title"], "at": time.strftime("%Y-%m-%dT%H:%MZ", time.gmtime())}
     save(s)
-    print("UPLOADED https://youtu.be/" + done["id"], "as", done["status"]["privacyStatus"])
+    print("UPLOADED https://youtu.be/" + done["id"], "as", st.get("privacyStatus"), "public at", st.get("publishAt"))
+    if goes and not st.get("publishAt"):
+        print("WARNING: YouTube kept it private with no publish time. The API project may need YouTube's audit.")
 
 
 if __name__ == "__main__":

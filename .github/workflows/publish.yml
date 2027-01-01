@@ -1,15 +1,16 @@
-# Makes the next story in queue.json and, once the channel is connected and switched on, uploads it.
-# Switch on: Settings > Secrets and variables > Actions > Variables > UPLOAD = on
-# Go public: the same place, PRIVACY = public (without it, uploads are private).
+# Makes the next ready short in queue.json and, when settings.json says "upload": true, uploads it.
+# Public uploads go up private and YouTube makes them public at settings.json "slot_utc" (17:10 UTC by default).
+# It runs once a day before the slot, and right away when settings.json or queue.json changes on main.
 name: publish
 on:
   schedule:
-    - cron: "10 17 * * *"
-    - cron: "10 19 * * *"
-    - cron: "10 21 * * *"
+    - cron: "20 14 * * *"
+  push:
+    branches: [main]
+    paths: [settings.json, queue.json]
   workflow_dispatch:
     inputs:
-      slug: {description: "Story to make (empty = next in the queue)", default: ""}
+      slug: {description: "Story to make (empty = next in the queue). Making by name never uploads.", default: ""}
 permissions: {contents: write}
 concurrency: {group: publish, cancel-in-progress: false}
 jobs:
@@ -20,8 +21,6 @@ jobs:
       YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
-      PRIVACY: ${{ vars.PRIVACY || 'private' }}
-      KOKORO_DIR: /home/runner/kokoro
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -29,33 +28,27 @@ jobs:
       - id: plan
         run: |
           slug="${{ inputs.slug }}"; [ -n "$slug" ] || slug=$(python studio/upload.py next)
+          on=$(python -c "import json;print(str(json.load(open('settings.json')).get('upload', False)).lower())")
           upload=false
-          if [ -n "$YT_REFRESH_TOKEN" ] && [ "${{ vars.UPLOAD }}" = on ] && [ -z "${{ inputs.slug }}" ]; then upload=true; fi
+          if [ -n "$YT_REFRESH_TOKEN" ] && [ "$on" = true ] && [ -z "${{ inputs.slug }}" ]; then upload=true; fi
           echo "slug=$slug" >> "$GITHUB_OUTPUT"; echo "upload=$upload" >> "$GITHUB_OUTPUT"
           echo "next: '$slug' upload: $upload" | tee -a "$GITHUB_STEP_SUMMARY"
-      - uses: actions/cache@v4
-        if: steps.plan.outputs.slug != ''
-        with: {path: /home/runner/kokoro, key: kokoro-v1.0}
       - if: steps.plan.outputs.slug != ''
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng >/dev/null
-          pip install -q -r requirements.txt
-          mkdir -p "$KOKORO_DIR" && cd "$KOKORO_DIR"
-          base=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
-          for f in kokoro-v1.0.onnx voices-v1.0.bin; do [ -s $f ] || curl -fsSL --retry 5 -o $f $base/$f; done
-          sha256sum -c <<'S'
-          7d5df8ecf7d4b1878015a32686053fd0eebe2bc377234608764cc0ef3636a6c5  kokoro-v1.0.onnx
-          bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d  voices-v1.0.bin
-          S
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libcairo2 >/dev/null
+          pip install -q numpy==2.6.0 pillow==13.0.0 cairocffi==1.7.1
       - if: steps.plan.outputs.slug != ''
         run: python studio/make.py "${{ steps.plan.outputs.slug }}" out
       - if: steps.plan.outputs.upload == 'true' && steps.plan.outputs.slug != ''
         run: |
           python studio/upload.py check
-          python studio/upload.py out
+          python studio/upload.py out | tee -a "$GITHUB_STEP_SUMMARY"
+      - if: always() && steps.plan.outputs.upload == 'true' && steps.plan.outputs.slug != ''
+        run: |
           git config user.name pixel-bot
           git config user.email pixel-bot@users.noreply.github.com
-          git add published.json && git commit -qm "Published ${{ steps.plan.outputs.slug }}" && git pull -q --rebase origin main && git push -q
+          git add published.json
+          git diff --cached --quiet || { git commit -qm "Published ${{ steps.plan.outputs.slug }}" && git pull -q --rebase origin main && git push -q; }
       - if: always() && steps.plan.outputs.slug != ''
         uses: actions/upload-artifact@v4
         with: {name: "${{ steps.plan.outputs.slug }}", path: "out/video.mp4", retention-days: 14}

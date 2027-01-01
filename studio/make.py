@@ -5,9 +5,20 @@ import importlib, json, pathlib, subprocess, sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from engine.px import FPS  # noqa: E402
+FPS = 30
 
 DISCLOSURE = "A short work of fiction. Written with AI help and narrated by an AI voice."
+JELLY_DISCLOSURE = "A short work of fiction. Animation and music are made in code with AI help."
+
+
+def make_jelly(e, out):
+    """Jelly shorts: jelly/<module>.py draws with cairo and writes its own sound."""
+    sys.path.insert(0, str(ROOT / "jelly"))
+    m = importlib.import_module(e["module"])
+    import kit
+    m.sound(str(out / "sound.wav"))
+    kit.render(m.scene, m.END, str(out / "video.mp4"), str(out / "sound.wav"))
+    return JELLY_DISCLOSURE
 
 
 def entry(slug):
@@ -21,6 +32,14 @@ def make(slug, out):
     out = pathlib.Path(out)
     out.mkdir(parents=True, exist_ok=True)
     e = entry(slug)
+    if e.get("engine") == "jelly":
+        disclosure = make_jelly(e, out)
+        desc = e["description"].strip() + "\n\n" + disclosure + "\n\n" + " ".join(e.get("hashtags", ["#shorts"]))
+        meta = {"slug": slug, "kind": e["kind"], "title": e["title"], "description": desc, "tags": e.get("tags", []),
+                "category": "1"}
+        (out / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1))
+        print("made", slug, "->", out / "video.mp4")
+        return
     from engine.story import Story
     m = Story(importlib.import_module(f"shorts.{e.get('module', slug)}"))
     n = int(m.end * FPS)

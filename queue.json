@@ -1,5 +1,29 @@
 [
  {
+  "slug": "toast-chase",
+  "engine": "jelly",
+  "module": "s_toast",
+  "kind": "short",
+  "ready": false,
+  "title": "The toast wants his jelly 🍞",
+  "description": "Mint is a lime jelly. The toast is very hungry. 100 to go... watch till the end.",
+  "tags": [
+   "jelly",
+   "toast",
+   "chase",
+   "funny animation",
+   "cute animation",
+   "kitchen",
+   "cartoon",
+   "shorts"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#animation",
+   "#funny"
+  ]
+ },
+ {
   "slug": "floor13",
   "kind": "short",
   "family": "place",
