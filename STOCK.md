@@ -22,7 +22,7 @@ approved > scheduled > public.
 |---|---|---|---|
 | 11 | Will anyone pick him? 💙 (built: everyone gets picked, a tiny blue friend comes in through the mail slot) | heart | candy shop |
 | 12 | Will he find the other half of his heart-shaped jelly? | heart | fridge |
-| 13 | Tiny heist: steal one gummy bear past a laser grid of toothpicks | heist | bakery at night |
+| 13 | The gummy heist: 4 lasers, 1 bear 🐻 (built: the 5th laser is the cat's toy) | heist | bakery at night |
 | 14 | Rival jellies race down a rainy window | race | window |
 | 15 | Impossible choice: red button or blue button, both wrong | choice | lab |
 | 16 | He plays the piano keys by jumping; the last note is a burp | music | music room |

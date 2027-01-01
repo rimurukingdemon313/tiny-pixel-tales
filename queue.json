@@ -409,5 +409,54 @@
     "description": "Cada bala do pote é escolhida. Uma por uma. Ele espera. Acena. Continua esperando.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #cute"
    }
   }
+ },
+ {
+  "slug": "gummy-heist",
+  "engine": "jelly",
+  "module": "s_heist",
+  "kind": "short",
+  "ready": false,
+  "shape": "heist",
+  "place": "bakery",
+  "title": "The gummy heist: 4 lasers, 1 bear 🐻",
+  "description": "Midnight in the bakery. Four red beams between Mint and the last gummy bear. He has a plan for each one. Not for the fifth.",
+  "tags": [
+   "jelly",
+   "heist",
+   "lasers",
+   "gummy bear",
+   "cat",
+   "bakery",
+   "twist ending",
+   "funny animation",
+   "shorts"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#animation",
+   "#funny"
+  ],
+  "localizations": {
+   "de": {
+    "title": "Der Gummibär-Coup: 4 Laser, 1 Bär 🐻",
+    "description": "Mitternacht in der Bäckerei. Vier rote Strahlen zwischen Mint und dem letzten Gummibär. Für jeden hat er einen Plan. Nicht für den fünften.\n\nEine kurze erfundene Geschichte. Animation und Musik sind mit KI-Hilfe in Code gemacht.\n\n#shorts #animation #funny"
+   },
+   "fr": {
+    "title": "Le casse du nounours : 4 lasers, 1 ourson 🐻",
+    "description": "Minuit à la boulangerie. Quatre rayons rouges entre Mint et le dernier ourson. Il a un plan pour chacun. Pas pour le cinquième.\n\nUne courte histoire inventée. L'animation et la musique sont faites en code avec l'aide de l'IA.\n\n#shorts #animation #funny"
+   },
+   "es": {
+    "title": "El gran golpe: 4 láseres, 1 osito 🐻",
+    "description": "Medianoche en la panadería. Cuatro rayos rojos entre Mint y el último osito de goma. Tiene un plan para cada uno. No para el quinto.\n\nUna historia corta de ficción. La animación y la música están hechas en código con ayuda de IA.\n\n#shorts #animation #funny"
+   },
+   "it": {
+    "title": "Il colpo dell'orsetto: 4 laser, 1 orso 🐻",
+    "description": "Mezzanotte in pasticceria. Quattro raggi rossi tra Mint e l'ultimo orsetto gommoso. Ha un piano per ognuno. Non per il quinto.\n\nUna breve storia di fantasia. Animazione e musica sono fatte in codice con l'aiuto dell'IA.\n\n#shorts #animation #funny"
+   },
+   "pt": {
+    "title": "O grande assalto: 4 lasers, 1 ursinho 🐻",
+    "description": "Meia-noite na padaria. Quatro raios vermelhos entre Mint e o último ursinho de goma. Ele tem um plano para cada um. Não para o quinto.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #funny"
+   }
+  }
  }
 ]
