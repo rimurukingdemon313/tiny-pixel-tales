@@ -1765,5 +1765,257 @@
    }
   },
   "built": "2027-01-01"
+ },
+ {
+  "slug": "phone-at-1-percent",
+  "engine": "jelly",
+  "module": "s_phone",
+  "kind": "short",
+  "ready": true,
+  "shape": "energy meter",
+  "place": "inside a phone",
+  "title": "What happens inside your phone at 1% 🔋",
+  "description": "Somebody in there is running so your phone stays on. Then you open a video. And a game. And the flashlight.",
+  "tags": [
+   "jelly",
+   "phone battery",
+   "1 percent",
+   "inside your phone",
+   "relatable",
+   "charger",
+   "funny animation",
+   "pov",
+   "shorts"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#animation",
+   "#funny"
+  ],
+  "localizations": {
+   "de": {
+    "title": "Was in deinem Handy bei 1% passiert 🔋",
+    "description": "Da drin rennt jemand, damit dein Handy anbleibt. Dann öffnest du ein Video. Und ein Spiel. Und die Taschenlampe.\n\nEine kurze erfundene Geschichte. Animation und Musik sind mit KI-Hilfe in Code gemacht.\n\n#shorts #animation #funny"
+   },
+   "fr": {
+    "title": "Ce qui se passe dans ton téléphone à 1 % 🔋",
+    "description": "Quelqu'un court là-dedans pour que ton téléphone reste allumé. Puis tu ouvres une vidéo. Et un jeu. Et la lampe.\n\nUne courte histoire inventée. L'animation et la musique sont faites en code avec l'aide de l'IA.\n\n#shorts #animation #funny"
+   },
+   "es": {
+    "title": "Lo que pasa dentro de tu móvil al 1% 🔋",
+    "description": "Alguien corre ahí dentro para que tu móvil siga encendido. Entonces abres un vídeo. Y un juego. Y la linterna.\n\nUna historia corta de ficción. La animación y la música están hechas en código con ayuda de IA.\n\n#shorts #animation #funny"
+   },
+   "it": {
+    "title": "Cosa succede nel tuo telefono all'1% 🔋",
+    "description": "Là dentro qualcuno corre per tenere acceso il telefono. Poi apri un video. E un gioco. E la torcia.\n\nUna breve storia di fantasia. Animazione e musica sono fatte in codice con l'aiuto dell'IA.\n\n#shorts #animation #funny"
+   },
+   "pt": {
+    "title": "O que acontece dentro do seu celular com 1% 🔋",
+    "description": "Alguém corre lá dentro para o celular continuar ligado. Aí você abre um vídeo. E um jogo. E a lanterna.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #funny"
+   }
+  },
+  "built": "2027-01-01"
+ },
+ {
+  "slug": "the-wish",
+  "engine": "jelly",
+  "module": "s_star",
+  "kind": "short",
+  "ready": true,
+  "shape": "gift given away",
+  "place": "night hill",
+  "title": "He caught a falling star... and gave up his wish 🌠",
+  "description": "One falling star, one wish. He has waited all his life for this. Then he sees the star is crying.",
+  "tags": [
+   "jelly",
+   "falling star",
+   "shooting star",
+   "make a wish",
+   "kindness",
+   "heartwarming",
+   "wholesome",
+   "night sky",
+   "cute",
+   "shorts"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#animation",
+   "#cute"
+  ],
+  "localizations": {
+   "de": {
+    "title": "Er fing eine Sternschnuppe... und gab seinen Wunsch auf 🌠",
+    "description": "Eine Sternschnuppe, ein Wunsch. Darauf hat er sein Leben lang gewartet. Dann sieht er, dass der Stern weint.\n\nEine kurze erfundene Geschichte. Animation und Musik sind mit KI-Hilfe in Code gemacht.\n\n#shorts #animation #cute"
+   },
+   "fr": {
+    "title": "Il a trouvé une étoile filante... et renoncé à son vœu 🌠",
+    "description": "Une étoile filante, un vœu. Il a attendu ça toute sa vie. Puis il voit que l'étoile pleure.\n\nUne courte histoire inventée. L'animation et la musique sont faites en code avec l'aide de l'IA.\n\n#shorts #animation #cute"
+   },
+   "es": {
+    "title": "Encontró una estrella fugaz... y renunció a su deseo 🌠",
+    "description": "Una estrella fugaz, un deseo. Lo ha esperado toda su vida. Entonces ve que la estrella llora.\n\nUna historia corta de ficción. La animación y la música están hechas en código con ayuda de IA.\n\n#shorts #animation #cute"
+   },
+   "it": {
+    "title": "Ha trovato una stella cadente... e ha rinunciato al desiderio 🌠",
+    "description": "Una stella cadente, un desiderio. L'ha aspettato per tutta la vita. Poi vede che la stella piange.\n\nUna breve storia di fantasia. Animazione e musica sono fatte in codice con l'aiuto dell'IA.\n\n#shorts #animation #cute"
+   },
+   "pt": {
+    "title": "Ele achou uma estrela cadente... e abriu mão do desejo 🌠",
+    "description": "Uma estrela cadente, um desejo. Ele esperou por isso a vida toda. Então vê que a estrela está chorando.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #cute"
+   }
+  },
+  "built": "2027-01-01"
+ },
+ {
+  "slug": "one-tiny-snowball",
+  "engine": "jelly",
+  "module": "s_snowball",
+  "kind": "short",
+  "ready": true,
+  "shape": "growing roll",
+  "place": "snow mountain",
+  "title": "He made ONE tiny snowball ❄️ (watch it grow)",
+  "description": "One very small snowball, one very big hill. It takes the sled. Then the tree. Then the cow. Then the house.",
+  "tags": [
+   "jelly",
+   "snowball",
+   "snow",
+   "winter",
+   "snowball effect",
+   "avalanche",
+   "chase",
+   "satisfying",
+   "funny animation",
+   "shorts"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#animation",
+   "#funny"
+  ],
+  "localizations": {
+   "de": {
+    "title": "Er machte EINEN winzigen Schneeball ❄️ (schau, wie er wächst)",
+    "description": "Ein sehr kleiner Schneeball, ein sehr großer Berg. Erst der Schlitten. Dann der Baum. Dann die Kuh. Dann das Haus.\n\nEine kurze erfundene Geschichte. Animation und Musik sind mit KI-Hilfe in Code gemacht.\n\n#shorts #animation #funny"
+   },
+   "fr": {
+    "title": "Il a fait UNE minuscule boule de neige ❄️ (regarde-la grossir)",
+    "description": "Une toute petite boule, une très grande pente. Elle prend la luge. Puis l'arbre. Puis la vache. Puis la maison.\n\nUne courte histoire inventée. L'animation et la musique sont faites en code avec l'aide de l'IA.\n\n#shorts #animation #funny"
+   },
+   "es": {
+    "title": "Hizo UNA bolita de nieve ❄️ (mira cómo crece)",
+    "description": "Una bola muy pequeña, una cuesta muy grande. Se lleva el trineo. Luego el árbol. Luego la vaca. Luego la casa.\n\nUna historia corta de ficción. La animación y la música están hechas en código con ayuda de IA.\n\n#shorts #animation #funny"
+   },
+   "it": {
+    "title": "Ha fatto UNA minuscola palla di neve ❄️ (guarda come cresce)",
+    "description": "Una palla piccolissima, una discesa enorme. Prende la slitta. Poi l'albero. Poi la mucca. Poi la casa.\n\nUna breve storia di fantasia. Animazione e musica sono fatte in codice con l'aiuto dell'IA.\n\n#shorts #animation #funny"
+   },
+   "pt": {
+    "title": "Ele fez UMA bolinha de neve ❄️ (veja ela crescer)",
+    "description": "Uma bola bem pequena, uma ladeira bem grande. Leva o trenó. Depois a árvore. Depois a vaca. Depois a casa.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #funny"
+   }
+  },
+  "built": "2027-01-01"
+ },
+ {
+  "slug": "five-more-minutes",
+  "engine": "jelly",
+  "module": "s_snooze",
+  "kind": "short",
+  "ready": true,
+  "shape": "one button again and again",
+  "place": "bedroom",
+  "title": "\"Just 5 more minutes\" ⏰ (look at the window)",
+  "description": "He presses snooze once. Then again. Then again. Watch what happens behind the window, and on his head.",
+  "tags": [
+   "jelly",
+   "snooze",
+   "alarm",
+   "five more minutes",
+   "monday morning",
+   "sleepy",
+   "relatable",
+   "funny animation",
+   "shorts"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#animation",
+   "#funny"
+  ],
+  "localizations": {
+   "de": {
+    "title": "\"Nur noch 5 Minuten\" ⏰ (schau aufs Fenster)",
+    "description": "Er drückt einmal auf Schlummern. Dann wieder. Und wieder. Schau, was hinter dem Fenster passiert, und auf seinem Kopf.\n\nEine kurze erfundene Geschichte. Animation und Musik sind mit KI-Hilfe in Code gemacht.\n\n#shorts #animation #funny"
+   },
+   "fr": {
+    "title": "« Encore 5 minutes » ⏰ (regarde la fenêtre)",
+    "description": "Il appuie une fois sur snooze. Puis encore. Et encore. Regarde ce qui se passe derrière la fenêtre, et sur sa tête.\n\nUne courte histoire inventée. L'animation et la musique sont faites en code avec l'aide de l'IA.\n\n#shorts #animation #funny"
+   },
+   "es": {
+    "title": "\"Solo 5 minutos más\" ⏰ (mira la ventana)",
+    "description": "Pospone la alarma una vez. Y otra. Y otra. Mira lo que pasa tras la ventana, y en su cabeza.\n\nUna historia corta de ficción. La animación y la música están hechas en código con ayuda de IA.\n\n#shorts #animation #funny"
+   },
+   "it": {
+    "title": "\"Solo altri 5 minuti\" ⏰ (guarda la finestra)",
+    "description": "Rimanda la sveglia una volta. Poi ancora. E ancora. Guarda cosa succede dietro la finestra, e sulla sua testa.\n\nUna breve storia di fantasia. Animazione e musica sono fatte in codice con l'aiuto dell'IA.\n\n#shorts #animation #funny"
+   },
+   "pt": {
+    "title": "\"Só mais 5 minutos\" ⏰ (olhe a janela)",
+    "description": "Ele adia o alarme uma vez. Depois outra. E outra. Veja o que acontece atrás da janela, e na cabeça dele.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #funny"
+   }
+  },
+  "built": "2027-01-01"
+ },
+ {
+  "slug": "claw-machine",
+  "engine": "jelly",
+  "module": "s_claw",
+  "kind": "short",
+  "ready": true,
+  "shape": "trade places",
+  "place": "arcade",
+  "title": "The claw machine is rigged 🧸 (so he climbed in)",
+  "description": "First try: it slips. Second try: it slips. Third try: he goes in himself. Bad idea.",
+  "tags": [
+   "jelly",
+   "claw machine",
+   "arcade",
+   "teddy bear",
+   "rigged",
+   "unexpected",
+   "funny animation",
+   "twist ending",
+   "shorts"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#animation",
+   "#funny"
+  ],
+  "localizations": {
+   "de": {
+    "title": "Der Greifautomat ist manipuliert 🧸 (also stieg er rein)",
+    "description": "Erster Versuch: abgerutscht. Zweiter Versuch: abgerutscht. Dritter Versuch: Er geht selbst rein. Schlechte Idee.\n\nEine kurze erfundene Geschichte. Animation und Musik sind mit KI-Hilfe in Code gemacht.\n\n#shorts #animation #funny"
+   },
+   "fr": {
+    "title": "La machine à pince est truquée 🧸 (alors il est entré)",
+    "description": "Premier essai : ça glisse. Deuxième : ça glisse. Troisième : il y va lui-même. Mauvaise idée.\n\nUne courte histoire inventée. L'animation et la musique sont faites en code avec l'aide de l'IA.\n\n#shorts #animation #funny"
+   },
+   "es": {
+    "title": "La máquina de peluches está trucada 🧸 (así que se metió)",
+    "description": "Primer intento: se resbala. Segundo: se resbala. Tercero: entra él mismo. Mala idea.\n\nUna historia corta de ficción. La animación y la música están hechas en código con ayuda de IA.\n\n#shorts #animation #funny"
+   },
+   "it": {
+    "title": "La macchina dei peluche è truccata 🧸 (così ci è entrato)",
+    "description": "Primo tentativo: scivola. Secondo: scivola. Terzo: entra lui. Pessima idea.\n\nUna breve storia di fantasia. Animazione e musica sono fatte in codice con l'aiuto dell'IA.\n\n#shorts #animation #funny"
+   },
+   "pt": {
+    "title": "A máquina de pelúcias é viciada 🧸 (então ele entrou)",
+    "description": "Primeira tentativa: escorrega. Segunda: escorrega. Terceira: ele mesmo entra. Má ideia.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #funny"
+   }
+  },
+  "built": "2027-01-01"
  }
 ]

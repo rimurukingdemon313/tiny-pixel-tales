@@ -51,3 +51,8 @@ fixed or dropped. Status: idea > built > checked > scheduled > public.
 | 36 | He did everything. It never grew. 🌱 (or did it?) (built) | world turned over | tiny planet |
 | 37 | Count the people in the painting 🖼️ (every time it blinks) (built) | countdown the viewer sees first | museum |
 | 38 | Nobody knows what this line is for 🤔 (built) | mystery circle | town square |
+| 39 | What happens inside your phone at 1% 🔋 (built) | energy meter | inside a phone |
+| 40 | He caught a falling star... and gave up his wish 🌠 (built) | gift given away | night hill |
+| 41 | He made ONE tiny snowball ❄️ (watch it grow) (built) | growing roll | snow mountain |
+| 42 | "Just 5 more minutes" ⏰ (look at the window) (built) | one button again and again | bedroom |
+| 43 | The claw machine is rigged 🧸 (so he climbed in) (built) | trade places | arcade |
