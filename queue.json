@@ -699,5 +699,53 @@
     "description": "Ele apita. Ele bate. Nunca para de procurar. Mint tem três esconderijos e uma ideia muito ruim.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #funny"
    }
   }
+ },
+ {
+  "slug": "red-or-blue",
+  "engine": "jelly",
+  "module": "s_buttons",
+  "kind": "short",
+  "ready": false,
+  "shape": "choice",
+  "place": "lab",
+  "title": "Red or blue? Both are a trap... 🔴🔵",
+  "description": "Two buttons. Three rounds. Every choice goes wrong. So in round three, Mint has a new idea.",
+  "tags": [
+   "jelly",
+   "buttons",
+   "choice",
+   "lab",
+   "trap",
+   "twist ending",
+   "funny animation",
+   "shorts"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#animation",
+   "#funny"
+  ],
+  "localizations": {
+   "de": {
+    "title": "Rot oder Blau? Beides ist eine Falle... 🔴🔵",
+    "description": "Zwei Knöpfe. Drei Runden. Jede Wahl geht schief. Also hat Mint in Runde drei eine neue Idee.\n\nEine kurze erfundene Geschichte. Animation und Musik sind mit KI-Hilfe in Code gemacht.\n\n#shorts #animation #funny"
+   },
+   "fr": {
+    "title": "Rouge ou bleu ? Les deux sont des pièges... 🔴🔵",
+    "description": "Deux boutons. Trois manches. Chaque choix tourne mal. Alors à la troisième, Mint a une nouvelle idée.\n\nUne courte histoire inventée. L'animation et la musique sont faites en code avec l'aide de l'IA.\n\n#shorts #animation #funny"
+   },
+   "es": {
+    "title": "¿Rojo o azul? Los dos son una trampa... 🔴🔵",
+    "description": "Dos botones. Tres rondas. Cada elección sale mal. Así que en la tercera, Mint tiene una idea nueva.\n\nUna historia corta de ficción. La animación y la música están hechas en código con ayuda de IA.\n\n#shorts #animation #funny"
+   },
+   "it": {
+    "title": "Rosso o blu? Sono entrambi una trappola... 🔴🔵",
+    "description": "Due pulsanti. Tre round. Ogni scelta va storta. Così al terzo round Mint ha un'idea nuova.\n\nUna breve storia di fantasia. Animazione e musica sono fatte in codice con l'aiuto dell'IA.\n\n#shorts #animation #funny"
+   },
+   "pt": {
+    "title": "Vermelho ou azul? Os dois são armadilha... 🔴🔵",
+    "description": "Dois botões. Três rodadas. Toda escolha dá errado. Então na terceira rodada Mint tem uma ideia nova.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #funny"
+   }
+  }
  }
 ]
