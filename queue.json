@@ -603,5 +603,54 @@
     "description": "Oito teclas, oito pulos, uma musiquinha. Uma tecla gruda, uma quica, uma escorrega. E alguém está ouvindo.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #music"
    }
   }
+ },
+ {
+  "slug": "freezer-escape",
+  "engine": "jelly",
+  "module": "s_freeze",
+  "kind": "short",
+  "ready": false,
+  "shape": "timer",
+  "place": "freezer",
+  "title": "6 seconds to escape the freezer 🧊",
+  "description": "The freezer door is open. Mint is frozen in an ice cube. Six seconds. He makes it... somewhere.",
+  "tags": [
+   "jelly",
+   "freezer",
+   "ice",
+   "escape",
+   "countdown",
+   "lemonade",
+   "twist ending",
+   "funny animation",
+   "shorts"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#animation",
+   "#funny"
+  ],
+  "localizations": {
+   "de": {
+    "title": "6 Sekunden, um aus dem Gefrierfach zu fliehen 🧊",
+    "description": "Die Gefrierfachtür ist offen. Mint steckt in einem Eiswürfel. Sechs Sekunden. Er schafft es... irgendwohin.\n\nEine kurze erfundene Geschichte. Animation und Musik sind mit KI-Hilfe in Code gemacht.\n\n#shorts #animation #funny"
+   },
+   "fr": {
+    "title": "6 secondes pour s'évader du congélateur 🧊",
+    "description": "La porte du congélateur est ouverte. Mint est pris dans un glaçon. Six secondes. Il y arrive... quelque part.\n\nUne courte histoire inventée. L'animation et la musique sont faites en code avec l'aide de l'IA.\n\n#shorts #animation #funny"
+   },
+   "es": {
+    "title": "6 segundos para escapar del congelador 🧊",
+    "description": "La puerta del congelador está abierta. Mint está atrapado en un cubito de hielo. Seis segundos. Lo consigue... más o menos.\n\nUna historia corta de ficción. La animación y la música están hechas en código con ayuda de IA.\n\n#shorts #animation #funny"
+   },
+   "it": {
+    "title": "6 secondi per scappare dal freezer 🧊",
+    "description": "La porta del freezer è aperta. Mint è bloccato in un cubetto di ghiaccio. Sei secondi. Ce la fa... più o meno.\n\nUna breve storia di fantasia. Animazione e musica sono fatte in codice con l'aiuto dell'IA.\n\n#shorts #animation #funny"
+   },
+   "pt": {
+    "title": "6 segundos para fugir do congelador 🧊",
+    "description": "A porta do congelador está aberta. Mint está preso num cubo de gelo. Seis segundos. Ele consegue... mais ou menos.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #funny"
+   }
+  }
  }
 ]

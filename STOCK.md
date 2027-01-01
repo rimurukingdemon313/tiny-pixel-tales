@@ -27,6 +27,6 @@ approved > scheduled > public.
 | 15 | Impossible choice: red button or blue button, both wrong | choice | lab |
 | 16 | He plays the piano by jumping 🎹 (built: a mouse choir pops out of the piano) | music | concert hall |
 | 17 | Optical trick: is the jelly big or the room tiny? | illusion | dollhouse |
-| 18 | Too cold to move: thaw before the freezer door shuts | timer | freezer |
+| 18 | 6 seconds to escape the freezer 🧊 (built: he lands in iced lemonade) | timer | freezer |
 | 19 | He just wants one friend ❄️ (built: a mitten outside draws a smiley back) | heart | winter window |
 | 20 | Hide and seek with a vacuum cleaner | hide and seek | living room |
