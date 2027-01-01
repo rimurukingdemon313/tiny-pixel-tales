@@ -28,5 +28,5 @@ approved > scheduled > public.
 | 16 | He plays the piano keys by jumping; the last note is a burp | music | music room |
 | 17 | Optical trick: is the jelly big or the room tiny? | illusion | dollhouse |
 | 18 | Too cold to move: thaw before the freezer door shuts | timer | freezer |
-| 19 | Lonely snowman jelly on a winter window wants a friend | heart | winter window |
+| 19 | He just wants one friend ❄️ (built: a mitten outside draws a smiley back) | heart | winter window |
 | 20 | Hide and seek with a vacuum cleaner | hide and seek | living room |

@@ -506,5 +506,54 @@
     "description": "Duas balas, uma janela com chuva, uma regra. Está apertado. Até que descobrem onde o carro está estacionado.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #funny"
    }
   }
+ },
+ {
+  "slug": "one-friend",
+  "engine": "jelly",
+  "module": "s_friend",
+  "kind": "short",
+  "ready": false,
+  "shape": "heart",
+  "place": "winter window",
+  "title": "He just wants one friend ❄️",
+  "description": "A snowy window. A snowflake, a bird, and a little jelly who keeps waving. The third try is the one.",
+  "tags": [
+   "jelly",
+   "winter",
+   "snow",
+   "friendship",
+   "wholesome",
+   "cute",
+   "window",
+   "animation",
+   "shorts"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#animation",
+   "#cute"
+  ],
+  "localizations": {
+   "de": {
+    "title": "Er will nur einen Freund ❄️",
+    "description": "Ein verschneites Fenster. Eine Schneeflocke, ein Vogel und ein kleines Gummi, das immer wieder winkt. Der dritte Versuch zählt.\n\nEine kurze erfundene Geschichte. Animation und Musik sind mit KI-Hilfe in Code gemacht.\n\n#shorts #animation #cute"
+   },
+   "fr": {
+    "title": "Il veut juste un ami ❄️",
+    "description": "Une fenêtre sous la neige. Un flocon, un oiseau et un petit bonbon qui n'arrête pas de faire coucou. La troisième fois est la bonne.\n\nUne courte histoire inventée. L'animation et la musique sont faites en code avec l'aide de l'IA.\n\n#shorts #animation #cute"
+   },
+   "es": {
+    "title": "Solo quiere un amigo ❄️",
+    "description": "Una ventana nevada. Un copo, un pájaro y una gominola que no deja de saludar. El tercer intento es el bueno.\n\nUna historia corta de ficción. La animación y la música están hechas en código con ayuda de IA.\n\n#shorts #animation #cute"
+   },
+   "it": {
+    "title": "Vuole solo un amico ❄️",
+    "description": "Una finestra innevata. Un fiocco di neve, un uccellino e una caramellina che continua a salutare. Il terzo tentativo è quello giusto.\n\nUna breve storia di fantasia. Animazione e musica sono fatte in codice con l'aiuto dell'IA.\n\n#shorts #animation #cute"
+   },
+   "pt": {
+    "title": "Ele só quer um amigo ❄️",
+    "description": "Uma janela com neve. Um floco, um passarinho e uma balinha que não para de acenar. A terceira tentativa é a que vale.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #cute"
+   }
+  }
  }
 ]
