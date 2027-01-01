@@ -240,7 +240,7 @@ def scene(t):
             cv.ellipse(0, 0, 14 * melt, 18 * melt)
             cv.fill("#DFF2FF", 0.8)
         c.restore()
-    if t >= HUG + 0.5:                                   # a small heart between the two smileys
+    if t >= HUG + 0.52:                                  # a small heart between the two smileys
         a = ease(span(t, HUG + 0.5, HUG + 0.9))
         c.save()
         c.translate(800, GY - 520)
