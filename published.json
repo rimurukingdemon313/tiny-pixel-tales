@@ -160,5 +160,14 @@
   "upload": "uploaded",
   "title": "He waited all day for his best friend 🐌",
   "at": "2027-01-02T07:28Z"
+ },
+ "robot-vacuum": {
+  "status": "done",
+  "id": "MxwqavORXwE",
+  "privacy": "private",
+  "public_at": "2027-01-03T15:10:00Z",
+  "upload": "uploaded",
+  "title": "Hide from the robot vacuum! 🤖 (3 hiding spots)",
+  "at": "2027-01-02T07:29Z"
  }
 }
