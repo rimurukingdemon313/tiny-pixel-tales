@@ -17,7 +17,11 @@
   "privacy": "public",
   "public_at": "2027-01-01T17:10:00Z",
   "made_for_kids": false,
-  "seen": "2027-01-02T07:22Z"
+  "seen": "2027-01-02T07:23Z",
+  "state": {
+   "upload": "processed",
+   "length": "PT13S"
+  }
  },
  "where-is-pinky": {
   "id": "kgEaV5-0MMQ",
@@ -37,7 +41,11 @@
   "privacy": "public",
   "public_at": "2027-01-01T13:10:00Z",
   "made_for_kids": false,
-  "seen": "2027-01-02T07:22Z"
+  "seen": "2027-01-02T07:23Z",
+  "state": {
+   "upload": "processed",
+   "length": "PT13S"
+  }
  },
  "five-ways-in": {
   "id": "BaPxCgwtfNU",
@@ -57,7 +65,11 @@
   "privacy": "public",
   "public_at": "2027-01-01T15:10:00Z",
   "made_for_kids": false,
-  "seen": "2027-01-02T07:22Z"
+  "seen": "2027-01-02T07:23Z",
+  "state": {
+   "upload": "processed",
+   "length": "PT13S"
+  }
  },
  "dont-look-down": {
   "id": "ZDmgofMu6mE",
@@ -77,7 +89,11 @@
   "privacy": "public",
   "public_at": "2027-01-01T19:10:00Z",
   "made_for_kids": false,
-  "seen": "2027-01-02T07:22Z"
+  "seen": "2027-01-02T07:23Z",
+  "state": {
+   "upload": "processed",
+   "length": "PT13S"
+  }
  },
  "which-door": {
   "id": "WVi5b9evOX4",
@@ -97,7 +113,11 @@
   "privacy": "public",
   "public_at": "2027-01-01T21:10:00Z",
   "made_for_kids": false,
-  "seen": "2027-01-02T07:22Z"
+  "seen": "2027-01-02T07:23Z",
+  "state": {
+   "upload": "processed",
+   "length": "PT13S"
+  }
  },
  "whats-in-the-box": {
   "id": "KkBoyOgXqv4",
@@ -117,7 +137,11 @@
   "privacy": "private",
   "public_at": "2027-01-02T13:10:00Z",
   "made_for_kids": false,
-  "seen": "2027-01-02T07:22Z"
+  "seen": "2027-01-02T07:23Z",
+  "state": {
+   "upload": "processed",
+   "length": "PT12S"
+  }
  },
  "copy-me": {
   "id": "qLCE-0QW44E",
@@ -137,7 +161,11 @@
   "privacy": "private",
   "public_at": "2027-01-02T15:10:00Z",
   "made_for_kids": false,
-  "seen": "2027-01-02T07:22Z"
+  "seen": "2027-01-02T07:23Z",
+  "state": {
+   "upload": "processed",
+   "length": "PT13S"
+  }
  },
  "shark-tank": {
   "id": "S9yEVro1F8E",
@@ -157,7 +185,11 @@
   "privacy": "private",
   "public_at": "2027-01-02T17:10:00Z",
   "made_for_kids": false,
-  "seen": "2027-01-02T07:22Z"
+  "seen": "2027-01-02T07:23Z",
+  "state": {
+   "upload": "processed",
+   "length": "PT12S"
+  }
  },
  "shh-dont-wake-him": {
   "id": "eW2g0J4rs9M",
@@ -177,7 +209,11 @@
   "privacy": "private",
   "public_at": "2027-01-02T19:10:00Z",
   "made_for_kids": false,
-  "seen": "2027-01-02T07:22Z"
+  "seen": "2027-01-02T07:23Z",
+  "state": {
+   "upload": "processed",
+   "length": "PT13S"
+  }
  },
  "sugar-tower": {
   "id": "7sxYGrZYLCo",
@@ -197,6 +233,10 @@
   "privacy": "private",
   "public_at": "2027-01-02T21:10:00Z",
   "made_for_kids": false,
-  "seen": "2027-01-02T07:22Z"
+  "seen": "2027-01-02T07:23Z",
+  "state": {
+   "upload": "processed",
+   "length": "PT13S"
+  }
  }
 }
