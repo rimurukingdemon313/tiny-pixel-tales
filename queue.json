@@ -2526,5 +2526,260 @@
    }
   },
   "built": "2027-01-01"
+ },
+ {
+  "slug": "little-cloud",
+  "engine": "jelly",
+  "module": "s_cloud",
+  "kind": "short",
+  "ready": true,
+  "shape": "sent away, then needed",
+  "place": "sky and desert",
+  "title": "Nobody wants this little cloud 🌧️ (until...)",
+  "description": "He only wants to join in, but every time he comes close, they all shout at him. Somewhere, somebody is waiting for him.",
+  "tags": [
+   "jelly",
+   "cloud",
+   "nobody wants him",
+   "heartwarming",
+   "wholesome",
+   "emotional",
+   "friendship",
+   "rain",
+   "animation",
+   "shorts"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#animation",
+   "#cute"
+  ],
+  "localizations": {
+   "de": {
+    "title": "Niemand will diese kleine Wolke 🌧️ (bis...)",
+    "description": "Sie will nur mitmachen, aber jedes Mal wird sie weggeschickt. Doch irgendwo wartet jemand auf sie.\n\nEine kurze erfundene Geschichte. Animation und Musik sind mit KI-Hilfe in Code gemacht.\n\n#shorts #animation #cute"
+   },
+   "fr": {
+    "title": "Personne ne veut de ce petit nuage 🌧️ (jusqu'à...)",
+    "description": "Il veut juste jouer avec eux, mais on le chasse à chaque fois. Pourtant, quelque part, quelqu'un l'attend.\n\nUne courte histoire inventée. L'animation et la musique sont faites en code avec l'aide de l'IA.\n\n#shorts #animation #cute"
+   },
+   "es": {
+    "title": "Nadie quiere a esta nubecita 🌧️ (hasta que...)",
+    "description": "Solo quiere jugar con ellos, pero siempre le gritan que se vaya. En algún lugar, alguien la está esperando.\n\nUna historia corta de ficción. La animación y la música están hechas en código con ayuda de IA.\n\n#shorts #animation #cute"
+   },
+   "it": {
+    "title": "Nessuno vuole questa nuvoletta 🌧️ (finché...)",
+    "description": "Vuole solo giocare con loro, ma ogni volta la mandano via. Da qualche parte, però, qualcuno la aspetta.\n\nUna breve storia di fantasia. Animazione e musica sono fatte in codice con l'aiuto dell'IA.\n\n#shorts #animation #cute"
+   },
+   "pt": {
+    "title": "Ninguém quer esta nuvenzinha 🌧️ (até que...)",
+    "description": "Ela só quer brincar junto, mas sempre a mandam embora. Em algum lugar, alguém está esperando por ela.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #cute"
+   }
+  },
+  "built": "2027-01-02"
+ },
+ {
+  "slug": "who-is-bigger",
+  "engine": "jelly",
+  "module": "s_bigger",
+  "kind": "short",
+  "ready": true,
+  "shape": "trained, then tricked",
+  "place": "illusion hallway",
+  "title": "Who is bigger? 👀 (round 3 tricks everyone)",
+  "description": "Three rounds. Look carefully before he moves. How many did you get right?",
+  "tags": [
+   "jelly",
+   "optical illusion",
+   "who is bigger",
+   "brain test",
+   "eye test",
+   "illusion",
+   "can you guess",
+   "quiz",
+   "animation",
+   "shorts"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#animation",
+   "#funny"
+  ],
+  "localizations": {
+   "de": {
+    "title": "Wer ist größer? 👀 (Runde 3 täuscht alle)",
+    "description": "Drei Runden. Schau genau hin, bevor er sich bewegt. Wie viele hattest du richtig?\n\nEine kurze erfundene Geschichte. Animation und Musik sind mit KI-Hilfe in Code gemacht.\n\n#shorts #animation #funny"
+   },
+   "fr": {
+    "title": "Qui est le plus grand ? 👀 (le tour 3 piège tout le monde)",
+    "description": "Trois tours. Regarde bien avant qu'il bouge. Combien en as-tu trouvé ?\n\nUne courte histoire inventée. L'animation et la musique sont faites en code avec l'aide de l'IA.\n\n#shorts #animation #funny"
+   },
+   "es": {
+    "title": "¿Quién es más grande? 👀 (la ronda 3 engaña a todos)",
+    "description": "Tres rondas. Mira bien antes de que se mueva. ¿Cuántas acertaste?\n\nUna historia corta de ficción. La animación y la música están hechas en código con ayuda de IA.\n\n#shorts #animation #funny"
+   },
+   "it": {
+    "title": "Chi è più grande? 👀 (il round 3 inganna tutti)",
+    "description": "Tre round. Guarda bene prima che si muova. Quanti ne hai indovinati?\n\nUna breve storia di fantasia. Animazione e musica sono fatte in codice con l'aiuto dell'IA.\n\n#shorts #animation #funny"
+   },
+   "pt": {
+    "title": "Quem é maior? 👀 (a rodada 3 engana todo mundo)",
+    "description": "Três rodadas. Olhe bem antes de ele se mexer. Quantas você acertou?\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #funny"
+   }
+  },
+  "built": "2027-01-02"
+ },
+ {
+  "slug": "snack-is-stuck",
+  "engine": "jelly",
+  "module": "s_vending",
+  "kind": "short",
+  "ready": true,
+  "shape": "one thing that will not fall",
+  "place": "train station",
+  "title": "His snack is STUCK 🍫 (and then the train came)",
+  "description": "He paid. It turned. It stopped. We have all been there. Watch the third row, second from the right.",
+  "tags": [
+   "jelly",
+   "vending machine",
+   "stuck",
+   "relatable",
+   "snack",
+   "train station",
+   "so close",
+   "funny animation",
+   "satisfying",
+   "shorts"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#animation",
+   "#funny"
+  ],
+  "localizations": {
+   "de": {
+    "title": "Sein Snack STECKT FEST 🍫 (und dann kam der Zug)",
+    "description": "Er hat bezahlt. Es drehte sich. Es blieb stehen. Das kennen wir alle. Achte auf die dritte Reihe.\n\nEine kurze erfundene Geschichte. Animation und Musik sind mit KI-Hilfe in Code gemacht.\n\n#shorts #animation #funny"
+   },
+   "fr": {
+    "title": "Son snack est COINCÉ 🍫 (et puis le train est arrivé)",
+    "description": "Il a payé. Ça a tourné. Ça s'est arrêté. On connaît tous ça. Regarde bien la troisième rangée.\n\nUne courte histoire inventée. L'animation et la musique sont faites en code avec l'aide de l'IA.\n\n#shorts #animation #funny"
+   },
+   "es": {
+    "title": "Su snack está ATASCADO 🍫 (y entonces llegó el tren)",
+    "description": "Pagó. Giró. Se paró. A todos nos ha pasado. Fíjate en la tercera fila.\n\nUna historia corta de ficción. La animación y la música están hechas en código con ayuda de IA.\n\n#shorts #animation #funny"
+   },
+   "it": {
+    "title": "Il suo snack è BLOCCATO 🍫 (e poi è arrivato il treno)",
+    "description": "Ha pagato. Ha girato. Si è fermato. Ci siamo passati tutti. Guarda la terza fila.\n\nUna breve storia di fantasia. Animazione e musica sono fatte in codice con l'aiuto dell'IA.\n\n#shorts #animation #funny"
+   },
+   "pt": {
+    "title": "O lanche dele FICOU PRESO 🍫 (e aí o trem chegou)",
+    "description": "Ele pagou. Girou. Parou. Todo mundo já passou por isso. Olhe a terceira fileira.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #funny"
+   }
+  },
+  "built": "2027-01-02"
+ },
+ {
+  "slug": "long-scarf",
+  "engine": "jelly",
+  "module": "s_scarf",
+  "kind": "short",
+  "ready": true,
+  "shape": "growing thing with a question",
+  "place": "fireside and snow",
+  "title": "This scarf is way too long 🧣 (who is it for?)",
+  "description": "He knits all winter and the scarf keeps growing. It's too long for everybody. Well... almost everybody.",
+  "tags": [
+   "jelly",
+   "knitting",
+   "scarf",
+   "snake",
+   "who is it for",
+   "heartwarming",
+   "wholesome",
+   "cozy",
+   "winter",
+   "shorts"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#animation",
+   "#cute"
+  ],
+  "localizations": {
+   "de": {
+    "title": "Dieser Schal ist viel zu lang 🧣 (für wen ist er?)",
+    "description": "Er strickt den ganzen Winter und der Schal wird immer länger. Zu lang für alle. Na ja... fast alle.\n\nEine kurze erfundene Geschichte. Animation und Musik sind mit KI-Hilfe in Code gemacht.\n\n#shorts #animation #cute"
+   },
+   "fr": {
+    "title": "Cette écharpe est bien trop longue 🧣 (pour qui ?)",
+    "description": "Il tricote tout l'hiver et l'écharpe s'allonge encore. Trop longue pour tout le monde. Enfin... presque.\n\nUne courte histoire inventée. L'animation et la musique sont faites en code avec l'aide de l'IA.\n\n#shorts #animation #cute"
+   },
+   "es": {
+    "title": "Esta bufanda es demasiado larga 🧣 (¿para quién es?)",
+    "description": "Teje todo el invierno y la bufanda sigue creciendo. Es demasiado larga para todos. Bueno... casi todos.\n\nUna historia corta de ficción. La animación y la música están hechas en código con ayuda de IA.\n\n#shorts #animation #cute"
+   },
+   "it": {
+    "title": "Questa sciarpa è troppo lunga 🧣 (per chi è?)",
+    "description": "Lavora a maglia tutto l'inverno e la sciarpa cresce ancora. Troppo lunga per tutti. Beh... quasi tutti.\n\nUna breve storia di fantasia. Animazione e musica sono fatte in codice con l'aiuto dell'IA.\n\n#shorts #animation #cute"
+   },
+   "pt": {
+    "title": "Este cachecol é comprido demais 🧣 (para quem é?)",
+    "description": "Ele tricota o inverno todo e o cachecol só cresce. Comprido demais para todos. Bem... quase todos.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #cute"
+   }
+  },
+  "built": "2027-01-02"
+ },
+ {
+  "slug": "five-peppers",
+  "engine": "jelly",
+  "module": "s_spicy",
+  "kind": "short",
+  "ready": true,
+  "shape": "levels on a meter",
+  "place": "hot kitchen",
+  "title": "5 peppers, 1 jelly, level 5 is a mistake 🌶️",
+  "description": "Level 1 is easy. Level 3 hurts. Level 5 glows in the dark. And somebody next to him is taking notes.",
+  "tags": [
+   "jelly",
+   "spicy challenge",
+   "hot pepper",
+   "levels",
+   "dragon",
+   "challenge",
+   "food",
+   "funny animation",
+   "unexpected",
+   "shorts"
+  ],
+  "hashtags": [
+   "#shorts",
+   "#animation",
+   "#funny"
+  ],
+  "localizations": {
+   "de": {
+    "title": "5 Chilis, 1 Jelly, Level 5 ist ein Fehler 🌶️",
+    "description": "Level 1 ist leicht. Level 3 tut weh. Level 5 leuchtet. Und jemand neben ihm schaut genau zu.\n\nEine kurze erfundene Geschichte. Animation und Musik sind mit KI-Hilfe in Code gemacht.\n\n#shorts #animation #funny"
+   },
+   "fr": {
+    "title": "5 piments, 1 gelée, le niveau 5 est une erreur 🌶️",
+    "description": "Le niveau 1 est facile. Le niveau 3 pique. Le niveau 5 brille. Et quelqu'un à côté observe tout.\n\nUne courte histoire inventée. L'animation et la musique sont faites en code avec l'aide de l'IA.\n\n#shorts #animation #funny"
+   },
+   "es": {
+    "title": "5 chiles, 1 gelatina, el nivel 5 es un error 🌶️",
+    "description": "El nivel 1 es fácil. El nivel 3 duele. El nivel 5 brilla. Y alguien a su lado no pierde detalle.\n\nUna historia corta de ficción. La animación y la música están hechas en código con ayuda de IA.\n\n#shorts #animation #funny"
+   },
+   "it": {
+    "title": "5 peperoncini, 1 gelatina, il livello 5 è un errore 🌶️",
+    "description": "Il livello 1 è facile. Il livello 3 brucia. Il livello 5 brilla. E qualcuno accanto a lui osserva tutto.\n\nUna breve storia di fantasia. Animazione e musica sono fatte in codice con l'aiuto dell'IA.\n\n#shorts #animation #funny"
+   },
+   "pt": {
+    "title": "5 pimentas, 1 gelatina, o nível 5 é um erro 🌶️",
+    "description": "O nível 1 é fácil. O nível 3 arde. O nível 5 brilha. E alguém ao lado está vendo tudo.\n\nUma pequena história de ficção. A animação e a música são feitas em código com ajuda de IA.\n\n#shorts #animation #funny"
+   }
+  },
+  "built": "2027-01-02"
  }
 ]

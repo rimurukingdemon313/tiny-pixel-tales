@@ -27,3 +27,6 @@ First five went public Jan 1, 2027. Numbers start filling in from the 6-hourly s
 First look, Jan 1 13:22 UTC: "Where is Pinky?" (guess, beach) had 53 views 12 minutes after going public. Too early to rank anything.
 
 Jan 1 18:22 UTC, three public: "Where is Pinky?" (guess, 5 h) 1118 views, "Five ways in" (tries, 3 h) 838, "The toast wants his jelly" (chase, 1 h) 509. All three took off at once; likes are few (4, 1, 6). Hours differ too much to rank shapes yet.
+
+Jan 2 07:22 UTC: "Where is Pinky?" 1522, "Five ways in" 1119, "The toast wants his jelly" 1105. "Don't look down" (19:10 UTC) and "Which door" (21:10 UTC) are public and processed but still at 0 after 10 to 12 hours. Not yet known if it is the late slot, the fourth and fifth short of the day, or only a delay: compare with Jan 2, which has ten.
+YouTube takes about ten uploads per 24 hours from this channel, which is just what ten a day needs.

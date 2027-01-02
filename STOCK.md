@@ -66,3 +66,8 @@ fixed or dropped. Status: idea > built > checked > scheduled > public.
 | 51 | Something is wrong with this forest 🌳 (zoom out) (built) | zoom out | salad forest |
 | 52 | Can you find the way out before him? 🌀 (10 seconds) (built) | puzzle with a clock | hedge maze |
 | 53 | He's been fishing for 6 hours 🎣 (who's fishing who?) (built) | roles turn | lake |
+| 54 | Nobody wants this little cloud 🌧️ (until...) (built) | sent away, then needed | sky and desert |
+| 55 | Who is bigger? 👀 (round 3 tricks everyone) (built) | trained, then tricked | illusion hallway |
+| 56 | His snack is STUCK 🍫 (and then the train came) (built) | one thing that will not fall | train station |
+| 57 | This scarf is way too long 🧣 (who is it for?) (built) | growing thing with a question | fireside and snow |
+| 58 | 5 peppers, 1 jelly, level 5 is a mistake 🌶️ (built) | levels on a meter | hot kitchen |
