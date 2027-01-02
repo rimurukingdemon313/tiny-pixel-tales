@@ -58,5 +58,10 @@
   "slug": "five-balloons",
   "at": "2027-01-02T07:35Z",
   "reason": "HTTP 400 from /upload/youtube/v3/videos: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n    ]\n  }\n}\n"
+ },
+ {
+  "slug": "five-balloons",
+  "at": "2027-01-02T08:28Z",
+  "reason": "HTTP 400 from /upload/youtube/v3/videos: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n    ]\n  }\n}\n"
  }
 ]
