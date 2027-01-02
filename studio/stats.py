@@ -38,7 +38,7 @@ def main():
     day = time.strftime("%Y-%m-%d", time.gmtime())
     idl = list(ids)
     for i in range(0, len(idl), 50):
-        r = get("videos?part=statistics,status,snippet&id=" + ",".join(idl[i:i + 50]), auth)
+        r = get("videos?part=statistics,status,snippet,contentDetails&id=" + ",".join(idl[i:i + 50]), auth)
         for v in r.get("items", []):
             slug = ids[v["id"]]
             s = stats.setdefault(slug, {"id": v["id"], "days": {}})
@@ -46,6 +46,9 @@ def main():
             s["privacy"] = v["status"]["privacyStatus"]
             s["public_at"] = v["status"].get("publishAt") or s.get("public_at")
             s["made_for_kids"] = v["status"].get("madeForKids")
+            vs, cd = v["status"], v.get("contentDetails", {})
+            s["state"] = {k: x for k, x in dict(upload=vs.get("uploadStatus"), rejected=vs.get("rejectionReason"), failed=vs.get("failureReason"),
+                          length=cd.get("duration"), blocked=cd.get("regionRestriction"), rating=cd.get("contentRating") or None).items() if x}
             st = v.get("statistics", {})
             s["days"][day] = [int(st.get("viewCount", 0)), int(st.get("likeCount", 0)), int(st.get("commentCount", 0))]
             s["seen"] = time.strftime("%Y-%m-%dT%H:%MZ", time.gmtime())
