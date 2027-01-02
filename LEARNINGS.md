@@ -30,3 +30,5 @@ Jan 1 18:22 UTC, three public: "Where is Pinky?" (guess, 5 h) 1118 views, "Five 
 
 Jan 2 07:22 UTC: "Where is Pinky?" 1522, "Five ways in" 1119, "The toast wants his jelly" 1105. "Don't look down" (19:10 UTC) and "Which door" (21:10 UTC) are public and processed but still at 0 after 10 to 12 hours. Not yet known if it is the late slot, the fourth and fifth short of the day, or only a delay: compare with Jan 2, which has ten.
 YouTube takes about ten uploads per 24 hours from this channel, which is just what ten a day needs.
+
+From Jan 2 the ten slots are one hour apart (13:10 to 22:10 UTC). Before: 1 to 2 hours, 11:10 to 01:10.

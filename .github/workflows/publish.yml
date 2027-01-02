@@ -40,6 +40,10 @@ jobs:
           [ -n "$YT_REFRESH_TOKEN" ] || on=false
           echo "upload: $on, up to $per" | tee -a "$GITHUB_STEP_SUMMARY"
           [ "$on" = true ] && python studio/upload.py check
+          if [ "$on" = true ]; then              # waiting videos follow the slots in settings.json
+            python studio/reslot.py 2>&1 | tee -a "$GITHUB_STEP_SUMMARY" || true
+            git diff --quiet published.json || { git add published.json && git commit -qm "Publish times moved to the slots" && git pull -q --rebase origin main && git push -q; }
+          fi
           for i in $(seq 1 "$per"); do
             slug=$(python studio/upload.py next)
             [ -n "$slug" ] || break

@@ -39,8 +39,9 @@ new world, villain, shape and opening each time, text never over a face, a sound
 really arrives, a real surprise at the end, no held ending longer than about 1.5 seconds.
 
 ## Publishing
-- `settings.json`: `upload` on/off, `privacy` public, `slots_utc` ten a day from 11:10 to 01:10 (US daytime and
-  evening, European afternoon and evening), `per_run` how many per run.
+- `settings.json`: `upload` on/off, `privacy` public, `slots_utc` ten a day, one hour apart (the owner's wish), 13:10 to
+  22:10 (US morning to afternoon, European afternoon and evening). `studio/reslot.py` runs before each upload run and moves
+  videos that still wait onto these slots, `per_run` how many per run.
 - `.github/workflows/publish.yml` runs at 07:20, 11:20 and 19:20 UTC and on any push that changes `settings.json` or
   `queue.json`. For each `ready` short not in `published.json`: render, upload private with `publishAt` at the next
   free slot, commit `published.json`. It skips a title already on the channel and stops at the first refusal.
